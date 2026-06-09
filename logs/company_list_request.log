@@ -4,3 +4,5 @@
 2025-12-30 07:18:10,748 - INFO - Success with requesting company names. Total companies: 16800. Names saved to data/company_names_2025-12-30.csv
 2026-01-04 19:27:51,957 - INFO - Starting requesting company names
 2026-01-04 19:27:53,328 - INFO - Success with requesting company names. Total companies: 16802. Names saved to data/company_names.csv
+2026-06-04 18:28:11,288 - INFO - Starting requesting company names
+2026-06-04 18:28:12,340 - INFO - Success with requesting company names. Total companies: 17113. Names saved to data/company_names.parquet

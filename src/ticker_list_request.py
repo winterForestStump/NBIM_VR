@@ -34,8 +34,8 @@ def main():
             c_names = [item.get("t") for item in company_names]
             c_names_df = pd.DataFrame(c_names, columns=['ticker'])
             c_names_df['date'] = date.today()
-            c_names_df.to_csv('data/tickers.csv')
-            logger.info(f"Success with requesting tickers. Total tickers: {len(c_names)}. Tickers saved to data/tickers.csv")
+            c_names_df.to_parquet('data/tickers.parquet')
+            logger.info(f"Success with requesting tickers. Total tickers: {len(c_names)}. Tickers saved to data/tickers.parquet")
         else:
             logger.error(f"Error with requesting tickers: {table.message.messageString}")
             return None

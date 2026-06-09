@@ -914,3 +914,1305 @@
 2026-04-15 06:54:23,633 - INFO - Total processed: 14888
 2026-04-15 06:54:23,633 - INFO - Skipped (already exist): 14438
 2026-04-15 06:54:23,633 - INFO - Failed: 322, company names saved to data/failed_tickers.csv
+2026-06-05 07:29:18,469 - INFO - Starting companies info quering
+2026-06-05 07:29:18,485 - INFO - Loading input file: data/tickers.parquet
+2026-06-05 07:29:18,891 - INFO - Total rows in input CSV: 14966
+2026-06-05 07:29:18,920 - INFO - Loaded existing data with 1948 records
+2026-06-05 22:56:33,168 - INFO - Starting tickers info quering
+2026-06-05 22:56:33,168 - INFO - Loading input file: data/tickers.parquet
+2026-06-05 22:56:33,271 - INFO - Total rows in input Parquet: 14824
+2026-06-05 22:56:33,385 - INFO - Loaded existing data with 1948 records
+2026-06-05 22:56:33,441 - INFO - Loaded existing table with 1948 records
+2026-06-05 22:56:33,726 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:33,952 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:34,163 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:34,382 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:34,597 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:34,821 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:35,028 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:35,244 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:35,443 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:35,661 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:35,861 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:36,065 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:36,247 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:36,463 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:36,679 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:36,911 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:37,127 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:37,349 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:37,585 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:37,797 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:38,022 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:38,229 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:38,464 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:38,681 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:38,882 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:39,098 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:39,370 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:39,599 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:39,826 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:40,028 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:40,253 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:40,468 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:40,662 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:40,887 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:41,088 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:41,287 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:41,482 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:41,685 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:41,885 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:42,078 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:42,276 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:42,489 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:42,677 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:42,901 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:43,109 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:43,319 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:43,525 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:43,712 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:43,928 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:44,152 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:44,360 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:44,567 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:44,785 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:44,985 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:45,184 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:45,385 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:45,617 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:45,818 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:46,036 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:46,251 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:46,474 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:46,675 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:46,875 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:47,109 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:47,313 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:47,539 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:47,759 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:47,978 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:48,178 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:48,378 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:48,579 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:48,779 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:48,979 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:49,179 - ERROR - Unexpected error for 000623: 'str' object has no attribute 'get'
+2026-06-05 22:56:49,380 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:49,596 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:49,794 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:49,998 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:50,199 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:50,400 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:50,601 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:50,802 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:51,018 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:51,234 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:51,434 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:51,651 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:51,869 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:52,069 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:52,292 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:52,492 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:52,709 - ERROR - Unexpected error for 000698: 'str' object has no attribute 'get'
+2026-06-05 22:56:52,912 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:53,145 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:53,357 - ERROR - Unexpected error for 000707: 'str' object has no attribute 'get'
+2026-06-05 22:56:53,574 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:53,796 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:54,011 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:54,227 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:54,459 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:54,643 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:54,844 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:55,063 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:55,260 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:55,467 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:55,675 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:55,895 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:56,101 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:56,296 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:56,505 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:56,719 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:56,921 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 22:56:57,137 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 23:00:42,368 - INFO - Starting tickers info quering
+2026-06-05 23:00:42,371 - INFO - Loading input file: data/tickers.parquet
+2026-06-05 23:00:42,437 - INFO - Total rows in input Parquet: 14824
+2026-06-05 23:00:42,476 - INFO - Loaded existing data with 1948 records
+2026-06-05 23:00:42,521 - INFO - Loaded existing table with 1948 records
+2026-06-05 23:00:42,776 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 23:00:43,001 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 23:00:43,201 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 23:00:43,466 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 23:00:43,686 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 23:00:43,904 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 23:00:44,127 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 23:00:44,337 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 23:00:44,566 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 23:00:44,777 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 23:00:44,993 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 23:00:45,195 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 23:00:45,394 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 23:00:45,626 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 23:00:45,828 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 23:00:46,044 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 23:00:46,245 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 23:00:46,460 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 23:00:46,666 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 23:00:46,883 - ERROR - Failed to save data to DuckDB: Binder Error: table tickers_info has 9 columns but 7 values were supplied
+2026-06-05 23:03:21,615 - INFO - Starting tickers info quering
+2026-06-05 23:03:21,619 - INFO - Loading input file: data/tickers.parquet
+2026-06-05 23:03:21,669 - INFO - Total rows in input Parquet: 14824
+2026-06-05 23:03:21,752 - INFO - Loaded existing data with 1948 records
+2026-06-05 23:03:21,804 - INFO - Loaded existing table with 1948 records
+2026-06-05 23:03:42,667 - ERROR - Unexpected error for 000623: 'str' object has no attribute 'get'
+2026-06-05 23:03:47,543 - ERROR - Unexpected error for 000698: 'str' object has no attribute 'get'
+2026-06-05 23:03:47,891 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:03:48,362 - ERROR - Unexpected error for 000707: 'str' object has no attribute 'get'
+2026-06-05 23:03:56,495 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:03:58,216 - ERROR - Unexpected error for 000831: 'str' object has no attribute 'get'
+2026-06-05 23:04:18,128 - ERROR - Unexpected error for 002019: 'str' object has no attribute 'get'
+2026-06-05 23:04:20,667 - ERROR - Unexpected error for 002037: 'str' object has no attribute 'get'
+2026-06-05 23:04:25,165 - ERROR - Unexpected error for 002082: 'str' object has no attribute 'get'
+2026-06-05 23:04:29,201 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:04:37,664 - ERROR - Unexpected error for 002234: 'str' object has no attribute 'get'
+2026-06-05 23:04:37,918 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:04:40,143 - ERROR - Unexpected error for 002258: 'str' object has no attribute 'get'
+2026-06-05 23:04:46,894 - ERROR - Unexpected error for 002333: 'str' object has no attribute 'get'
+2026-06-05 23:04:50,592 - ERROR - Unexpected error for 002369: 'str' object has no attribute 'get'
+2026-06-05 23:04:56,195 - ERROR - Unexpected error for 002414: 'str' object has no attribute 'get'
+2026-06-05 23:05:01,326 - ERROR - Unexpected error for 002457: 'str' object has no attribute 'get'
+2026-06-05 23:05:16,081 - ERROR - Unexpected error for 002632: 'str' object has no attribute 'get'
+2026-06-05 23:05:16,552 - ERROR - Unexpected error for 002644: 'str' object has no attribute 'get'
+2026-06-05 23:05:26,274 - ERROR - Unexpected error for 002925: 'str' object has no attribute 'get'
+2026-06-05 23:05:42,820 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:06:05,576 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:06:22,756 - ERROR - Unexpected error for 015860: 'str' object has no attribute 'get'
+2026-06-05 23:06:45,480 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:06:56,382 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:07:32,048 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:08:22,783 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:08:28,387 - ERROR - Unexpected error for 1: 'str' object has no attribute 'get'
+2026-06-05 23:08:37,735 - ERROR - Unexpected error for 104200: 'str' object has no attribute 'get'
+2026-06-05 23:08:42,580 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:09:49,594 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:09:50,336 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:10:11,221 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:10:42,826 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:10:59,669 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:11:33,670 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:11:37,884 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:11:49,696 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:11:50,253 - ERROR - Unexpected error for 2: 'str' object has no attribute 'get'
+2026-06-05 23:12:20,217 - ERROR - Unexpected error for 2142: 'str' object has no attribute 'get'
+2026-06-05 23:12:28,953 - ERROR - Unexpected error for 2180: 'str' object has no attribute 'get'
+2026-06-05 23:12:29,690 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:12:30,207 - ERROR - Unexpected error for 2185: 'str' object has no attribute 'get'
+2026-06-05 23:12:49,691 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:12:53,805 - ERROR - Unexpected error for 2310: 'str' object has no attribute 'get'
+2026-06-05 23:13:05,402 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:13:37,520 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:13:39,530 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:13:51,401 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:14:04,413 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:14:29,593 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:14:43,578 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:15:08,960 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:15:12,461 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:15:13,326 - ERROR - Unexpected error for 3: 'str' object has no attribute 'get'
+2026-06-05 23:15:26,109 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:15:31,635 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:15:31,849 - ERROR - Unexpected error for 300177: 'str' object has no attribute 'get'
+2026-06-05 23:15:34,395 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:15:35,228 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:15:40,784 - ERROR - Unexpected error for 300278: 'str' object has no attribute 'get'
+2026-06-05 23:16:13,237 - ERROR - Unexpected error for 300979: 'str' object has no attribute 'get'
+2026-06-05 23:17:16,718 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:17:17,495 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:17:46,644 - ERROR - Unexpected error for 353810: 'str' object has no attribute 'get'
+2026-06-05 23:18:12,796 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:18:17,273 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:18:29,822 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:18:47,384 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:18:55,769 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:19:01,970 - ERROR - Unexpected error for 4: 'str' object has no attribute 'get'
+2026-06-05 23:19:22,365 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:19:23,814 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:19:31,427 - ERROR - Unexpected error for 4190: 'str' object has no attribute 'get'
+2026-06-05 23:19:32,198 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:20:18,490 - ERROR - Unexpected error for 4564: 'str' object has no attribute 'get'
+2026-06-05 23:20:37,154 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:20:40,975 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:20:44,757 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:20:48,482 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:21:04,119 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:21:09,134 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:21:15,299 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:21:23,538 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:21:45,794 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:21:48,851 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:22:03,809 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:22:05,042 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:22:10,380 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:22:18,306 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:22:19,476 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:22:22,044 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:22:30,183 - ERROR - Unexpected error for 507205: 'str' object has no attribute 'get'
+2026-06-05 23:22:31,403 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:22:44,677 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:22:51,209 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:22:52,977 - ERROR - Unexpected error for 5143: 'str' object has no attribute 'get'
+2026-06-05 23:22:57,199 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:23:04,366 - ERROR - Unexpected error for 5194: 'str' object has no attribute 'get'
+2026-06-05 23:23:17,673 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:23:37,591 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:23:38,338 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-05 23:24:56,678 - ERROR - API rate limit exceeded (429) - stopping
+2026-06-05 23:24:56,841 - INFO - Final dataset saved to data/tickers_info.parquet with 39187 records
+2026-06-05 23:24:56,863 - INFO - Scraping completed
+2026-06-05 23:24:56,863 - INFO - Total processed: 7585
+2026-06-05 23:24:56,863 - INFO - Skipped (already exist): 63
+2026-06-05 23:24:56,863 - INFO - Failed: 35, company names saved to ['000623', '000698', '000707', '000831', '002019', '002037', '002082', '002234', '002258', '002333', '002369', '002414', '002457', '002632', '002644', '002925', '015860', '1', '104200', '2', '2142', '2180', '2185', '2310', '3', '300177', '300278', '300979', '353810', '4', '4190', '4564', '507205', '5143', '5194']
+2026-06-06 00:05:39,970 - INFO - Starting tickers info quering
+2026-06-06 00:05:39,970 - INFO - Loading input file: data/tickers.parquet
+2026-06-06 00:05:40,643 - INFO - Total rows in input Parquet: 14824
+2026-06-06 00:05:40,730 - INFO - Loaded existing data with 39187 records
+2026-06-06 00:05:40,814 - INFO - Loaded existing table with 39187 records
+2026-06-06 00:05:41,213 - ERROR - API rate limit exceeded (429) - stopping
+2026-06-06 00:05:41,363 - INFO - Final dataset saved to data/tickers_info.parquet with 39187 records
+2026-06-06 00:05:41,380 - INFO - Scraping completed
+2026-06-06 00:05:41,381 - INFO - Total processed: 75
+2026-06-06 00:05:41,381 - INFO - Skipped (already exist): 74
+2026-06-06 00:05:41,382 - INFO - Failed: 0, company names saved to []
+2026-06-06 00:12:46,768 - INFO - Starting tickers info quering
+2026-06-06 00:12:46,768 - INFO - Loading input file: data/tickers.parquet
+2026-06-06 00:12:46,835 - INFO - Total rows in input Parquet: 14824
+2026-06-06 00:12:46,935 - INFO - Loaded existing data with 39187 records
+2026-06-06 00:12:47,018 - INFO - Loaded existing table with 39187 records
+2026-06-06 00:12:47,429 - ERROR - API rate limit exceeded (429) - stopping
+2026-06-06 00:12:47,572 - INFO - Final dataset saved to data/tickers_info.parquet with 39187 records
+2026-06-06 00:12:47,572 - INFO - Scraping completed
+2026-06-06 00:12:47,572 - INFO - Total processed: 75
+2026-06-06 00:12:47,572 - INFO - Skipped (already exist): 74
+2026-06-06 00:12:47,572 - INFO - Failed: 0, company names saved to []
+                                  631,CNE0000002R2,2017-05-22 002026-06-06 07:45:46,115 - INFO - Starting tickers info quering
+2026-06-06 07:45:46,118 - INFO - Loading input file: data/tickers.parquet
+2026-06-06 07:45:46,185 - INFO - Total rows in input Parquet: 14824
+2026-06-06 07:45:46,259 - INFO - Loaded existing data with 39187 records
+2026-06-06 07:45:46,329 - INFO - Loaded existing table with 39187 records
+2026-06-06 07:45:46,882 - ERROR - Unexpected error for 000623: 'str' object has no attribute 'get'
+2026-06-06 07:45:47,330 - ERROR - Unexpected error for 000698: 'str' object has no attribute 'get'
+2026-06-06 07:45:47,612 - ERROR - Unexpected error for 000707: 'str' object has no attribute 'get'
+2026-06-06 07:45:48,008 - ERROR - Unexpected error for 000831: 'str' object has no attribute 'get'
+2026-06-06 07:45:48,503 - ERROR - Unexpected error for 002019: 'str' object has no attribute 'get'
+2026-06-06 07:45:48,930 - ERROR - Unexpected error for 002037: 'str' object has no attribute 'get'
+2026-06-06 07:45:49,228 - ERROR - Unexpected error for 002082: 'str' object has no attribute 'get'
+2026-06-06 07:45:49,615 - ERROR - Unexpected error for 002234: 'str' object has no attribute 'get'
+2026-06-06 07:45:49,888 - ERROR - Unexpected error for 002258: 'str' object has no attribute 'get'
+2026-06-06 07:45:50,404 - ERROR - Unexpected error for 002333: 'str' object has no attribute 'get'
+2026-06-06 07:45:50,822 - ERROR - Unexpected error for 002369: 'str' object has no attribute 'get'
+2026-06-06 07:45:51,146 - ERROR - Unexpected error for 002414: 'str' object has no attribute 'get'
+2026-06-06 07:45:51,446 - ERROR - Unexpected error for 002457: 'str' object has no attribute 'get'
+2026-06-06 07:45:51,964 - ERROR - Unexpected error for 002632: 'str' object has no attribute 'get'
+2026-06-06 07:45:52,489 - ERROR - Unexpected error for 002644: 'str' object has no attribute 'get'
+2026-06-06 07:45:53,540 - ERROR - Unexpected error for 002925: 'str' object has no attribute 'get'
+2026-06-06 07:45:54,351 - ERROR - Unexpected error for 015860: 'str' object has no attribute 'get'
+2026-06-06 07:45:55,852 - ERROR - Unexpected error for 1: 'str' object has no attribute 'get'
+2026-06-06 07:45:56,347 - ERROR - Unexpected error for 104200: 'str' object has no attribute 'get'
+2026-06-06 07:45:58,313 - ERROR - Unexpected error for 2: 'str' object has no attribute 'get'
+2026-06-06 07:45:58,793 - ERROR - Unexpected error for 2142: 'str' object has no attribute 'get'
+2026-06-06 07:45:59,249 - ERROR - Unexpected error for 2180: 'str' object has no attribute 'get'
+2026-06-06 07:45:59,501 - ERROR - Unexpected error for 2185: 'str' object has no attribute 'get'
+2026-06-06 07:45:59,998 - ERROR - Unexpected error for 2310: 'str' object has no attribute 'get'
+2026-06-06 07:46:01,461 - ERROR - Unexpected error for 3: 'str' object has no attribute 'get'
+2026-06-06 07:46:01,990 - ERROR - Unexpected error for 300177: 'str' object has no attribute 'get'
+2026-06-06 07:46:02,289 - ERROR - Unexpected error for 300278: 'str' object has no attribute 'get'
+2026-06-06 07:46:02,815 - ERROR - Unexpected error for 300979: 'str' object has no attribute 'get'
+2026-06-06 07:46:03,939 - ERROR - Unexpected error for 353810: 'str' object has no attribute 'get'
+2026-06-06 07:46:04,752 - ERROR - Unexpected error for 4: 'str' object has no attribute 'get'
+2026-06-06 07:46:05,582 - ERROR - Unexpected error for 4190: 'str' object has no attribute 'get'
+2026-06-06 07:46:06,394 - ERROR - Unexpected error for 4564: 'str' object has no attribute 'get'
+2026-06-06 07:46:07,824 - ERROR - Unexpected error for 507205: 'str' object has no attribute 'get'
+2026-06-06 07:46:08,537 - ERROR - Unexpected error for 5143: 'str' object has no attribute 'get'
+2026-06-06 07:46:08,877 - ERROR - Unexpected error for 5194: 'str' object has no attribute 'get'
+2026-06-06 07:46:44,152 - ERROR - Unexpected error for 536507: 'str' object has no attribute 'get'
+2026-06-06 07:46:46,725 - ERROR - Unexpected error for 5387: 'str' object has no attribute 'get'
+2026-06-06 07:47:36,101 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-06 07:47:51,108 - ERROR - Unexpected error for 542773: 'str' object has no attribute 'get'
+2026-06-06 07:47:55,532 - ERROR - Unexpected error for 543210: 'str' object has no attribute 'get'
+2026-06-06 07:48:12,056 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-06 07:48:14,945 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-06 07:48:17,932 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-07 07:37:57,529 - INFO - Starting tickers info quering
+2026-06-07 07:37:57,529 - INFO - Loading input file: data/tickers.parquet
+2026-06-07 07:37:58,186 - INFO - Total rows in input Parquet: 14824
+2026-06-07 07:37:58,283 - INFO - Loaded existing data with 41420 records
+2026-06-07 07:37:58,345 - INFO - Loaded existing table with 41420 records
+2026-06-07 07:37:58,883 - ERROR - Unexpected error for 000623: 'str' object has no attribute 'get'
+2026-06-07 07:37:59,160 - ERROR - Unexpected error for 000698: 'str' object has no attribute 'get'
+2026-06-07 07:37:59,387 - ERROR - Unexpected error for 000707: 'str' object has no attribute 'get'
+2026-06-07 07:37:59,677 - ERROR - Unexpected error for 000831: 'str' object has no attribute 'get'
+2026-06-07 07:38:00,104 - ERROR - Unexpected error for 002019: 'str' object has no attribute 'get'
+2026-06-07 07:38:00,331 - ERROR - Unexpected error for 002037: 'str' object has no attribute 'get'
+2026-06-07 07:38:00,597 - ERROR - Unexpected error for 002082: 'str' object has no attribute 'get'
+2026-06-07 07:38:00,937 - ERROR - Unexpected error for 002234: 'str' object has no attribute 'get'
+2026-06-07 07:38:01,187 - ERROR - Unexpected error for 002258: 'str' object has no attribute 'get'
+2026-06-07 07:38:01,532 - ERROR - Unexpected error for 002333: 'str' object has no attribute 'get'
+2026-06-07 07:38:01,788 - ERROR - Unexpected error for 002369: 'str' object has no attribute 'get'
+2026-06-07 07:38:02,072 - ERROR - Unexpected error for 002414: 'str' object has no attribute 'get'
+2026-06-07 07:38:02,337 - ERROR - Unexpected error for 002457: 'str' object has no attribute 'get'
+2026-06-07 07:38:02,843 - ERROR - Unexpected error for 002632: 'str' object has no attribute 'get'
+2026-06-07 07:38:03,063 - ERROR - Unexpected error for 002644: 'str' object has no attribute 'get'
+2026-06-07 07:38:03,362 - ERROR - Unexpected error for 002925: 'str' object has no attribute 'get'
+2026-06-07 07:38:04,127 - ERROR - Unexpected error for 015860: 'str' object has no attribute 'get'
+2026-06-07 07:38:05,416 - ERROR - Unexpected error for 1: 'str' object has no attribute 'get'
+2026-06-07 07:38:05,719 - ERROR - Unexpected error for 104200: 'str' object has no attribute 'get'
+2026-06-07 07:38:07,397 - ERROR - Unexpected error for 2: 'str' object has no attribute 'get'
+2026-06-07 07:38:07,843 - ERROR - Unexpected error for 2142: 'str' object has no attribute 'get'
+2026-06-07 07:38:08,142 - ERROR - Unexpected error for 2180: 'str' object has no attribute 'get'
+2026-06-07 07:38:08,361 - ERROR - Unexpected error for 2185: 'str' object has no attribute 'get'
+2026-06-07 07:38:08,775 - ERROR - Unexpected error for 2310: 'str' object has no attribute 'get'
+2026-06-07 07:38:10,401 - ERROR - Unexpected error for 3: 'str' object has no attribute 'get'
+2026-06-07 07:38:10,776 - ERROR - Unexpected error for 300177: 'str' object has no attribute 'get'
+2026-06-07 07:38:11,104 - ERROR - Unexpected error for 300278: 'str' object has no attribute 'get'
+2026-06-07 07:38:11,591 - ERROR - Unexpected error for 300979: 'str' object has no attribute 'get'
+2026-06-07 07:38:12,656 - ERROR - Unexpected error for 353810: 'str' object has no attribute 'get'
+2026-06-07 07:38:13,463 - ERROR - Unexpected error for 4: 'str' object has no attribute 'get'
+2026-06-07 07:38:13,943 - ERROR - Unexpected error for 4190: 'str' object has no attribute 'get'
+2026-06-07 07:38:14,649 - ERROR - Unexpected error for 4564: 'str' object has no attribute 'get'
+2026-06-07 07:38:15,888 - ERROR - Unexpected error for 507205: 'str' object has no attribute 'get'
+2026-06-07 07:38:16,276 - ERROR - Unexpected error for 5143: 'str' object has no attribute 'get'
+2026-06-07 07:38:16,609 - ERROR - Unexpected error for 5194: 'str' object has no attribute 'get'
+2026-06-07 07:38:17,779 - ERROR - Unexpected error for 536507: 'str' object has no attribute 'get'
+2026-06-07 07:38:18,036 - ERROR - Unexpected error for 5387: 'str' object has no attribute 'get'
+2026-06-07 07:38:18,572 - ERROR - Unexpected error for 542773: 'str' object has no attribute 'get'
+2026-06-07 07:38:18,810 - ERROR - Unexpected error for 543210: 'str' object has no attribute 'get'
+2026-06-07 07:38:21,344 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-07 07:38:24,128 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-07 07:38:40,715 - ERROR - Unexpected error for 544042: 'str' object has no attribute 'get'
+2026-06-07 07:38:42,747 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-07 07:38:47,683 - ERROR - Failed to save data to DuckDB: Query interrupted
+2026-06-07 07:38:54,767 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-07 07:38:58,439 - ERROR - Failed to save data to DuckDB: Query interrupted
+2026-06-07 07:40:16,173 - INFO - Starting tickers info quering
+2026-06-07 07:40:16,175 - INFO - Loading input file: data/tickers.parquet
+2026-06-07 07:40:16,246 - INFO - Total rows in input Parquet: 14824
+2026-06-07 07:40:16,339 - INFO - Loaded existing data with 41769 records
+2026-06-07 07:40:16,430 - INFO - Loaded existing table with 41769 records
+2026-06-07 07:40:16,965 - ERROR - Unexpected error for 000623: 'str' object has no attribute 'get'
+2026-06-07 07:40:17,230 - ERROR - Unexpected error for 000698: 'str' object has no attribute 'get'
+2026-06-07 07:40:17,450 - ERROR - Unexpected error for 000707: 'str' object has no attribute 'get'
+2026-06-07 07:40:17,733 - ERROR - Unexpected error for 000831: 'str' object has no attribute 'get'
+2026-06-07 07:40:18,163 - ERROR - Unexpected error for 002019: 'str' object has no attribute 'get'
+2026-06-07 07:40:18,397 - ERROR - Unexpected error for 002037: 'str' object has no attribute 'get'
+2026-06-07 07:40:18,646 - ERROR - Unexpected error for 002082: 'str' object has no attribute 'get'
+2026-06-07 07:40:18,973 - ERROR - Unexpected error for 002234: 'str' object has no attribute 'get'
+2026-06-07 07:40:19,212 - ERROR - Unexpected error for 002258: 'str' object has no attribute 'get'
+2026-06-07 07:40:19,491 - ERROR - Unexpected error for 002333: 'str' object has no attribute 'get'
+2026-06-07 07:40:19,729 - ERROR - Unexpected error for 002369: 'str' object has no attribute 'get'
+2026-06-07 07:40:20,011 - ERROR - Unexpected error for 002414: 'str' object has no attribute 'get'
+2026-06-07 07:40:20,247 - ERROR - Unexpected error for 002457: 'str' object has no attribute 'get'
+2026-06-07 07:40:20,603 - ERROR - Unexpected error for 002632: 'str' object has no attribute 'get'
+2026-06-07 07:40:20,830 - ERROR - Unexpected error for 002644: 'str' object has no attribute 'get'
+2026-06-07 07:40:21,137 - ERROR - Unexpected error for 002925: 'str' object has no attribute 'get'
+2026-06-07 07:40:21,829 - ERROR - Unexpected error for 015860: 'str' object has no attribute 'get'
+2026-06-07 07:40:23,172 - ERROR - Unexpected error for 1: 'str' object has no attribute 'get'
+2026-06-07 07:40:23,492 - ERROR - Unexpected error for 104200: 'str' object has no attribute 'get'
+2026-06-07 07:40:25,145 - ERROR - Unexpected error for 2: 'str' object has no attribute 'get'
+2026-06-07 07:40:25,580 - ERROR - Unexpected error for 2142: 'str' object has no attribute 'get'
+2026-06-07 07:40:25,871 - ERROR - Unexpected error for 2180: 'str' object has no attribute 'get'
+2026-06-07 07:40:26,081 - ERROR - Unexpected error for 2185: 'str' object has no attribute 'get'
+2026-06-07 07:40:26,516 - ERROR - Unexpected error for 2310: 'str' object has no attribute 'get'
+2026-06-07 07:40:27,909 - ERROR - Unexpected error for 3: 'str' object has no attribute 'get'
+2026-06-07 07:40:28,267 - ERROR - Unexpected error for 300177: 'str' object has no attribute 'get'
+2026-06-07 07:40:28,552 - ERROR - Unexpected error for 300278: 'str' object has no attribute 'get'
+2026-06-07 07:40:28,995 - ERROR - Unexpected error for 300979: 'str' object has no attribute 'get'
+2026-06-07 07:40:29,989 - ERROR - Unexpected error for 353810: 'str' object has no attribute 'get'
+2026-06-07 07:40:30,716 - ERROR - Unexpected error for 4: 'str' object has no attribute 'get'
+2026-06-07 07:40:31,234 - ERROR - Unexpected error for 4190: 'str' object has no attribute 'get'
+2026-06-07 07:40:31,844 - ERROR - Unexpected error for 4564: 'str' object has no attribute 'get'
+2026-06-07 07:40:33,007 - ERROR - Unexpected error for 507205: 'str' object has no attribute 'get'
+2026-06-07 07:40:33,382 - ERROR - Unexpected error for 5143: 'str' object has no attribute 'get'
+2026-06-07 07:40:33,761 - ERROR - Unexpected error for 5194: 'str' object has no attribute 'get'
+2026-06-07 07:40:34,950 - ERROR - Unexpected error for 536507: 'str' object has no attribute 'get'
+2026-06-07 07:40:35,195 - ERROR - Unexpected error for 5387: 'str' object has no attribute 'get'
+2026-06-07 07:40:35,708 - ERROR - Unexpected error for 542773: 'str' object has no attribute 'get'
+2026-06-07 07:40:35,953 - ERROR - Unexpected error for 543210: 'str' object has no attribute 'get'
+2026-06-07 07:40:36,470 - ERROR - Unexpected error for 544042: 'str' object has no attribute 'get'
+2026-06-07 07:40:45,686 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-07 07:40:56,617 - ERROR - Unexpected error for 564: 'str' object has no attribute 'get'
+2026-06-07 07:40:58,765 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-07 07:42:06,616 - INFO - Starting tickers info quering
+2026-06-07 07:42:06,619 - INFO - Loading input file: data/tickers.parquet
+2026-06-07 07:42:06,695 - INFO - Total rows in input Parquet: 14824
+2026-06-07 07:42:06,811 - INFO - Loaded existing data with 42255 records
+2026-06-07 07:42:06,911 - INFO - Loaded existing table with 42255 records
+2026-06-07 07:42:07,477 - ERROR - Unexpected error for 000623: 'str' object has no attribute 'get'
+2026-06-07 07:42:07,758 - ERROR - Unexpected error for 000698: 'str' object has no attribute 'get'
+2026-06-07 07:42:07,986 - ERROR - Unexpected error for 000707: 'str' object has no attribute 'get'
+2026-06-07 07:42:08,316 - ERROR - Unexpected error for 000831: 'str' object has no attribute 'get'
+2026-06-07 07:42:08,768 - ERROR - Unexpected error for 002019: 'str' object has no attribute 'get'
+2026-06-07 07:42:08,993 - ERROR - Unexpected error for 002037: 'str' object has no attribute 'get'
+2026-06-07 07:42:09,236 - ERROR - Unexpected error for 002082: 'str' object has no attribute 'get'
+2026-06-07 07:42:09,555 - ERROR - Unexpected error for 002234: 'str' object has no attribute 'get'
+2026-06-07 07:42:09,771 - ERROR - Unexpected error for 002258: 'str' object has no attribute 'get'
+2026-06-07 07:42:10,056 - ERROR - Unexpected error for 002333: 'str' object has no attribute 'get'
+2026-06-07 07:42:10,301 - ERROR - Unexpected error for 002369: 'str' object has no attribute 'get'
+2026-06-07 07:42:10,574 - ERROR - Unexpected error for 002414: 'str' object has no attribute 'get'
+2026-06-07 07:42:10,849 - ERROR - Unexpected error for 002457: 'str' object has no attribute 'get'
+2026-06-07 07:42:11,217 - ERROR - Unexpected error for 002632: 'str' object has no attribute 'get'
+2026-06-07 07:42:11,403 - ERROR - Unexpected error for 002644: 'str' object has no attribute 'get'
+2026-06-07 07:42:11,734 - ERROR - Unexpected error for 002925: 'str' object has no attribute 'get'
+2026-06-07 07:42:12,447 - ERROR - Unexpected error for 015860: 'str' object has no attribute 'get'
+2026-06-07 07:42:14,678 - ERROR - Unexpected error for 1: 'str' object has no attribute 'get'
+2026-06-07 07:42:15,008 - ERROR - Unexpected error for 104200: 'str' object has no attribute 'get'
+2026-06-07 07:42:17,283 - ERROR - Unexpected error for 2: 'str' object has no attribute 'get'
+2026-06-07 07:42:17,798 - ERROR - Unexpected error for 2142: 'str' object has no attribute 'get'
+2026-06-07 07:42:18,087 - ERROR - Unexpected error for 2180: 'str' object has no attribute 'get'
+2026-06-07 07:42:18,334 - ERROR - Unexpected error for 2185: 'str' object has no attribute 'get'
+2026-06-07 07:42:18,964 - ERROR - Unexpected error for 2310: 'str' object has no attribute 'get'
+2026-06-07 07:42:20,552 - ERROR - Unexpected error for 3: 'str' object has no attribute 'get'
+2026-06-07 07:42:20,930 - ERROR - Unexpected error for 300177: 'str' object has no attribute 'get'
+2026-06-07 07:42:21,204 - ERROR - Unexpected error for 300278: 'str' object has no attribute 'get'
+2026-06-07 07:42:21,674 - ERROR - Unexpected error for 300979: 'str' object has no attribute 'get'
+2026-06-07 07:42:22,668 - ERROR - Unexpected error for 353810: 'str' object has no attribute 'get'
+2026-06-07 07:42:23,963 - ERROR - Unexpected error for 4: 'str' object has no attribute 'get'
+2026-06-07 07:42:24,649 - ERROR - Unexpected error for 4190: 'str' object has no attribute 'get'
+2026-06-07 07:42:25,284 - ERROR - Unexpected error for 4564: 'str' object has no attribute 'get'
+2026-06-07 07:42:27,036 - ERROR - Unexpected error for 507205: 'str' object has no attribute 'get'
+2026-06-07 07:42:27,416 - ERROR - Unexpected error for 5143: 'str' object has no attribute 'get'
+2026-06-07 07:42:27,715 - ERROR - Unexpected error for 5194: 'str' object has no attribute 'get'
+2026-06-07 07:42:29,790 - ERROR - Unexpected error for 536507: 'str' object has no attribute 'get'
+2026-06-07 07:42:30,019 - ERROR - Unexpected error for 5387: 'str' object has no attribute 'get'
+2026-06-07 07:42:30,578 - ERROR - Unexpected error for 542773: 'str' object has no attribute 'get'
+2026-06-07 07:42:30,799 - ERROR - Unexpected error for 543210: 'str' object has no attribute 'get'
+2026-06-07 07:42:31,317 - ERROR - Unexpected error for 544042: 'str' object has no attribute 'get'
+2026-06-07 07:42:32,076 - ERROR - Unexpected error for 564: 'str' object has no attribute 'get'
+2026-06-07 07:42:48,724 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-07 07:42:52,033 - ERROR - Failed to save data to DuckDB: IO Error: Could not move file: Access is denied.
+
+2026-06-07 07:42:53,923 - ERROR - Failed to save data to DuckDB: Query interrupted
+2026-06-07 18:02:24,729 - INFO - Starting tickers info quering
+2026-06-07 18:02:24,730 - INFO - Loading input file: data/tickers.parquet
+2026-06-07 18:02:24,802 - INFO - Total rows in input Parquet: 14824
+2026-06-07 18:02:24,904 - INFO - Loaded existing data with 42814 records
+2026-06-07 18:02:24,979 - INFO - Loaded existing table with 42814 records
+2026-06-07 18:02:25,512 - WARNING - No ticker data found for: 000623
+2026-06-07 18:02:25,763 - WARNING - No ticker data found for: 000698
+2026-06-07 18:02:25,979 - WARNING - No ticker data found for: 000707
+2026-06-07 18:02:26,300 - WARNING - No ticker data found for: 000831
+2026-06-07 18:02:26,746 - WARNING - No ticker data found for: 002019
+2026-06-07 18:02:27,005 - WARNING - No ticker data found for: 002037
+2026-06-07 18:02:27,286 - WARNING - No ticker data found for: 002082
+2026-06-07 18:02:27,614 - WARNING - No ticker data found for: 002234
+2026-06-07 18:02:27,840 - WARNING - No ticker data found for: 002258
+2026-06-07 18:02:28,132 - WARNING - No ticker data found for: 002333
+2026-06-07 18:02:28,377 - WARNING - No ticker data found for: 002369
+2026-06-07 18:02:28,661 - WARNING - No ticker data found for: 002414
+2026-06-07 18:02:28,935 - WARNING - No ticker data found for: 002457
+2026-06-07 18:02:29,293 - WARNING - No ticker data found for: 002632
+2026-06-07 18:02:29,514 - WARNING - No ticker data found for: 002644
+2026-06-07 18:02:29,830 - WARNING - No ticker data found for: 002925
+2026-06-07 18:02:30,761 - WARNING - No ticker data found for: 015860
+2026-06-07 18:02:32,249 - WARNING - No ticker data found for: 1
+2026-06-07 18:02:32,552 - WARNING - No ticker data found for: 104200
+2026-06-07 18:02:34,451 - WARNING - No ticker data found for: 2
+2026-06-07 18:02:34,903 - WARNING - No ticker data found for: 2142
+2026-06-07 18:02:35,203 - WARNING - No ticker data found for: 2180
+2026-06-07 18:02:35,436 - WARNING - No ticker data found for: 2185
+2026-06-07 18:02:35,850 - WARNING - No ticker data found for: 2310
+2026-06-07 18:02:37,200 - WARNING - No ticker data found for: 3
+2026-06-07 18:02:37,552 - WARNING - No ticker data found for: 300177
+2026-06-07 18:02:37,838 - WARNING - No ticker data found for: 300278
+2026-06-07 18:02:38,309 - WARNING - No ticker data found for: 300979
+2026-06-07 18:02:39,342 - WARNING - No ticker data found for: 353810
+2026-06-07 18:02:40,134 - WARNING - No ticker data found for: 4
+2026-06-07 18:02:40,596 - WARNING - No ticker data found for: 4190
+2026-06-07 18:02:41,213 - WARNING - No ticker data found for: 4564
+2026-06-07 18:02:42,365 - WARNING - No ticker data found for: 507205
+2026-06-07 18:02:42,766 - WARNING - No ticker data found for: 5143
+2026-06-07 18:02:43,059 - WARNING - No ticker data found for: 5194
+2026-06-07 18:02:44,326 - WARNING - No ticker data found for: 536507
+2026-06-07 18:02:44,558 - WARNING - No ticker data found for: 5387
+2026-06-07 18:02:45,103 - WARNING - No ticker data found for: 542773
+2026-06-07 18:02:45,320 - WARNING - No ticker data found for: 543210
+2026-06-07 18:02:45,819 - WARNING - No ticker data found for: 544042
+2026-06-07 18:02:46,351 - WARNING - No ticker data found for: 564
+2026-06-07 18:03:09,521 - WARNING - No ticker data found for: 6
+2026-06-07 18:03:16,227 - WARNING - No ticker data found for: 600037
+2026-06-07 18:03:19,312 - WARNING - No ticker data found for: 600058
+2026-06-07 18:03:28,448 - WARNING - No ticker data found for: 600116
+2026-06-07 18:03:28,653 - WARNING - No ticker data found for: 600117
+2026-06-07 18:03:41,604 - WARNING - No ticker data found for: 600199
+2026-06-07 18:04:04,169 - WARNING - No ticker data found for: 600388
+2026-06-07 18:04:23,572 - WARNING - No ticker data found for: 600528
+2026-06-07 18:04:30,510 - WARNING - No ticker data found for: 600581
+2026-06-07 18:04:54,412 - WARNING - No ticker data found for: 600713
+2026-06-07 18:05:25,558 - WARNING - No ticker data found for: 600987
+2026-06-07 18:06:47,239 - WARNING - No ticker data found for: 6076
+2026-06-07 18:06:48,384 - WARNING - No ticker data found for: 6079
+2026-06-07 18:07:36,673 - WARNING - No ticker data found for: 6264
+2026-06-07 18:09:07,425 - WARNING - No ticker data found for: 6608
+2026-06-07 18:09:10,103 - WARNING - No ticker data found for: 6616
+2026-06-07 18:11:30,270 - WARNING - No ticker data found for: 6998
+2026-06-07 18:14:31,130 - WARNING - No ticker data found for: 7UP
+2026-06-07 18:14:31,308 - WARNING - No ticker data found for: 8
+2026-06-07 19:01:06,311 - INFO - Starting tickers info quering
+2026-06-07 19:01:06,316 - INFO - Loading input file: data/tickers.parquet
+2026-06-07 19:01:07,061 - INFO - Total rows in input Parquet: 14824
+2026-06-07 19:01:07,186 - INFO - Loaded existing data with 58181 records
+2026-06-07 19:01:07,288 - INFO - Loaded existing table with 58181 records
+2026-06-07 19:01:07,887 - WARNING - No ticker data found for: 000623
+2026-06-07 19:01:08,264 - WARNING - No ticker data found for: 000698
+2026-06-07 19:01:08,524 - WARNING - No ticker data found for: 000707
+2026-06-07 19:01:08,885 - WARNING - No ticker data found for: 000831
+2026-06-07 19:01:09,506 - WARNING - No ticker data found for: 002019
+2026-06-07 19:01:09,766 - WARNING - No ticker data found for: 002037
+2026-06-07 19:01:10,044 - WARNING - No ticker data found for: 002082
+2026-06-07 19:01:10,451 - WARNING - No ticker data found for: 002234
+2026-06-07 19:01:10,706 - WARNING - No ticker data found for: 002258
+2026-06-07 19:01:11,044 - WARNING - No ticker data found for: 002333
+2026-06-07 19:01:11,344 - WARNING - No ticker data found for: 002369
+2026-06-07 19:01:11,664 - WARNING - No ticker data found for: 002414
+2026-06-07 19:01:12,416 - WARNING - No ticker data found for: 002457
+2026-06-07 19:01:12,833 - WARNING - No ticker data found for: 002632
+2026-06-07 19:01:13,073 - WARNING - No ticker data found for: 002644
+2026-06-07 19:01:13,423 - WARNING - No ticker data found for: 002925
+2026-06-07 19:01:14,466 - WARNING - No ticker data found for: 015860
+2026-06-07 19:01:16,264 - WARNING - No ticker data found for: 1
+2026-06-07 19:01:16,614 - WARNING - No ticker data found for: 104200
+2026-06-07 19:01:19,269 - WARNING - No ticker data found for: 2
+2026-06-07 19:01:19,839 - WARNING - No ticker data found for: 2142
+2026-06-07 19:01:20,139 - WARNING - No ticker data found for: 2180
+2026-06-07 19:01:20,351 - WARNING - No ticker data found for: 2185
+2026-06-07 19:01:20,854 - WARNING - No ticker data found for: 2310
+2026-06-07 19:01:22,718 - WARNING - No ticker data found for: 3
+2026-06-07 19:01:23,152 - WARNING - No ticker data found for: 300177
+2026-06-07 19:01:23,468 - WARNING - No ticker data found for: 300278
+2026-06-07 19:01:24,079 - WARNING - No ticker data found for: 300979
+2026-06-07 19:01:25,438 - WARNING - No ticker data found for: 353810
+2026-06-07 19:01:26,478 - WARNING - No ticker data found for: 4
+2026-06-07 19:01:27,035 - WARNING - No ticker data found for: 4190
+2026-06-07 19:01:27,866 - WARNING - No ticker data found for: 4564
+2026-06-07 19:01:29,639 - WARNING - No ticker data found for: 507205
+2026-06-07 19:01:30,095 - WARNING - No ticker data found for: 5143
+2026-06-07 19:01:30,433 - WARNING - No ticker data found for: 5194
+2026-06-07 19:01:32,237 - WARNING - No ticker data found for: 536507
+2026-06-07 19:01:32,490 - WARNING - No ticker data found for: 5387
+2026-06-07 19:01:33,214 - WARNING - No ticker data found for: 542773
+2026-06-07 19:01:33,478 - WARNING - No ticker data found for: 543210
+2026-06-07 19:01:34,194 - WARNING - No ticker data found for: 544042
+2026-06-07 19:01:34,836 - WARNING - No ticker data found for: 564
+2026-06-07 19:01:35,476 - WARNING - No ticker data found for: 6
+2026-06-07 19:01:35,750 - WARNING - No ticker data found for: 600037
+2026-06-07 19:01:35,993 - WARNING - No ticker data found for: 600058
+2026-06-07 19:01:36,292 - WARNING - No ticker data found for: 600116
+2026-06-07 19:01:36,496 - WARNING - No ticker data found for: 600117
+2026-06-07 19:01:36,810 - WARNING - No ticker data found for: 600199
+2026-06-07 19:01:37,211 - WARNING - No ticker data found for: 600388
+2026-06-07 19:01:37,555 - WARNING - No ticker data found for: 600528
+2026-06-07 19:01:37,831 - WARNING - No ticker data found for: 600581
+2026-06-07 19:01:38,216 - WARNING - No ticker data found for: 600713
+2026-06-07 19:01:38,671 - WARNING - No ticker data found for: 600987
+2026-06-07 19:01:39,577 - WARNING - No ticker data found for: 6076
+2026-06-07 19:01:39,778 - WARNING - No ticker data found for: 6079
+2026-06-07 19:01:40,367 - WARNING - No ticker data found for: 6264
+2026-06-07 19:01:41,280 - WARNING - No ticker data found for: 6608
+2026-06-07 19:01:41,530 - WARNING - No ticker data found for: 6616
+2026-06-07 19:01:42,850 - WARNING - No ticker data found for: 6998
+2026-06-07 19:01:44,514 - WARNING - No ticker data found for: 7UP
+2026-06-07 19:01:44,679 - WARNING - No ticker data found for: 8
+2026-06-07 19:05:37,969 - WARNING - No ticker data found for: A
+2026-06-07 19:05:38,161 - WARNING - No ticker data found for: A032040
+2026-06-07 19:06:18,559 - WARNING - No ticker data found for: ABUK
+2026-06-07 19:06:21,258 - WARNING - No ticker data found for: ACAMD
+2026-06-07 19:06:30,743 - WARNING - No ticker data found for: ACGC
+2026-06-07 19:08:04,721 - WARNING - No ticker data found for: AGP
+2026-06-07 19:08:40,685 - WARNING - No ticker data found for: AKHI
+2026-06-07 19:08:56,824 - WARNING - No ticker data found for: ALCN
+2026-06-07 19:09:44,167 - WARNING - No ticker data found for: ALQURAIN
+2026-06-07 19:10:21,876 - WARNING - No ticker data found for: AMOC
+2026-06-07 19:11:00,213 - WARNING - No ticker data found for: AOSL
+2026-06-07 19:11:39,823 - WARNING - No ticker data found for: ARCC
+2026-06-07 19:11:42,669 - WARNING - No ticker data found for: ARDT
+2026-06-07 19:13:49,814 - WARNING - No ticker data found for: AXPH
+2026-06-07 19:14:05,860 - WARNING - No ticker data found for: B
+2026-06-07 19:16:13,120 - WARNING - No ticker data found for: BIAT
+2026-06-07 19:17:57,980 - WARNING - No ticker data found for: BPG
+2026-06-07 19:18:13,916 - WARNING - No ticker data found for: BREB
+2026-06-07 19:18:14,815 - WARNING - No ticker data found for: BRES
+2026-06-07 19:18:27,785 - WARNING - No ticker data found for: BRPT
+2026-06-07 19:18:41,881 - WARNING - No ticker data found for: BSKP
+2026-06-07 19:19:16,703 - WARNING - No ticker data found for: BWE
+2026-06-07 19:19:16,940 - WARNING - No ticker data found for: BWG
+2026-06-07 19:19:18,351 - WARNING - No ticker data found for: BWMX
+2026-06-07 19:19:31,165 - WARNING - No ticker data found for: C
+2026-06-07 19:19:45,426 - WARNING - No ticker data found for: CADLR
+2026-06-07 19:19:59,620 - WARNING - No ticker data found for: CANPY
+2026-06-07 19:20:10,050 - WARNING - No ticker data found for: CASAGRC1
+2026-06-07 19:20:42,424 - WARNING - No ticker data found for: CCL.B
+2026-06-07 19:20:43,181 - WARNING - No ticker data found for: CCN
+2026-06-07 19:20:55,810 - WARNING - No ticker data found for: CDMO
+2026-06-07 19:21:16,641 - WARNING - No ticker data found for: CERA
+2026-06-07 19:21:32,001 - WARNING - No ticker data found for: CFT
+2026-06-07 19:22:08,386 - WARNING - No ticker data found for: CICH
+2026-06-07 19:22:09,167 - WARNING - No ticker data found for: CIEB
+2026-06-07 19:22:17,503 - WARNING - No ticker data found for: CIRA
+2026-06-07 19:23:09,566 - WARNING - No ticker data found for: CMRE
+2026-06-07 19:24:34,763 - WARNING - No ticker data found for: CRAV
+2026-06-07 19:24:36,643 - WARNING - No ticker data found for: CRBP2
+2026-06-07 19:24:52,525 - WARNING - No ticker data found for: CRTO
+2026-06-07 19:24:56,173 - WARNING - No ticker data found for: CSAG
+2026-06-07 19:25:28,178 - WARNING - No ticker data found for: CTRI
+2026-06-07 19:26:27,873 - WARNING - No ticker data found for: D
+2026-06-07 19:26:48,646 - WARNING - No ticker data found for: DBIS
+2026-06-07 19:27:34,920 - WARNING - No ticker data found for: DHO
+2026-06-07 19:27:37,034 - WARNING - No ticker data found for: DIAMONDBNK
+2026-06-07 19:28:29,875 - WARNING - No ticker data found for: DOMT
+2026-06-07 19:28:51,516 - WARNING - No ticker data found for: DSCW
+2026-06-07 19:28:53,521 - WARNING - No ticker data found for: DSGT
+2026-06-07 19:29:19,578 - WARNING - No ticker data found for: DWY
+2026-06-07 19:29:43,073 - WARNING - No ticker data found for: ECAP
+2026-06-07 19:29:44,983 - WARNING - No ticker data found for: ECHO
+2026-06-07 19:30:03,443 - WARNING - No ticker data found for: EFIC
+2026-06-07 19:30:04,298 - WARNING - No ticker data found for: EFIH
+2026-06-07 19:30:08,918 - WARNING - No ticker data found for: EGAL
+2026-06-07 19:30:09,154 - WARNING - No ticker data found for: EGBE
+2026-06-07 19:30:09,935 - WARNING - No ticker data found for: EGCH
+2026-06-07 19:30:19,138 - WARNING - No ticker data found for: EGTS
+2026-06-07 19:30:25,698 - WARNING - No ticker data found for: EIN
+2026-06-07 19:30:37,640 - WARNING - No ticker data found for: ELEC
+2026-06-07 19:30:45,300 - WARNING - No ticker data found for: ELKA
+2026-06-07 19:31:07,000 - ERROR - API rate limit exceeded (429) - stopping
+2026-06-07 19:31:07,332 - INFO - Final dataset saved to data/tickers_info.parquet with 82666 records
+2026-06-07 19:31:07,345 - INFO - Scraping completed
+2026-06-07 19:31:07,346 - INFO - Total processed: 11761
+2026-06-07 19:31:07,346 - INFO - Skipped (already exist): 5927
+2026-06-07 19:31:07,347 - INFO - Failed: 121, company names saved to data/failed_tickers.parquet
+2026-06-07 20:53:28,133 - INFO - Starting tickers info quering
+2026-06-07 20:53:28,139 - INFO - Loading input file: data/tickers.parquet
+2026-06-07 20:53:28,215 - INFO - Total rows in input Parquet: 14824
+2026-06-07 20:53:28,383 - INFO - Loaded existing data with 82666 records
+2026-06-07 20:53:28,524 - INFO - Loaded existing table with 82666 records
+2026-06-07 20:53:29,200 - ERROR - API rate limit exceeded (429) - stopping
+2026-06-07 20:53:29,567 - INFO - Final dataset saved to data/tickers_info.parquet with 82666 records
+2026-06-07 20:53:29,584 - INFO - Scraping completed
+2026-06-07 20:53:29,584 - INFO - Total processed: 75
+2026-06-07 20:53:29,584 - INFO - Skipped (already exist): 74
+2026-06-07 20:53:29,584 - INFO - Failed: 0, company names saved to data/failed_tickers.parquet
+2026-06-08 06:59:13,838 - INFO - Starting tickers info quering
+2026-06-08 06:59:13,840 - INFO - Loading input file: data/tickers.parquet
+2026-06-08 06:59:13,923 - INFO - Total rows in input Parquet: 14824
+2026-06-08 06:59:14,071 - INFO - Loaded existing data with 82666 records
+2026-06-08 06:59:14,168 - INFO - Loaded existing table with 82666 records
+2026-06-08 06:59:14,914 - WARNING - No ticker data found for: 000623
+2026-06-08 06:59:15,234 - WARNING - No ticker data found for: 000698
+2026-06-08 06:59:15,499 - WARNING - No ticker data found for: 000707
+2026-06-08 06:59:15,918 - WARNING - No ticker data found for: 000831
+2026-06-08 06:59:16,542 - WARNING - No ticker data found for: 002019
+2026-06-08 06:59:16,818 - WARNING - No ticker data found for: 002037
+2026-06-08 06:59:17,111 - WARNING - No ticker data found for: 002082
+2026-06-08 06:59:17,576 - WARNING - No ticker data found for: 002234
+2026-06-08 06:59:17,853 - WARNING - No ticker data found for: 002258
+2026-06-08 06:59:18,246 - WARNING - No ticker data found for: 002333
+2026-06-08 06:59:18,553 - WARNING - No ticker data found for: 002369
+2026-06-08 06:59:18,898 - WARNING - No ticker data found for: 002414
+2026-06-08 06:59:19,313 - WARNING - No ticker data found for: 002457
+2026-06-08 06:59:19,971 - WARNING - No ticker data found for: 002632
+2026-06-08 06:59:20,197 - WARNING - No ticker data found for: 002644
+2026-06-08 06:59:20,618 - WARNING - No ticker data found for: 002925
+2026-06-08 06:59:22,057 - WARNING - No ticker data found for: 015860
+2026-06-08 06:59:24,480 - WARNING - No ticker data found for: 1
+2026-06-08 06:59:24,862 - WARNING - No ticker data found for: 104200
+2026-06-08 06:59:28,283 - WARNING - No ticker data found for: 2
+2026-06-08 06:59:29,001 - WARNING - No ticker data found for: 2142
+2026-06-08 06:59:29,374 - WARNING - No ticker data found for: 2180
+2026-06-08 06:59:29,612 - WARNING - No ticker data found for: 2185
+2026-06-08 06:59:30,239 - WARNING - No ticker data found for: 2310
+2026-06-08 06:59:32,654 - WARNING - No ticker data found for: 3
+2026-06-08 06:59:33,143 - WARNING - No ticker data found for: 300177
+2026-06-08 06:59:33,473 - WARNING - No ticker data found for: 300278
+2026-06-08 06:59:34,191 - WARNING - No ticker data found for: 300979
+2026-06-08 06:59:35,930 - WARNING - No ticker data found for: 353810
+2026-06-08 06:59:37,296 - WARNING - No ticker data found for: 4
+2026-06-08 06:59:37,985 - WARNING - No ticker data found for: 4190
+2026-06-08 06:59:38,941 - WARNING - No ticker data found for: 4564
+2026-06-08 06:59:41,175 - WARNING - No ticker data found for: 507205
+2026-06-08 06:59:41,796 - WARNING - No ticker data found for: 5143
+2026-06-08 06:59:42,191 - WARNING - No ticker data found for: 5194
+2026-06-08 06:59:44,476 - WARNING - No ticker data found for: 536507
+2026-06-08 06:59:44,694 - WARNING - No ticker data found for: 5387
+2026-06-08 06:59:45,527 - WARNING - No ticker data found for: 542773
+2026-06-08 06:59:45,774 - WARNING - No ticker data found for: 543210
+2026-06-08 06:59:46,609 - WARNING - No ticker data found for: 544042
+2026-06-08 06:59:47,374 - WARNING - No ticker data found for: 564
+2026-06-08 06:59:48,193 - WARNING - No ticker data found for: 6
+2026-06-08 06:59:48,460 - WARNING - No ticker data found for: 600037
+2026-06-08 06:59:48,710 - WARNING - No ticker data found for: 600058
+2026-06-08 06:59:49,009 - WARNING - No ticker data found for: 600116
+2026-06-08 06:59:49,227 - WARNING - No ticker data found for: 600117
+2026-06-08 06:59:49,587 - WARNING - No ticker data found for: 600199
+2026-06-08 06:59:50,043 - WARNING - No ticker data found for: 600388
+2026-06-08 06:59:50,473 - WARNING - No ticker data found for: 600528
+2026-06-08 06:59:50,748 - WARNING - No ticker data found for: 600581
+2026-06-08 06:59:51,205 - WARNING - No ticker data found for: 600713
+2026-06-08 06:59:51,750 - WARNING - No ticker data found for: 600987
+2026-06-08 06:59:52,833 - WARNING - No ticker data found for: 6076
+2026-06-08 06:59:53,075 - WARNING - No ticker data found for: 6079
+2026-06-08 06:59:53,823 - WARNING - No ticker data found for: 6264
+2026-06-08 06:59:55,028 - WARNING - No ticker data found for: 6608
+2026-06-08 06:59:55,273 - WARNING - No ticker data found for: 6616
+2026-06-08 06:59:57,035 - WARNING - No ticker data found for: 6998
+2026-06-08 06:59:59,260 - WARNING - No ticker data found for: 7UP
+2026-06-08 06:59:59,413 - WARNING - No ticker data found for: 8
+2026-06-08 07:00:04,355 - WARNING - No ticker data found for: A
+2026-06-08 07:00:04,593 - WARNING - No ticker data found for: A032040
+2026-06-08 07:00:05,300 - WARNING - No ticker data found for: ABUK
+2026-06-08 07:00:05,594 - WARNING - No ticker data found for: ACAMD
+2026-06-08 07:00:05,905 - WARNING - No ticker data found for: ACGC
+2026-06-08 07:00:07,117 - WARNING - No ticker data found for: AGP
+2026-06-08 07:00:07,715 - WARNING - No ticker data found for: AKHI
+2026-06-08 07:00:08,121 - WARNING - No ticker data found for: ALCN
+2026-06-08 07:00:08,763 - WARNING - No ticker data found for: ALQURAIN
+2026-06-08 07:00:09,358 - WARNING - No ticker data found for: AMOC
+2026-06-08 07:00:09,972 - WARNING - No ticker data found for: AOSL
+2026-06-08 07:00:10,569 - WARNING - No ticker data found for: ARCC
+2026-06-08 07:00:10,832 - WARNING - No ticker data found for: ARDT
+2026-06-08 07:00:12,289 - WARNING - No ticker data found for: AXPH
+2026-06-08 07:00:12,648 - WARNING - No ticker data found for: B
+2026-06-08 07:00:14,078 - WARNING - No ticker data found for: BIAT
+2026-06-08 07:00:15,218 - WARNING - No ticker data found for: BPG
+2026-06-08 07:00:15,602 - WARNING - No ticker data found for: BREB
+2026-06-08 07:00:15,820 - WARNING - No ticker data found for: BRES
+2026-06-08 07:00:16,147 - WARNING - No ticker data found for: BRPT
+2026-06-08 07:00:16,490 - WARNING - No ticker data found for: BSKP
+2026-06-08 07:00:17,048 - WARNING - No ticker data found for: BWE
+2026-06-08 07:00:17,290 - WARNING - No ticker data found for: BWG
+2026-06-08 07:00:17,555 - WARNING - No ticker data found for: BWMX
+2026-06-08 07:00:17,848 - WARNING - No ticker data found for: C
+2026-06-08 07:00:18,203 - WARNING - No ticker data found for: CADLR
+2026-06-08 07:00:18,570 - WARNING - No ticker data found for: CANPY
+2026-06-08 07:00:18,869 - WARNING - No ticker data found for: CASAGRC1
+2026-06-08 07:00:19,433 - WARNING - No ticker data found for: CCL.B
+2026-06-08 07:00:19,672 - WARNING - No ticker data found for: CCN
+2026-06-08 07:00:19,987 - WARNING - No ticker data found for: CDMO
+2026-06-08 07:00:20,454 - WARNING - No ticker data found for: CERA
+2026-06-08 07:00:20,832 - WARNING - No ticker data found for: CFT
+2026-06-08 07:00:21,427 - WARNING - No ticker data found for: CICH
+2026-06-08 07:00:21,660 - WARNING - No ticker data found for: CIEB
+2026-06-08 07:00:21,954 - WARNING - No ticker data found for: CIRA
+2026-06-08 07:00:22,665 - WARNING - No ticker data found for: CMRE
+2026-06-08 07:00:23,681 - WARNING - No ticker data found for: CRAV
+2026-06-08 07:00:23,909 - WARNING - No ticker data found for: CRBP2
+2026-06-08 07:00:24,236 - WARNING - No ticker data found for: CRTO
+2026-06-08 07:00:24,470 - WARNING - No ticker data found for: CSAG
+2026-06-08 07:00:25,002 - WARNING - No ticker data found for: CTRI
+2026-06-08 07:00:25,748 - WARNING - No ticker data found for: D
+2026-06-08 07:00:26,168 - WARNING - No ticker data found for: DBIS
+2026-06-08 07:00:26,848 - WARNING - No ticker data found for: DHO
+2026-06-08 07:00:27,120 - WARNING - No ticker data found for: DIAMONDBNK
+2026-06-08 07:00:27,881 - WARNING - No ticker data found for: DOMT
+2026-06-08 07:00:28,303 - WARNING - No ticker data found for: DSCW
+2026-06-08 07:00:28,512 - WARNING - No ticker data found for: DSGT
+2026-06-08 07:00:29,017 - WARNING - No ticker data found for: DWY
+2026-06-08 07:00:29,454 - WARNING - No ticker data found for: ECAP
+2026-06-08 07:00:29,686 - WARNING - No ticker data found for: ECHO
+2026-06-08 07:00:30,101 - WARNING - No ticker data found for: EFIC
+2026-06-08 07:00:30,305 - WARNING - No ticker data found for: EFIH
+2026-06-08 07:00:30,571 - WARNING - No ticker data found for: EGAL
+2026-06-08 07:00:30,756 - WARNING - No ticker data found for: EGBE
+2026-06-08 07:00:30,988 - WARNING - No ticker data found for: EGCH
+2026-06-08 07:00:31,269 - WARNING - No ticker data found for: EGTS
+2026-06-08 07:00:31,519 - WARNING - No ticker data found for: EIN
+2026-06-08 07:00:31,831 - WARNING - No ticker data found for: ELEC
+2026-06-08 07:00:32,102 - WARNING - No ticker data found for: ELKA
+2026-06-08 07:00:33,064 - WARNING - No ticker data found for: EMFD
+2026-06-08 07:01:34,401 - WARNING - No ticker data found for: EQD
+2026-06-08 07:02:03,436 - WARNING - No ticker data found for: ESRS
+2026-06-08 07:02:13,160 - WARNING - No ticker data found for: ETIVF
+2026-06-08 07:03:12,607 - WARNING - No ticker data found for: F
+2026-06-08 07:03:23,495 - WARNING - No ticker data found for: FALABEC1
+2026-06-08 07:03:42,869 - WARNING - No ticker data found for: FCMB
+2026-06-08 07:04:32,580 - WARNING - No ticker data found for: FIDELITYBK
+2026-06-08 07:04:54,467 - WARNING - No ticker data found for: FLOURMILL
+2026-06-08 07:06:24,430 - WARNING - No ticker data found for: G
+2026-06-08 07:06:36,703 - WARNING - No ticker data found for: GBCO
+2026-06-08 07:06:55,607 - WARNING - No ticker data found for: GDWA
+2026-06-08 07:06:56,527 - WARNING - No ticker data found for: GDYN
+2026-06-08 07:07:01,544 - WARNING - No ticker data found for: GEF
+2026-06-08 07:09:24,172 - WARNING - No ticker data found for: GTS
+2026-06-08 07:09:26,997 - WARNING - No ticker data found for: GUBRA
+2026-06-08 07:09:46,004 - WARNING - No ticker data found for: H
+2026-06-08 07:09:49,135 - WARNING - No ticker data found for: H24
+2026-06-08 07:09:58,815 - WARNING - No ticker data found for: HALP
+2026-06-08 07:10:19,738 - WARNING - No ticker data found for: HCW
+2026-06-08 07:10:21,276 - WARNING - No ticker data found for: HDBK
+2026-06-08 07:10:33,156 - WARNING - No ticker data found for: HELI
+2026-06-08 07:10:35,215 - WARNING - No ticker data found for: HEMRAJ
+2026-06-08 07:11:46,470 - WARNING - No ticker data found for: HPS
+2026-06-08 07:15:11,948 - WARNING - No ticker data found for: IRAX
+2026-06-08 07:15:36,267 - WARNING - No ticker data found for: ISPH
+2026-06-08 07:16:04,635 - WARNING - No ticker data found for: J
+2026-06-08 07:16:56,079 - WARNING - No ticker data found for: JTEL
+2026-06-08 07:16:57,640 - WARNING - No ticker data found for: JUFO
+2026-06-08 07:16:57,862 - WARNING - No ticker data found for: JUN3
+2026-06-08 07:17:05,162 - WARNING - No ticker data found for: K
+2026-06-08 07:17:46,000 - WARNING - No ticker data found for: KELYA
+2026-06-08 07:18:18,430 - WARNING - No ticker data found for: KLC
+2026-06-08 07:18:54,725 - WARNING - No ticker data found for: KPLC
+2026-06-08 07:19:16,689 - WARNING - No ticker data found for: KSB
+2026-06-08 07:19:36,033 - WARNING - No ticker data found for: L
+2026-06-08 07:20:02,951 - WARNING - No ticker data found for: LBV
+2026-06-08 07:21:21,178 - WARNING - No ticker data found for: LNDOR
+2026-06-08 07:21:42,271 - WARNING - No ticker data found for: LOTO
+2026-06-08 07:22:02,438 - WARNING - No ticker data found for: LSNG
+2026-06-08 07:22:20,679 - WARNING - No ticker data found for: LUSURC1
+2026-06-08 07:22:40,849 - WARNING - No ticker data found for: M
+2026-06-08 07:23:15,035 - WARNING - No ticker data found for: MASR
+2026-06-08 07:23:41,249 - WARNING - No ticker data found for: MCCS
+2026-06-08 07:23:43,049 - WARNING - No ticker data found for: MCGS
+2026-06-08 07:23:48,836 - WARNING - No ticker data found for: MCQE
+2026-06-08 07:23:50,829 - WARNING - No ticker data found for: MCRO
+2026-06-08 07:25:12,323 - WARNING - No ticker data found for: MICH
+2026-06-08 07:25:21,621 - WARNING - No ticker data found for: MIPH
+2026-06-08 07:25:26,786 - WARNING - No ticker data found for: MKC
+2026-06-08 07:26:10,639 - WARNING - No ticker data found for: MODON
+2026-06-08 07:26:12,657 - WARNING - No ticker data found for: MOIL
+2026-06-08 07:26:14,119 - WARNING - No ticker data found for: MOLYMET
+2026-06-08 07:26:32,340 - WARNING - No ticker data found for: MPHC
+2026-06-08 07:27:32,040 - WARNING - No ticker data found for: MTIE
+2026-06-08 07:27:42,030 - WARNING - No ticker data found for: MTSR
+2026-06-08 07:28:19,352 - WARNING - No ticker data found for: N
+2026-06-08 07:28:23,376 - WARNING - No ticker data found for: None
+2026-06-08 07:28:25,638 - WARNING - No ticker data found for: NAKL
+2026-06-08 07:28:40,657 - WARNING - No ticker data found for: NBS
+2026-06-08 07:28:43,568 - WARNING - No ticker data found for: NCGC
+2026-06-08 07:29:18,544 - WARNING - No ticker data found for: NEXTA
+2026-06-08 07:29:43,611 - WARNING - No ticker data found for: NLAB
+2026-06-08 07:29:44,431 - WARNING - No ticker data found for: NLCS
+2026-06-08 07:29:57,890 - WARNING - No ticker data found for: NOBINA
+2026-06-08 07:30:20,702 - WARNING - No ticker data found for: NRK
+2026-06-08 07:30:34,799 - WARNING - No ticker data found for: NTBLQ
+2026-06-08 07:31:11,311 - WARNING - No ticker data found for: NVTS
+2026-06-08 07:31:41,917 - WARNING - No ticker data found for: O
+2026-06-08 07:31:51,991 - WARNING - No ticker data found for: OCAI
+2026-06-08 07:31:52,715 - WARNING - No ticker data found for: OCDI
+2026-06-08 07:32:24,923 - WARNING - No ticker data found for: OLFI
+2026-06-08 07:33:06,606 - WARNING - No ticker data found for: ORGO
+2026-06-08 07:33:06,810 - WARNING - No ticker data found for: ORHD
+2026-06-08 07:33:18,045 - WARNING - No ticker data found for: ORWE
+2026-06-08 07:33:18,284 - WARNING - No ticker data found for: ORYGENC1
+2026-06-08 07:33:32,809 - WARNING - No ticker data found for: OTH
+2026-06-08 07:33:37,945 - WARNING - No ticker data found for: OUL
+2026-06-08 07:33:53,930 - WARNING - No ticker data found for: P
+2026-06-08 07:33:56,972 - WARNING - No ticker data found for: P911
+2026-06-08 07:33:57,951 - WARNING - No ticker data found for: PA8
+2026-06-08 07:34:01,085 - WARNING - No ticker data found for: PACH
+2026-06-08 07:34:01,908 - WARNING - No ticker data found for: PACS
+2026-06-08 07:34:07,044 - WARNING - No ticker data found for: PAH3
+2026-06-08 07:34:08,445 - WARNING - No ticker data found for: PAM
+2026-06-08 07:34:48,489 - WARNING - No ticker data found for: PCVFF
+2026-06-08 07:35:45,672 - WARNING - No ticker data found for: PHDC
+2026-06-08 07:37:21,739 - WARNING - No ticker data found for: POUL
+2026-06-08 07:37:46,022 - WARNING - No ticker data found for: PRDC
+2026-06-08 07:39:20,429 - WARNING - No ticker data found for: Q
+2026-06-08 07:39:34,903 - WARNING - No ticker data found for: QFLS
+2026-06-08 07:39:37,747 - WARNING - No ticker data found for: QIBK
+2026-06-08 07:39:37,967 - WARNING - No ticker data found for: QIGD
+2026-06-08 07:39:38,198 - WARNING - No ticker data found for: QIIK
+2026-06-08 07:39:38,414 - WARNING - No ticker data found for: QIMD
+2026-06-08 07:39:44,463 - WARNING - No ticker data found for: QNBE
+2026-06-08 07:39:45,235 - WARNING - No ticker data found for: QNCD
+2026-06-08 07:39:59,972 - WARNING - No ticker data found for: R
+2026-06-08 07:40:06,145 - WARNING - No ticker data found for: RACC
+2026-06-08 07:40:25,690 - WARNING - No ticker data found for: RAYA
+2026-06-08 07:40:54,434 - WARNING - No ticker data found for: RDS
+2026-06-08 07:41:52,391 - WARNING - No ticker data found for: RIS
+2026-06-08 07:42:11,166 - WARNING - No ticker data found for: RMDA
+2026-06-08 07:42:32,331 - WARNING - No ticker data found for: ROCTEC
+2026-06-08 07:42:49,971 - WARNING - No ticker data found for: RPI
+2026-06-08 07:43:03,791 - WARNING - No ticker data found for: RSGN
+2026-06-08 07:43:15,549 - WARNING - No ticker data found for: RTVC
+2026-06-08 07:43:48,073 - WARNING - No ticker data found for: S
+2026-06-08 07:44:08,252 - WARNING - No ticker data found for: SAGAC1
+2026-06-08 07:44:31,591 - WARNING - No ticker data found for: SAUD
+2026-06-08 07:44:52,881 - WARNING - No ticker data found for: SBY
+2026-06-08 07:45:15,896 - WARNING - No ticker data found for: SCOTIAC1
+2026-06-08 07:46:25,323 - WARNING - No ticker data found for: SFTLF
+2026-06-08 07:47:59,172 - WARNING - No ticker data found for: SKPC
+2026-06-08 07:48:35,642 - WARNING - No ticker data found for: SMED
+2026-06-08 07:49:03,328 - WARNING - No ticker data found for: SNDX
+2026-06-08 07:49:39,885 - WARNING - No ticker data found for: SOT
+2026-06-08 07:49:58,938 - WARNING - No ticker data found for: SPO1T
+2026-06-08 07:51:27,124 - WARNING - No ticker data found for: STPAP
+2026-06-08 07:51:37,382 - WARNING - No ticker data found for: SUCE
+2026-06-08 07:51:37,582 - WARNING - No ticker data found for: SUGR
+2026-06-08 07:51:54,238 - WARNING - No ticker data found for: SVCE
+2026-06-08 07:52:06,420 - WARNING - No ticker data found for: SWDY
+2026-06-08 07:52:38,708 - WARNING - No ticker data found for: T
+2026-06-08 07:52:49,100 - WARNING - No ticker data found for: TALM
+2026-06-08 07:53:19,379 - WARNING - No ticker data found for: TCPIF
+2026-06-08 07:54:46,958 - ERROR - API rate limit exceeded (429) - stopping
+2026-06-08 07:54:47,278 - INFO - Final dataset saved to data/tickers_info.parquet with 123124 records
+2026-06-08 07:54:47,297 - INFO - Scraping completed
+2026-06-08 07:54:47,298 - INFO - Total processed: 18629
+2026-06-08 07:54:47,298 - INFO - Skipped (already exist): 8875
+2026-06-08 07:54:47,298 - INFO - Failed: 247, company names saved to data/failed_tickers.parquet
+2026-06-08 07:54:47,319 - INFO - Failed tickers saved to data/failed_tickers.parquet
+2026-06-09 07:09:00,177 - INFO - Starting tickers info quering
+2026-06-09 07:09:00,177 - INFO - Loading input file: data/tickers.parquet
+2026-06-09 07:09:01,104 - INFO - Total rows in input Parquet: 14824
+2026-06-09 07:09:01,286 - INFO - Loaded existing data with 123124 records
+2026-06-09 07:09:01,446 - INFO - Loaded existing table with 123124 records
+2026-06-09 07:09:02,530 - WARNING - No ticker data found for: 000623
+2026-06-09 07:09:02,949 - WARNING - No ticker data found for: 000698
+2026-06-09 07:09:03,197 - WARNING - No ticker data found for: 000707
+2026-06-09 07:09:03,795 - WARNING - No ticker data found for: 000831
+2026-06-09 07:09:05,193 - WARNING - No ticker data found for: 002019
+2026-06-09 07:09:05,511 - WARNING - No ticker data found for: 002037
+2026-06-09 07:09:05,911 - WARNING - No ticker data found for: 002082
+2026-06-09 07:09:06,747 - WARNING - No ticker data found for: 002234
+2026-06-09 07:09:07,045 - WARNING - No ticker data found for: 002258
+2026-06-09 07:09:07,817 - WARNING - No ticker data found for: 002333
+2026-06-09 07:09:08,210 - WARNING - No ticker data found for: 002369
+2026-06-09 07:09:08,811 - WARNING - No ticker data found for: 002414
+2026-06-09 07:09:09,191 - WARNING - No ticker data found for: 002457
+2026-06-09 07:09:09,832 - WARNING - No ticker data found for: 002632
+2026-06-09 07:09:10,050 - WARNING - No ticker data found for: 002644
+2026-06-09 07:09:10,531 - WARNING - No ticker data found for: 002925
+2026-06-09 07:09:12,590 - WARNING - No ticker data found for: 015860
+2026-06-09 07:09:16,042 - WARNING - No ticker data found for: 1
+2026-06-09 07:09:16,471 - WARNING - No ticker data found for: 104200
+2026-06-09 07:09:21,089 - WARNING - No ticker data found for: 2
+2026-06-09 07:09:22,044 - WARNING - No ticker data found for: 2142
+2026-06-09 07:09:22,432 - WARNING - No ticker data found for: 2180
+2026-06-09 07:09:22,696 - WARNING - No ticker data found for: 2185
+2026-06-09 07:09:23,494 - WARNING - No ticker data found for: 2310
+2026-06-09 07:09:26,787 - WARNING - No ticker data found for: 3
+2026-06-09 07:09:27,376 - WARNING - No ticker data found for: 300177
+2026-06-09 07:09:27,734 - WARNING - No ticker data found for: 300278
+2026-06-09 07:09:28,693 - WARNING - No ticker data found for: 300979
+2026-06-09 07:09:31,003 - WARNING - No ticker data found for: 353810
+2026-06-09 07:09:32,935 - WARNING - No ticker data found for: 4
+2026-06-09 07:09:33,826 - WARNING - No ticker data found for: 4190
+2026-06-09 07:09:35,209 - WARNING - No ticker data found for: 4564
+2026-06-09 07:09:38,231 - WARNING - No ticker data found for: 507205
+2026-06-09 07:09:38,941 - WARNING - No ticker data found for: 5143
+2026-06-09 07:09:39,381 - WARNING - No ticker data found for: 5194
+2026-06-09 07:09:42,629 - WARNING - No ticker data found for: 536507
+2026-06-09 07:09:42,869 - WARNING - No ticker data found for: 5387
+2026-06-09 07:09:44,058 - WARNING - No ticker data found for: 542773
+2026-06-09 07:09:44,319 - WARNING - No ticker data found for: 543210
+2026-06-09 07:09:45,393 - WARNING - No ticker data found for: 544042
+2026-06-09 07:09:46,491 - WARNING - No ticker data found for: 564
+2026-06-09 07:09:47,464 - WARNING - No ticker data found for: 6
+2026-06-09 07:09:47,771 - WARNING - No ticker data found for: 600037
+2026-06-09 07:09:48,009 - WARNING - No ticker data found for: 600058
+2026-06-09 07:09:48,396 - WARNING - No ticker data found for: 600116
+2026-06-09 07:09:48,608 - WARNING - No ticker data found for: 600117
+2026-06-09 07:09:49,056 - WARNING - No ticker data found for: 600199
+2026-06-09 07:09:49,615 - WARNING - No ticker data found for: 600388
+2026-06-09 07:09:50,135 - WARNING - No ticker data found for: 600528
+2026-06-09 07:09:50,459 - WARNING - No ticker data found for: 600581
+2026-06-09 07:09:51,037 - WARNING - No ticker data found for: 600713
+2026-06-09 07:09:51,815 - WARNING - No ticker data found for: 600987
+2026-06-09 07:09:53,425 - WARNING - No ticker data found for: 6076
+2026-06-09 07:09:53,659 - WARNING - No ticker data found for: 6079
+2026-06-09 07:09:54,600 - WARNING - No ticker data found for: 6264
+2026-06-09 07:09:56,138 - WARNING - No ticker data found for: 6608
+2026-06-09 07:09:56,391 - WARNING - No ticker data found for: 6616
+2026-06-09 07:09:58,770 - WARNING - No ticker data found for: 6998
+2026-06-09 07:10:01,953 - WARNING - No ticker data found for: 7UP
+2026-06-09 07:10:02,113 - WARNING - No ticker data found for: 8
+2026-06-09 07:10:08,719 - WARNING - No ticker data found for: A
+2026-06-09 07:10:08,939 - WARNING - No ticker data found for: A032040
+2026-06-09 07:10:09,702 - WARNING - No ticker data found for: ABUK
+2026-06-09 07:10:09,955 - WARNING - No ticker data found for: ACAMD
+2026-06-09 07:10:10,280 - WARNING - No ticker data found for: ACGC
+2026-06-09 07:10:11,854 - WARNING - No ticker data found for: AGP
+2026-06-09 07:10:12,574 - WARNING - No ticker data found for: AKHI
+2026-06-09 07:10:13,031 - WARNING - No ticker data found for: ALCN
+2026-06-09 07:10:13,902 - WARNING - No ticker data found for: ALQURAIN
+2026-06-09 07:10:14,636 - WARNING - No ticker data found for: AMOC
+2026-06-09 07:10:15,491 - WARNING - No ticker data found for: AOSL
+2026-06-09 07:10:16,301 - WARNING - No ticker data found for: ARCC
+2026-06-09 07:10:16,551 - WARNING - No ticker data found for: ARDT
+2026-06-09 07:10:18,596 - WARNING - No ticker data found for: AXPH
+2026-06-09 07:10:18,995 - WARNING - No ticker data found for: B
+2026-06-09 07:10:21,097 - WARNING - No ticker data found for: BIAT
+2026-06-09 07:10:22,889 - WARNING - No ticker data found for: BPG
+2026-06-09 07:10:23,392 - WARNING - No ticker data found for: BREB
+2026-06-09 07:10:23,617 - WARNING - No ticker data found for: BRES
+2026-06-09 07:10:24,002 - WARNING - No ticker data found for: BRPT
+2026-06-09 07:10:24,473 - WARNING - No ticker data found for: BSKP
+2026-06-09 07:10:25,182 - WARNING - No ticker data found for: BWE
+2026-06-09 07:10:25,391 - WARNING - No ticker data found for: BWG
+2026-06-09 07:10:25,612 - WARNING - No ticker data found for: BWMX
+2026-06-09 07:10:26,053 - WARNING - No ticker data found for: C
+2026-06-09 07:10:26,451 - WARNING - No ticker data found for: CADLR
+2026-06-09 07:10:26,844 - WARNING - No ticker data found for: CANPY
+2026-06-09 07:10:27,177 - WARNING - No ticker data found for: CASAGRC1
+2026-06-09 07:10:27,798 - WARNING - No ticker data found for: CCL.B
+2026-06-09 07:10:28,026 - WARNING - No ticker data found for: CCN
+2026-06-09 07:10:28,395 - WARNING - No ticker data found for: CDMO
+2026-06-09 07:10:28,937 - WARNING - No ticker data found for: CERA
+2026-06-09 07:10:29,392 - WARNING - No ticker data found for: CFT
+2026-06-09 07:10:30,140 - WARNING - No ticker data found for: CICH
+2026-06-09 07:10:30,333 - WARNING - No ticker data found for: CIEB
+2026-06-09 07:10:30,676 - WARNING - No ticker data found for: CIRA
+2026-06-09 07:10:31,520 - WARNING - No ticker data found for: CMRE
+2026-06-09 07:10:32,775 - WARNING - No ticker data found for: CRAV
+2026-06-09 07:10:33,002 - WARNING - No ticker data found for: CRBP2
+2026-06-09 07:10:33,413 - WARNING - No ticker data found for: CRTO
+2026-06-09 07:10:33,672 - WARNING - No ticker data found for: CSAG
+2026-06-09 07:10:34,318 - WARNING - No ticker data found for: CTRI
+2026-06-09 07:10:35,251 - WARNING - No ticker data found for: D
+2026-06-09 07:10:35,732 - WARNING - No ticker data found for: DBIS
+2026-06-09 07:10:36,544 - WARNING - No ticker data found for: DHO
+2026-06-09 07:10:36,782 - WARNING - No ticker data found for: DIAMONDBNK
+2026-06-09 07:10:37,716 - WARNING - No ticker data found for: DOMT
+2026-06-09 07:10:38,312 - WARNING - No ticker data found for: DSCW
+2026-06-09 07:10:38,543 - WARNING - No ticker data found for: DSGT
+2026-06-09 07:10:39,203 - WARNING - No ticker data found for: DWY
+2026-06-09 07:10:39,708 - WARNING - No ticker data found for: ECAP
+2026-06-09 07:10:39,952 - WARNING - No ticker data found for: ECHO
+2026-06-09 07:10:40,402 - WARNING - No ticker data found for: EFIC
+2026-06-09 07:10:40,617 - WARNING - No ticker data found for: EFIH
+2026-06-09 07:10:40,898 - WARNING - No ticker data found for: EGAL
+2026-06-09 07:10:41,101 - WARNING - No ticker data found for: EGBE
+2026-06-09 07:10:41,305 - WARNING - No ticker data found for: EGCH
+2026-06-09 07:10:41,635 - WARNING - No ticker data found for: EGTS
+2026-06-09 07:10:41,954 - WARNING - No ticker data found for: EIN
+2026-06-09 07:10:42,327 - WARNING - No ticker data found for: ELEC
+2026-06-09 07:10:42,653 - WARNING - No ticker data found for: ELKA
+2026-06-09 07:10:43,151 - WARNING - No ticker data found for: EMFD
+2026-06-09 07:10:44,091 - WARNING - No ticker data found for: EQD
+2026-06-09 07:10:44,622 - WARNING - No ticker data found for: ESRS
+2026-06-09 07:10:44,951 - WARNING - No ticker data found for: ETIVF
+2026-06-09 07:10:45,903 - WARNING - No ticker data found for: F
+2026-06-09 07:10:46,243 - WARNING - No ticker data found for: FALABEC1
+2026-06-09 07:10:46,692 - WARNING - No ticker data found for: FCMB
+2026-06-09 07:10:47,516 - WARNING - No ticker data found for: FIDELITYBK
+2026-06-09 07:10:47,967 - WARNING - No ticker data found for: FLOURMILL
+2026-06-09 07:10:49,170 - WARNING - No ticker data found for: G
+2026-06-09 07:10:49,545 - WARNING - No ticker data found for: GBCO
+2026-06-09 07:10:49,966 - WARNING - No ticker data found for: GDWA
+2026-06-09 07:10:50,219 - WARNING - No ticker data found for: GDYN
+2026-06-09 07:10:50,493 - WARNING - No ticker data found for: GEF
+2026-06-09 07:10:52,652 - WARNING - No ticker data found for: GTS
+2026-06-09 07:10:52,886 - WARNING - No ticker data found for: GUBRA
+2026-06-09 07:10:53,287 - WARNING - No ticker data found for: H
+2026-06-09 07:10:53,542 - WARNING - No ticker data found for: H24
+2026-06-09 07:10:53,864 - WARNING - No ticker data found for: HALP
+2026-06-09 07:10:54,364 - WARNING - No ticker data found for: HCW
+2026-06-09 07:10:54,617 - WARNING - No ticker data found for: HDBK
+2026-06-09 07:10:54,977 - WARNING - No ticker data found for: HELI
+2026-06-09 07:10:55,237 - WARNING - No ticker data found for: HEMRAJ
+2026-06-09 07:10:56,439 - WARNING - No ticker data found for: HPS
+2026-06-09 07:10:59,523 - WARNING - No ticker data found for: IRAX
+2026-06-09 07:11:00,150 - WARNING - No ticker data found for: ISPH
+2026-06-09 07:11:00,715 - WARNING - No ticker data found for: J
+2026-06-09 07:11:01,633 - WARNING - No ticker data found for: JTEL
+2026-06-09 07:11:01,868 - WARNING - No ticker data found for: JUFO
+2026-06-09 07:11:02,083 - WARNING - No ticker data found for: JUN3
+2026-06-09 07:11:02,329 - WARNING - No ticker data found for: K
+2026-06-09 07:11:03,153 - WARNING - No ticker data found for: KELYA
+2026-06-09 07:11:03,815 - WARNING - No ticker data found for: KLC
+2026-06-09 07:11:04,485 - WARNING - No ticker data found for: KPLC
+2026-06-09 07:11:04,961 - WARNING - No ticker data found for: KSB
+2026-06-09 07:11:05,397 - WARNING - No ticker data found for: L
+2026-06-09 07:11:05,999 - WARNING - No ticker data found for: LBV
+2026-06-09 07:11:07,050 - WARNING - No ticker data found for: LNDOR
+2026-06-09 07:11:07,492 - WARNING - No ticker data found for: LOTO
+2026-06-09 07:11:07,913 - WARNING - No ticker data found for: LSNG
+2026-06-09 07:11:08,322 - WARNING - No ticker data found for: LUSURC1
+2026-06-09 07:11:08,695 - WARNING - No ticker data found for: M
+2026-06-09 07:11:09,349 - WARNING - No ticker data found for: MASR
+2026-06-09 07:11:09,876 - WARNING - No ticker data found for: MCCS
+2026-06-09 07:11:10,096 - WARNING - No ticker data found for: MCGS
+2026-06-09 07:11:10,435 - WARNING - No ticker data found for: MCQE
+2026-06-09 07:11:10,690 - WARNING - No ticker data found for: MCRO
+2026-06-09 07:11:11,983 - WARNING - No ticker data found for: MICH
+2026-06-09 07:11:12,306 - WARNING - No ticker data found for: MIPH
+2026-06-09 07:11:12,581 - WARNING - No ticker data found for: MKC
+2026-06-09 07:11:13,248 - WARNING - No ticker data found for: MODON
+2026-06-09 07:11:13,520 - WARNING - No ticker data found for: MOIL
+2026-06-09 07:11:13,745 - WARNING - No ticker data found for: MOLYMET
+2026-06-09 07:11:14,203 - WARNING - No ticker data found for: MPHC
+2026-06-09 07:11:15,066 - WARNING - No ticker data found for: MTIE
+2026-06-09 07:11:15,422 - WARNING - No ticker data found for: MTSR
+2026-06-09 07:11:16,132 - WARNING - No ticker data found for: N
+2026-06-09 07:11:16,395 - WARNING - No ticker data found for: None
+2026-06-09 07:11:16,628 - WARNING - No ticker data found for: NAKL
+2026-06-09 07:11:17,031 - WARNING - No ticker data found for: NBS
+2026-06-09 07:11:17,256 - WARNING - No ticker data found for: NCGC
+2026-06-09 07:11:18,031 - WARNING - No ticker data found for: NEXTA
+2026-06-09 07:11:18,526 - WARNING - No ticker data found for: NLAB
+2026-06-09 07:11:18,741 - WARNING - No ticker data found for: NLCS
+2026-06-09 07:11:19,175 - WARNING - No ticker data found for: NOBINA
+2026-06-09 07:11:19,643 - WARNING - No ticker data found for: NRK
+2026-06-09 07:11:20,053 - WARNING - No ticker data found for: NTBLQ
+2026-06-09 07:11:20,647 - WARNING - No ticker data found for: NVTS
+2026-06-09 07:11:21,213 - WARNING - No ticker data found for: O
+2026-06-09 07:11:21,572 - WARNING - No ticker data found for: OCAI
+2026-06-09 07:11:21,793 - WARNING - No ticker data found for: OCDI
+2026-06-09 07:11:22,431 - WARNING - No ticker data found for: OLFI
+2026-06-09 07:11:23,198 - WARNING - No ticker data found for: ORGO
+2026-06-09 07:11:23,407 - WARNING - No ticker data found for: ORHD
+2026-06-09 07:11:23,762 - WARNING - No ticker data found for: ORWE
+2026-06-09 07:11:23,974 - WARNING - No ticker data found for: ORYGENC1
+2026-06-09 07:11:24,342 - WARNING - No ticker data found for: OTH
+2026-06-09 07:11:24,627 - WARNING - No ticker data found for: OUL
+2026-06-09 07:11:24,986 - WARNING - No ticker data found for: P
+2026-06-09 07:11:25,235 - WARNING - No ticker data found for: P911
+2026-06-09 07:11:25,441 - WARNING - No ticker data found for: PA8
+2026-06-09 07:11:25,705 - WARNING - No ticker data found for: PACH
+2026-06-09 07:11:25,944 - WARNING - No ticker data found for: PACS
+2026-06-09 07:11:26,226 - WARNING - No ticker data found for: PAH3
+2026-06-09 07:11:26,458 - WARNING - No ticker data found for: PAM
+2026-06-09 07:11:27,164 - WARNING - No ticker data found for: PCVFF
+2026-06-09 07:11:28,113 - WARNING - No ticker data found for: PHDC
+2026-06-09 07:11:29,528 - WARNING - No ticker data found for: POUL
+2026-06-09 07:11:30,034 - WARNING - No ticker data found for: PRDC
+2026-06-09 07:11:31,313 - WARNING - No ticker data found for: Q
+2026-06-09 07:11:31,693 - WARNING - No ticker data found for: QFLS
+2026-06-09 07:11:31,952 - WARNING - No ticker data found for: QIBK
+2026-06-09 07:11:32,180 - WARNING - No ticker data found for: QIGD
+2026-06-09 07:11:32,390 - WARNING - No ticker data found for: QIIK
+2026-06-09 07:11:32,610 - WARNING - No ticker data found for: QIMD
+2026-06-09 07:11:32,872 - WARNING - No ticker data found for: QNBE
+2026-06-09 07:11:33,111 - WARNING - No ticker data found for: QNCD
+2026-06-09 07:11:33,470 - WARNING - No ticker data found for: R
+2026-06-09 07:11:33,750 - WARNING - No ticker data found for: RACC
+2026-06-09 07:11:34,204 - WARNING - No ticker data found for: RAYA
+2026-06-09 07:11:34,744 - WARNING - No ticker data found for: RDS
+2026-06-09 07:11:35,596 - WARNING - No ticker data found for: RIS
+2026-06-09 07:11:36,038 - WARNING - No ticker data found for: RMDA
+2026-06-09 07:11:36,475 - WARNING - No ticker data found for: ROCTEC
+2026-06-09 07:11:36,885 - WARNING - No ticker data found for: RPI
+2026-06-09 07:11:37,288 - WARNING - No ticker data found for: RSGN
+2026-06-09 07:11:37,641 - WARNING - No ticker data found for: RTVC
+2026-06-09 07:11:38,156 - WARNING - No ticker data found for: S
+2026-06-09 07:11:38,582 - WARNING - No ticker data found for: SAGAC1
+2026-06-09 07:11:39,095 - WARNING - No ticker data found for: SAUD
+2026-06-09 07:11:39,557 - WARNING - No ticker data found for: SBY
+2026-06-09 07:11:40,076 - WARNING - No ticker data found for: SCOTIAC1
+2026-06-09 07:11:40,962 - WARNING - No ticker data found for: SFTLF
+2026-06-09 07:11:42,280 - WARNING - No ticker data found for: SKPC
+2026-06-09 07:11:42,995 - WARNING - No ticker data found for: SMED
+2026-06-09 07:11:43,529 - WARNING - No ticker data found for: SNDX
+2026-06-09 07:11:44,378 - WARNING - No ticker data found for: SOT
+2026-06-09 07:11:45,044 - WARNING - No ticker data found for: SPO1T
+2026-06-09 07:11:46,512 - WARNING - No ticker data found for: STPAP
+2026-06-09 07:11:47,126 - WARNING - No ticker data found for: SUCE
+2026-06-09 07:11:47,562 - WARNING - No ticker data found for: SUGR
+2026-06-09 07:11:48,115 - WARNING - No ticker data found for: SVCE
+2026-06-09 07:11:48,486 - WARNING - No ticker data found for: SWDY
+2026-06-09 07:11:49,077 - WARNING - No ticker data found for: T
+2026-06-09 07:11:49,436 - WARNING - No ticker data found for: TALM
+2026-06-09 07:11:50,044 - WARNING - No ticker data found for: TCPIF
+2026-06-09 07:12:20,208 - WARNING - No ticker data found for: TMGH
+2026-06-09 07:14:01,579 - WARNING - No ticker data found for: TTAM
+2026-06-09 07:14:50,835 - WARNING - No ticker data found for: U
+2026-06-09 07:15:17,048 - WARNING - No ticker data found for: UDCD
+2026-06-09 07:15:21,428 - WARNING - No ticker data found for: UEFM
+2026-06-09 07:15:21,661 - WARNING - No ticker data found for: UEGC
+2026-06-09 07:16:43,258 - WARNING - No ticker data found for: V
+2026-06-09 07:16:51,151 - WARNING - No ticker data found for: VALU
+2026-06-09 07:16:51,358 - WARNING - No ticker data found for: VAME
+2026-06-09 07:17:47,103 - WARNING - No ticker data found for: VIMIAN
+2026-06-09 07:18:09,220 - WARNING - No ticker data found for: VLRT
+2026-06-09 07:18:39,528 - WARNING - No ticker data found for: VPP
+2026-06-09 07:19:16,332 - WARNING - No ticker data found for: VTP
+2026-06-09 07:19:35,083 - WARNING - No ticker data found for: W
+2026-06-09 07:20:28,713 - WARNING - No ticker data found for: WG0
+2026-06-09 07:22:07,032 - WARNING - No ticker data found for: X
+2026-06-09 07:22:11,134 - WARNING - No ticker data found for: XENT
+2026-06-09 07:22:30,847 - WARNING - No ticker data found for: XVIVO
+2026-06-09 07:22:32,383 - WARNING - No ticker data found for: Y
+2026-06-09 07:22:54,449 - WARNING - No ticker data found for: Z
+2026-06-09 07:23:29,376 - WARNING - No ticker data found for: ZPIN
+2026-06-09 07:23:42,282 - INFO - Final dataset saved to data/tickers_info.parquet with 130615 records
+2026-06-09 07:23:42,298 - INFO - Scraping completed
+2026-06-09 07:23:42,298 - INFO - Total processed: 15740
+2026-06-09 07:23:42,298 - INFO - Skipped (already exist): 13640
+2026-06-09 07:23:42,299 - INFO - Failed: 268, company names saved to data/failed_tickers.parquet
+2026-06-09 07:23:42,361 - INFO - Failed tickers saved to data/failed_tickers.parquet

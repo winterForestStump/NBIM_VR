@@ -34,8 +34,8 @@ def main():
             c_names = [item.get("n") for item in company_names]
             c_names_df = pd.DataFrame(c_names, columns=['name'])
             c_names_df['date'] = date.today()
-            c_names_df.to_csv('data/company_names.csv')
-            logger.info(f"Success with requesting company names. Total companies: {len(c_names)}. Names saved to data/company_names.csv")
+            c_names_df.to_parquet('data/company_names.parquet')
+            logger.info(f"Success with requesting company names. Total companies: {len(c_names)}. Names saved to data/company_names.parquet")
         else:
             logger.error(f"Error with requesting company names: {table.message.messageString}")
             return None

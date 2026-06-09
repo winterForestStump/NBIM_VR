@@ -2177,3 +2177,1055 @@
 2026-01-07 09:18:06,131 - INFO - Total processed: 19200
 2026-01-07 09:18:06,131 - INFO - Skipped (already exist): 13967
 2026-01-07 09:18:06,131 - INFO - Failed: 437, company names saved to data/failed_names.csv
+2026-06-04 18:41:05,105 - INFO - Starting companies info quering
+2026-06-04 18:41:05,110 - INFO - Loading input file: data/company_names.parquet
+2026-06-04 18:41:05,188 - INFO - Total rows in input Parquet file: 17113
+2026-06-04 18:41:09,355 - ERROR - Unexpected error for 3BB Internet Infrastructure Fund: If using all scalar values, you must pass an index
+2026-06-04 18:41:17,509 - ERROR - Request for A.P. Moller-Maersk A/S failed with status code 404
+2026-06-04 18:41:36,148 - ERROR - Unexpected error for AFMA SA: If using all scalar values, you must pass an index
+2026-06-04 18:41:43,440 - ERROR - Request for AL Sydbank A/S failed with status code 404
+2026-06-04 18:41:44,292 - ERROR - Request for ALK-Abello A/S failed with status code 404
+2026-06-04 18:42:02,402 - ERROR - Unexpected error for ASEC Co. for Mining: If using all scalar values, you must pass an index
+2026-06-04 18:42:06,748 - ERROR - Unexpected error for ASTARTA Holding Plc: If using all scalar values, you must pass an index
+2026-06-04 18:42:18,649 - ERROR - Unexpected error for Aarti Surfactants Limited: If using all scalar values, you must pass an index
+2026-06-04 18:42:24,053 - ERROR - Unexpected error for AblePrint Technology Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-04 18:42:24,983 - ERROR - Unexpected error for Abou Kir Fertilizers: If using all scalar values, you must pass an index
+2026-06-04 18:42:26,587 - ERROR - Unexpected error for Abu Dhabi Islamic Bank-Egypt: If using all scalar values, you must pass an index
+2026-06-04 18:42:27,967 - ERROR - Unexpected error for AcadeMedia AB: If using all scalar values, you must pass an index
+2026-06-04 18:43:16,195 - ERROR - Unexpected error for Ahlatci Dogal Gaz Dagitim Enerji ve Yatirim AS: If using all scalar values, you must pass an index
+2026-06-04 18:43:28,233 - ERROR - Unexpected error for Airports Corp. of Vietnam: If using all scalar values, you must pass an index
+2026-06-04 18:43:32,455 - ERROR - Unexpected error for Akdital SA: If using all scalar values, you must pass an index
+2026-06-04 18:43:35,517 - ERROR - Unexpected error for Al Baraka Bank Egypt: If using all scalar values, you must pass an index
+2026-06-04 18:43:36,218 - ERROR - Unexpected error for Al Khaleej Takaful Group: If using all scalar values, you must pass an index
+2026-06-04 18:43:38,736 - ERROR - Request for Alamos Gold, Inc. /Old/ failed with status code 404
+2026-06-04 18:43:47,266 - ERROR - Unexpected error for Alexandria Containers & Goods: If using all scalar values, you must pass an index
+2026-06-04 18:43:47,508 - ERROR - Unexpected error for Alexandria Mineral Oils Co.: If using all scalar values, you must pass an index
+2026-06-04 18:43:47,730 - ERROR - Unexpected error for Alexandria Pharmaceuticals: If using all scalar values, you must pass an index
+2026-06-04 18:43:48,176 - ERROR - Unexpected error for Alexandria Spinning & Weaving Co.: If using all scalar values, you must pass an index
+2026-06-04 18:43:51,602 - ERROR - Unexpected error for Alijarah Holding: If using all scalar values, you must pass an index
+2026-06-04 18:43:59,612 - ERROR - Unexpected error for Alliance Laundry Holdings, Inc. (United States): If using all scalar values, you must pass an index
+2026-06-04 18:44:04,342 - ERROR - Request for Alm. Brand A/S failed with status code 404
+2026-06-04 18:44:11,154 - ERROR - Unexpected error for Alpha and Omega Semiconductor Limited: If using all scalar values, you must pass an index
+2026-06-04 18:44:24,647 - ERROR - Unexpected error for Amalgamated Appliance Holdings Ltd.: If using all scalar values, you must pass an index
+2026-06-04 18:44:28,733 - ERROR - Request for Ambu A/S failed with status code 404
+2026-06-04 18:44:30,783 - ERROR - Unexpected error for Amer Group Holding: If using all scalar values, you must pass an index
+2026-06-04 18:44:54,034 - ERROR - Unexpected error for Anheuser-Busch North American Holding Corp.: If using all scalar values, you must pass an index
+2026-06-04 18:44:55,015 - ERROR - Unexpected error for Anhui Golden Seed Winery Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-04 18:45:19,014 - ERROR - Unexpected error for Aquawalk Group Bhd.: If using all scalar values, you must pass an index
+2026-06-04 18:45:20,199 - ERROR - Unexpected error for Arab Co. for Asset Management & Development: If using all scalar values, you must pass an index
+2026-06-04 18:45:20,415 - ERROR - Unexpected error for Arab Cotton Ginning Co.: If using all scalar values, you must pass an index
+2026-06-04 18:45:20,878 - ERROR - Unexpected error for Arabian Cement Co. (Egypt): If using all scalar values, you must pass an index
+2026-06-04 18:45:21,330 - ERROR - Unexpected error for Arabian Food Industries Co.: If using all scalar values, you must pass an index
+2026-06-04 18:45:27,659 - ERROR - Unexpected error for Archer Aviation Inc.: If using all scalar values, you must pass an index
+2026-06-04 18:45:28,335 - ERROR - Unexpected error for Architectural Surfaces, Inc.: If using all scalar values, you must pass an index
+2026-06-04 18:45:32,539 - ERROR - Unexpected error for Ardent Health Partners, Inc.: If using all scalar values, you must pass an index
+2026-06-04 18:45:34,374 - ERROR - Unexpected error for Areva SA: If using all scalar values, you must pass an index
+2026-06-04 18:45:43,133 - ERROR - Request for Arrowhead Properties Ltd. /Old/ failed with status code 404
+2026-06-04 18:45:51,277 - ERROR - Request for Ascendis Pharma A/S failed with status code 404
+2026-06-04 18:45:59,479 - ERROR - Unexpected error for Asian Growth Properties Ltd.: If using all scalar values, you must pass an index
+2026-06-04 18:46:02,121 - ERROR - Unexpected error for Aspire Capital Holding For Financial Investments: If using all scalar values, you must pass an index
+2026-06-04 18:46:16,399 - ERROR - Unexpected error for AtlantaSanad: If using all scalar values, you must pass an index
+2026-06-04 18:46:16,635 - ERROR - Unexpected error for Atlantic Capital Bancshares, Inc.: If using all scalar values, you must pass an index
+2026-06-04 18:46:17,294 - ERROR - Request for Atlantic Petroleum P/F failed with status code 404
+2026-06-04 18:46:24,216 - ERROR - Unexpected error for Attijariwafa Bank: If using all scalar values, you must pass an index
+2026-06-04 18:46:28,300 - ERROR - Unexpected error for Aura Minerals Inc.: If using all scalar values, you must pass an index
+2026-06-04 18:46:29,187 - ERROR - Request for Auriga Industries A/S failed with status code 404
+2026-06-04 18:46:35,921 - ERROR - Unexpected error for Auto Hall SA: If using all scalar values, you must pass an index
+2026-06-04 18:46:47,929 - ERROR - Unexpected error for Avid Bioservices, Inc.: If using all scalar values, you must pass an index
+2026-06-04 18:47:01,864 - ERROR - Request for B/E Aerospace, Inc. failed with status code 404
+2026-06-04 18:47:06,898 - ERROR - Request for BBX Capital Corp. /Old/ failed with status code 404
+2026-06-04 18:47:10,799 - ERROR - Unexpected error for BETA Technologies, Inc.: If using all scalar values, you must pass an index
+2026-06-04 18:47:31,455 - ERROR - Unexpected error for Bairong Inc.: If using all scalar values, you must pass an index
+2026-06-04 18:47:33,773 - ERROR - Unexpected error for Bajel Projects Ltd.: If using all scalar values, you must pass an index
+2026-06-04 18:47:39,961 - ERROR - Unexpected error for Banca Popolare dell Etruria e del Lazio SCARL: If using all scalar values, you must pass an index
+2026-06-04 18:47:40,196 - ERROR - Unexpected error for Banca Popolare di Milano SCRL: If using all scalar values, you must pass an index
+2026-06-04 18:47:45,771 - ERROR - Unexpected error for Banco Santander Totta SA: If using all scalar values, you must pass an index
+2026-06-04 18:47:48,797 - ERROR - Request for Bang & Olufsen A/S failed with status code 404
+2026-06-04 18:47:55,062 - ERROR - Unexpected error for Bank of Africa SA: If using all scalar values, you must pass an index
+2026-06-04 18:47:59,999 - ERROR - Unexpected error for Bank of Scotland Plc: If using all scalar values, you must pass an index
+2026-06-04 18:48:03,188 - ERROR - Unexpected error for Banque Internationale Arabe de Tunisie SA: If using all scalar values, you must pass an index
+2026-06-04 18:48:06,462 - ERROR - Unexpected error for Barclays Bank Plc: If using all scalar values, you must pass an index
+2026-06-04 18:48:09,948 - ERROR - Unexpected error for Barwa Real Estate Co.: If using all scalar values, you must pass an index
+2026-06-04 18:48:10,646 - ERROR - Unexpected error for Basellandschaftliche Kantonalbank: If using all scalar values, you must pass an index
+2026-06-04 18:48:12,961 - ERROR - Unexpected error for Basler Kantonalbank: If using all scalar values, you must pass an index
+2026-06-04 18:48:16,266 - ERROR - Request for Bavarian Nordic A/S failed with status code 404
+2026-06-04 18:48:27,012 - ERROR - Unexpected error for Beijing Gehua CATV Network Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-04 18:48:52,721 - ERROR - Unexpected error for Better World Green Public Co. Ltd.: If using all scalar values, you must pass an index
+2026-06-04 18:48:52,930 - ERROR - Unexpected error for Betterware de Mexico SAPI de CV: If using all scalar values, you must pass an index
+2026-06-04 18:49:01,192 - ERROR - Unexpected error for BillionToOne, Inc.: If using all scalar values, you must pass an index
+2026-06-04 18:49:02,528 - ERROR - Unexpected error for Binh Duong Water Environment Corp. JSC: If using all scalar values, you must pass an index
+2026-06-04 18:49:02,989 - ERROR - Unexpected error for Binh Son Refining & Petrochemical Co. Ltd.: If using all scalar values, you must pass an index
+2026-06-04 18:49:13,220 - ERROR - Unexpected error for Black Pearl Group Limited: If using all scalar values, you must pass an index
+2026-06-04 18:49:38,482 - ERROR - Unexpected error for Bradford & Bingley Plc: If using all scalar values, you must pass an index
+2026-06-04 18:49:43,340 - ERROR - Unexpected error for Brederode SA: If using all scalar values, you must pass an index
+2026-06-04 18:49:54,353 - ERROR - Request for Brodrene A&O Johansen A/S failed with status code 404
+2026-06-04 18:49:54,516 - ERROR - Request for Brodrene Hartmann A/S failed with status code 404
+2026-06-04 18:50:00,178 - ERROR - Unexpected error for Brussels Airport Co. SA: If using all scalar values, you must pass an index
+2026-06-04 18:50:08,694 - ERROR - Unexpected error for Bushiroad, Inc.: If using all scalar values, you must pass an index
+2026-06-04 18:50:09,165 - ERROR - Unexpected error for Business Engineering Corp.: If using all scalar values, you must pass an index
+2026-06-04 18:50:09,682 - ERROR - Unexpected error for Busy Ming Group Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-04 18:50:13,813 - ERROR - Unexpected error for C&S Asset Management Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-04 18:50:20,141 - ERROR - Unexpected error for CBH Engineering Holding Bhd.: If using all scalar values, you must pass an index
+2026-06-04 18:50:22,304 - ERROR - Unexpected error for CCL Industries Inc.: If using all scalar values, you must pass an index
+2026-06-04 18:50:32,962 - ERROR - Unexpected error for CI Capital Holding for Financial Investments: If using all scalar values, you must pass an index
+2026-06-04 18:50:42,784 - ERROR - Unexpected error for CMC Corp.: If using all scalar values, you must pass an index
+2026-06-04 18:50:53,302 - ERROR - Unexpected error for COSUMAR SA: If using all scalar values, you must pass an index
+2026-06-04 18:50:56,725 - ERROR - Unexpected error for CRCAM Atlantique Vendee: If using all scalar values, you must pass an index
+2026-06-04 18:50:56,947 - ERROR - Unexpected error for CRCAM Normandie-Seine: If using all scalar values, you must pass an index
+2026-06-04 18:50:57,141 - ERROR - Unexpected error for CRCAM de Touraine Poitou: If using all scalar values, you must pass an index
+2026-06-04 18:51:13,916 - ERROR - Request for Cadeler A/S failed with status code 404
+2026-06-04 18:51:17,560 - ERROR - Unexpected error for Cairo For Investment & Real Estate Developments CIRA Education: If using all scalar values, you must pass an index
+2026-06-04 18:51:18,005 - ERROR - Unexpected error for Cairo Poultry Co.: If using all scalar values, you must pass an index
+2026-06-04 18:51:18,214 - ERROR - Unexpected error for Caisse Regionale De Credit Agricole Mutuel Brie Picardie: If using all scalar values, you must pass an index
+2026-06-04 18:51:18,412 - ERROR - Unexpected error for Caixa Geral de Depositos SA: If using all scalar values, you must pass an index
+2026-06-04 18:51:31,776 - ERROR - Unexpected error for Canal Shipping Agencies Co.: If using all scalar values, you must pass an index
+2026-06-04 18:51:50,994 - ERROR - Unexpected error for Carlo Rino Group Bhd.: If using all scalar values, you must pass an index
+2026-06-04 18:51:51,151 - ERROR - Request for Carlsberg A/S failed with status code 404
+2026-06-04 18:51:55,964 - ERROR - Unexpected error for Casa Grande SAA: If using all scalar values, you must pass an index
+2026-06-04 18:52:23,371 - ERROR - Unexpected error for Centuri Holdings, Inc.: If using all scalar values, you must pass an index
+2026-06-04 18:52:42,324 - ERROR - Request for ChemoMetec A/S failed with status code 404
+2026-06-04 18:52:45,983 - ERROR - Unexpected error for Chennai Super Kings Cricket Ltd.: If using all scalar values, you must pass an index
+2026-06-04 18:53:16,103 - ERROR - Unexpected error for China Merchants Commercial Real Estate Investment Trust: If using all scalar values, you must pass an index
+2026-06-04 18:53:25,514 - ERROR - Unexpected error for China Railway Hi-tech Industry Corp. Ltd.: If using all scalar values, you must pass an index
+2026-06-04 18:53:26,409 - ERROR - Unexpected error for China Rare Earth Resources & Technology Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-04 18:53:52,083 - ERROR - Unexpected error for Chongqing Three Gorges Water Conservancy & Elect Pwr Co. Ltd.: If using all scalar values, you must pass an index
+2026-06-04 18:53:54,599 - ERROR - Request for Chr. Hansen Holding A/S failed with status code 404
+2026-06-04 18:54:01,523 - ERROR - Unexpected error for Cian Plc: If using all scalar values, you must pass an index
+2026-06-04 18:54:07,050 - ERROR - Unexpected error for Cirrus Aircraft Ltd.: If using all scalar values, you must pass an index
+2026-06-04 18:54:13,116 - ERROR - Unexpected error for City of Rome (Italy): If using all scalar values, you must pass an index
+2026-06-04 18:54:41,203 - ERROR - Request for Coloplast A/S failed with status code 404
+2026-06-04 18:54:41,401 - ERROR - Unexpected error for Colorado SA: If using all scalar values, you must pass an index
+2026-06-04 18:54:51,255 - ERROR - Unexpected error for Compagnie Financiere Tradition SA: If using all scalar values, you must pass an index
+2026-06-04 18:54:51,898 - ERROR - Unexpected error for Compagnie de Transports au Maroc: If using all scalar values, you must pass an index
+2026-06-04 18:55:15,376 - ERROR - Request for Conversant LLC /Old/ failed with status code 404
+2026-06-04 18:55:17,627 - ERROR - Unexpected error for Copa Holdings, S.A.: If using all scalar values, you must pass an index
+2026-06-04 18:55:33,234 - ERROR - Unexpected error for Costamare Inc.: If using all scalar values, you must pass an index
+2026-06-04 18:55:40,257 - ERROR - Unexpected error for Craft Oil Ltd.: If using all scalar values, you must pass an index
+2026-06-04 18:55:43,817 - ERROR - Unexpected error for Credit Agricole Egypt: If using all scalar values, you must pass an index
+2026-06-04 18:55:44,960 - ERROR - Unexpected error for Credit Suisse AG: If using all scalar values, you must pass an index
+2026-06-04 18:55:47,280 - ERROR - Unexpected error for Creotech Quantum SA: If using all scalar values, you must pass an index
+2026-06-04 18:55:55,099 - ERROR - Request for Cullen/Frost Bankers, Inc. failed with status code 404
+2026-06-04 18:56:07,635 - ERROR - Request for D/S Norden A/S failed with status code 404
+2026-06-04 18:56:17,519 - ERROR - Request for DFDS A/S failed with status code 404
+2026-06-04 18:56:17,913 - ERROR - Request for DH Corporation/Societe DH failed with status code 404
+2026-06-04 18:56:29,406 - ERROR - Unexpected error for DSG International Thailand Public Co. Ltd.: If using all scalar values, you must pass an index
+2026-06-04 18:56:30,302 - ERROR - Request for DSV A/S failed with status code 404
+2026-06-04 18:56:53,831 - ERROR - Request for Dalmia Bharat Ltd. /Old/ failed with status code 404
+2026-06-04 18:56:57,108 - ERROR - Request for Danske Bank A/S failed with status code 404
+2026-06-04 18:56:57,316 - ERROR - Unexpected error for Danske Bank Oyj: If using all scalar values, you must pass an index
+2026-06-04 18:56:58,018 - ERROR - Unexpected error for Daoming Optics & Chemical Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-04 18:56:59,878 - ERROR - Unexpected error for Dari Couspate SA: If using all scalar values, you must pass an index
+2026-06-04 18:57:05,684 - ERROR - Request for Dawson Geophysical Co. /Old/ failed with status code 404
+2026-06-04 18:57:14,351 - ERROR - Request for Delhaize Le Lion/De Leeuw NV failed with status code 404
+2026-06-04 18:57:17,361 - ERROR - Unexpected error for Delta Holding SA: If using all scalar values, you must pass an index
+2026-06-04 18:57:18,061 - ERROR - Unexpected error for Delta Sugar: If using all scalar values, you must pass an index
+2026-06-04 18:57:19,356 - ERROR - Request for Demant A/S failed with status code 404
+2026-06-04 18:57:35,776 - ERROR - Unexpected error for Diamond Bank Plc: If using all scalar values, you must pass an index
+2026-06-04 18:57:38,332 - ERROR - Unexpected error for Dice Sports & Casual Wear Manufacturers SAE: If using all scalar values, you must pass an index
+2026-06-04 18:57:52,163 - ERROR - Unexpected error for Discovery Silver Corp.: If using all scalar values, you must pass an index
+2026-06-04 18:57:53,502 - ERROR - Unexpected error for Disway: If using all scalar values, you must pass an index
+2026-06-04 18:57:55,069 - ERROR - Unexpected error for Dlala Brokerage & Investment Holding Co.: If using all scalar values, you must pass an index
+2026-06-04 18:58:11,474 - ERROR - Unexpected error for Douja Promotion Groupe Addoha: If using all scalar values, you must pass an index
+2026-06-04 18:58:33,977 - ERROR - Unexpected error for EASY BIO, Inc.: If using all scalar values, you must pass an index
+2026-06-04 18:58:44,005 - ERROR - Unexpected error for ENERES Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-04 18:59:09,358 - ERROR - Unexpected error for Echo Global Logistics, Inc.: If using all scalar values, you must pass an index
+2026-06-04 18:59:18,476 - ERROR - Unexpected error for Egypt Aluminium Co.: If using all scalar values, you must pass an index
+2026-06-04 18:59:18,915 - ERROR - Unexpected error for Egyptian Chemical Industries: If using all scalar values, you must pass an index
+2026-06-04 18:59:19,116 - ERROR - Unexpected error for Egyptian Financial & Industrial Co.: If using all scalar values, you must pass an index
+2026-06-04 18:59:19,314 - ERROR - Unexpected error for Egyptian Gulf Bank Mutual Fund: If using all scalar values, you must pass an index
+2026-06-04 18:59:19,535 - ERROR - Unexpected error for Egyptian International Pharmaceutical Industries Co.: If using all scalar values, you must pass an index
+2026-06-04 18:59:19,753 - ERROR - Unexpected error for Egyptian Iron & Steel: If using all scalar values, you must pass an index
+2026-06-04 18:59:20,184 - ERROR - Unexpected error for Egyptian for Tourism Resorts: If using all scalar values, you must pass an index
+2026-06-04 18:59:21,584 - ERROR - Unexpected error for Einhell Germany AG: If using all scalar values, you must pass an index
+2026-06-04 18:59:23,231 - ERROR - Unexpected error for El Ezz Aldekhela Steel-Alexandria: If using all scalar values, you must pass an index
+2026-06-04 18:59:23,446 - ERROR - Unexpected error for El Ezz Ceramics & Porcelain Co. (Gemma): If using all scalar values, you must pass an index
+2026-06-04 18:59:23,686 - ERROR - Unexpected error for El Kahera Housing: If using all scalar values, you must pass an index
+2026-06-04 18:59:24,361 - ERROR - Unexpected error for El Saeed Contracting & Real Estate Investment Co. SCCD: If using all scalar values, you must pass an index
+2026-06-04 18:59:28,714 - ERROR - Unexpected error for Electro Cable Egypt Co.: If using all scalar values, you must pass an index
+2026-06-04 18:59:33,757 - ERROR - Request for Elia Group SA/NV failed with status code 404
+2026-06-04 18:59:37,457 - ERROR - Unexpected error for Elsewedy Electric Co.: If using all scalar values, you must pass an index
+2026-06-04 18:59:38,846 - ERROR - Unexpected error for Emaar Misr for Development SAE: If using all scalar values, you must pass an index
+2026-06-04 18:59:55,132 - ERROR - Unexpected error for Encorp Berhad: If using all scalar values, you must pass an index
+2026-06-04 19:00:00,089 - ERROR - Request for EnerCare, Inc. /Old/ failed with status code 404
+2026-06-04 19:00:03,914 - ERROR - Unexpected error for Energy Fuels Inc.: If using all scalar values, you must pass an index
+2026-06-04 19:00:06,895 - ERROR - Unexpected error for Enerya Enerji AS: If using all scalar values, you must pass an index
+2026-06-04 19:00:10,421 - ERROR - Unexpected error for Enlabs AB: If using all scalar values, you must pass an index
+2026-06-04 19:00:11,178 - ERROR - Unexpected error for Ennakl Automobiles SA: If using all scalar values, you must pass an index
+2026-06-04 19:00:27,623 - ERROR - Unexpected error for Erasca, Inc.: If using all scalar values, you must pass an index
+2026-06-04 19:00:29,697 - ERROR - Unexpected error for Ero Copper Corp.: If using all scalar values, you must pass an index
+2026-06-04 19:00:41,789 - ERROR - API rate limit exceeded (429) - stopping
+2026-06-04 19:00:41,789 - INFO - Scraping completed
+2026-06-04 19:00:41,790 - INFO - Total processed: 9835
+2026-06-04 19:00:41,790 - INFO - Skipped (already exist): 9
+2026-06-04 19:00:41,790 - INFO - Failed: 173, company names saved to data/failed_names.parquet
+2026-06-05 07:07:42,134 - INFO - Starting companies info quering
+2026-06-05 07:07:42,145 - INFO - Loading input file: data/company_names.parquet
+2026-06-05 07:07:42,243 - INFO - Total rows in input Parquet file: 16802
+2026-06-05 07:07:42,400 - INFO - Loaded existing data with 145487 records
+2026-06-05 07:07:43,477 - ERROR - Request for A.P. Moller-Maersk A/S failed with status code 404
+2026-06-05 07:07:45,876 - ERROR - Unexpected error for AFMA SA: If using all scalar values, you must pass an index
+2026-06-05 07:07:46,343 - ERROR - Request for AL Sydbank A/S failed with status code 404
+2026-06-05 07:07:46,543 - ERROR - Request for ALK-Abello A/S failed with status code 404
+2026-06-05 07:07:47,994 - ERROR - Unexpected error for ASEC Co. for Mining: If using all scalar values, you must pass an index
+2026-06-05 07:07:48,390 - ERROR - Unexpected error for ASTARTA Holding Plc: If using all scalar values, you must pass an index
+2026-06-05 07:07:49,610 - ERROR - Unexpected error for Aarti Surfactants Limited: If using all scalar values, you must pass an index
+2026-06-05 07:07:50,092 - ERROR - Unexpected error for Abou Kir Fertilizers: If using all scalar values, you must pass an index
+2026-06-05 07:07:50,493 - ERROR - Unexpected error for Abu Dhabi Islamic Bank-Egypt: If using all scalar values, you must pass an index
+2026-06-05 07:07:50,793 - ERROR - Unexpected error for AcadeMedia AB: If using all scalar values, you must pass an index
+2026-06-05 07:07:53,889 - ERROR - Unexpected error for Airports Corp. of Vietnam: If using all scalar values, you must pass an index
+2026-06-05 07:07:54,314 - ERROR - Unexpected error for Akdital SA: If using all scalar values, you must pass an index
+2026-06-05 07:07:54,691 - ERROR - Unexpected error for Al Baraka Bank Egypt: If using all scalar values, you must pass an index
+2026-06-05 07:07:54,957 - ERROR - Unexpected error for Al Khaleej Takaful Group: If using all scalar values, you must pass an index
+2026-06-05 07:07:55,937 - ERROR - Unexpected error for Alexandria Containers & Goods: If using all scalar values, you must pass an index
+2026-06-05 07:07:56,138 - ERROR - Unexpected error for Alexandria Mineral Oils Co.: If using all scalar values, you must pass an index
+2026-06-05 07:07:56,370 - ERROR - Unexpected error for Alexandria Pharmaceuticals: If using all scalar values, you must pass an index
+2026-06-05 07:07:56,603 - ERROR - Unexpected error for Alexandria Spinning & Weaving Co.: If using all scalar values, you must pass an index
+2026-06-05 07:07:56,986 - ERROR - Unexpected error for Alijarah Holding: If using all scalar values, you must pass an index
+2026-06-05 07:07:57,709 - ERROR - Request for Alm. Brand A/S failed with status code 404
+2026-06-05 07:07:58,210 - ERROR - Unexpected error for Alpha and Omega Semiconductor Limited: If using all scalar values, you must pass an index
+2026-06-05 07:07:59,059 - ERROR - Unexpected error for Amalgamated Appliance Holdings Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:07:59,412 - ERROR - Request for Ambu A/S failed with status code 404
+2026-06-05 07:07:59,732 - ERROR - Unexpected error for Amer Group Holding: If using all scalar values, you must pass an index
+2026-06-05 07:08:01,147 - ERROR - Request for Anheuser-Busch InBev SA/NV failed with status code 404
+2026-06-05 07:08:01,373 - ERROR - Unexpected error for Anheuser-Busch North American Holding Corp.: If using all scalar values, you must pass an index
+2026-06-05 07:08:01,637 - ERROR - Unexpected error for Anhui Golden Seed Winery Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:08:02,833 - ERROR - Unexpected error for Arab Co. for Asset Management & Development: If using all scalar values, you must pass an index
+2026-06-05 07:08:03,066 - ERROR - Unexpected error for Arab Cotton Ginning Co.: If using all scalar values, you must pass an index
+2026-06-05 07:08:03,309 - ERROR - Unexpected error for Arabian Cement Co. (Egypt): If using all scalar values, you must pass an index
+2026-06-05 07:08:03,547 - ERROR - Unexpected error for Arabian Food Industries Co.: If using all scalar values, you must pass an index
+2026-06-05 07:08:04,047 - ERROR - Unexpected error for Architectural Surfaces, Inc.: If using all scalar values, you must pass an index
+2026-06-05 07:08:04,452 - ERROR - Unexpected error for Ardent Health Partners, Inc.: If using all scalar values, you must pass an index
+2026-06-05 07:08:04,992 - ERROR - Unexpected error for Areva SA: If using all scalar values, you must pass an index
+2026-06-05 07:08:05,504 - ERROR - Request for Arrowhead Properties Ltd. /Old/ failed with status code 404
+2026-06-05 07:08:06,017 - ERROR - Request for Ascendis Pharma A/S failed with status code 404
+2026-06-05 07:08:06,551 - ERROR - Unexpected error for Asian Growth Properties Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:08:06,871 - ERROR - Unexpected error for Aspire Capital Holding For Financial Investments: If using all scalar values, you must pass an index
+2026-06-05 07:08:07,698 - ERROR - Unexpected error for AtlantaSanad: If using all scalar values, you must pass an index
+2026-06-05 07:08:07,910 - ERROR - Unexpected error for Atlantic Capital Bancshares, Inc.: If using all scalar values, you must pass an index
+2026-06-05 07:08:08,106 - ERROR - Request for Atlantic Petroleum P/F failed with status code 404
+2026-06-05 07:08:08,600 - ERROR - Unexpected error for Attijariwafa Bank: If using all scalar values, you must pass an index
+2026-06-05 07:08:08,955 - ERROR - Request for Auriga Industries A/S failed with status code 404
+2026-06-05 07:08:09,495 - ERROR - Unexpected error for Auto Hall SA: If using all scalar values, you must pass an index
+2026-06-05 07:08:10,225 - ERROR - Unexpected error for Avid Bioservices, Inc.: If using all scalar values, you must pass an index
+2026-06-05 07:08:11,201 - ERROR - Request for B/E Aerospace, Inc. failed with status code 404
+2026-06-05 07:08:11,585 - ERROR - Request for BBX Capital Corp. /Old/ failed with status code 404
+2026-06-05 07:08:13,218 - ERROR - Unexpected error for Bairong Inc.: If using all scalar values, you must pass an index
+2026-06-05 07:08:13,534 - ERROR - Unexpected error for Bajel Projects Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:08:14,057 - ERROR - Unexpected error for Banca Popolare dell Etruria e del Lazio SCARL: If using all scalar values, you must pass an index
+2026-06-05 07:08:14,273 - ERROR - Unexpected error for Banca Popolare di Milano SCRL: If using all scalar values, you must pass an index
+2026-06-05 07:08:14,736 - ERROR - Unexpected error for Banco Santander Totta SA: If using all scalar values, you must pass an index
+2026-06-05 07:08:15,260 - ERROR - Request for Bang & Olufsen A/S failed with status code 404
+2026-06-05 07:08:15,763 - ERROR - Unexpected error for Bank of Africa SA: If using all scalar values, you must pass an index
+2026-06-05 07:08:16,427 - ERROR - Unexpected error for Bank of Scotland Plc: If using all scalar values, you must pass an index
+2026-06-05 07:08:16,782 - ERROR - Unexpected error for Banque Internationale Arabe de Tunisie SA: If using all scalar values, you must pass an index
+2026-06-05 07:08:17,099 - ERROR - Unexpected error for Barclays Bank Plc: If using all scalar values, you must pass an index
+2026-06-05 07:08:17,483 - ERROR - Unexpected error for Barwa Real Estate Co.: If using all scalar values, you must pass an index
+2026-06-05 07:08:17,947 - ERROR - Unexpected error for Basellandschaftliche Kantonalbank: If using all scalar values, you must pass an index
+2026-06-05 07:08:18,255 - ERROR - Unexpected error for Basler Kantonalbank: If using all scalar values, you must pass an index
+2026-06-05 07:08:18,597 - ERROR - Request for Bavarian Nordic A/S failed with status code 404
+2026-06-05 07:08:19,303 - ERROR - Unexpected error for Beijing Gehua CATV Network Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:08:20,625 - ERROR - Unexpected error for Better World Green Public Co. Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:08:20,839 - ERROR - Unexpected error for Betterware de Mexico SAPI de CV: If using all scalar values, you must pass an index
+2026-06-05 07:08:21,671 - ERROR - Unexpected error for Binh Duong Water Environment Corp. JSC: If using all scalar values, you must pass an index
+2026-06-05 07:08:21,888 - ERROR - Unexpected error for Binh Son Refining & Petrochemical Co. Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:08:22,542 - ERROR - Unexpected error for Black Pearl Group Limited: If using all scalar values, you must pass an index
+2026-06-05 07:08:24,058 - ERROR - Unexpected error for Bradford & Bingley Plc: If using all scalar values, you must pass an index
+2026-06-05 07:08:24,425 - ERROR - Unexpected error for Brederode SA: If using all scalar values, you must pass an index
+2026-06-05 07:08:25,033 - ERROR - Request for Brodrene A&O Johansen A/S failed with status code 404
+2026-06-05 07:08:25,197 - ERROR - Request for Brodrene Hartmann A/S failed with status code 404
+2026-06-05 07:08:25,639 - ERROR - Unexpected error for Brussels Airport Co. SA: If using all scalar values, you must pass an index
+2026-06-05 07:08:26,203 - ERROR - Unexpected error for Bushiroad, Inc.: If using all scalar values, you must pass an index
+2026-06-05 07:08:26,839 - ERROR - Unexpected error for C&S Asset Management Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:08:27,373 - ERROR - Unexpected error for CCL Industries Inc.: If using all scalar values, you must pass an index
+2026-06-05 07:08:27,959 - ERROR - Unexpected error for CI Capital Holding for Financial Investments: If using all scalar values, you must pass an index
+2026-06-05 07:08:29,063 - ERROR - Unexpected error for CMC Corp.: If using all scalar values, you must pass an index
+2026-06-05 07:08:29,665 - ERROR - Unexpected error for COSUMAR SA: If using all scalar values, you must pass an index
+2026-06-05 07:08:29,982 - ERROR - Unexpected error for CRCAM Atlantique Vendee: If using all scalar values, you must pass an index
+2026-06-05 07:08:30,198 - ERROR - Unexpected error for CRCAM Normandie-Seine: If using all scalar values, you must pass an index
+2026-06-05 07:08:30,437 - ERROR - Unexpected error for CRCAM de Touraine Poitou: If using all scalar values, you must pass an index
+2026-06-05 07:08:31,672 - ERROR - Request for Cadeler A/S failed with status code 404
+2026-06-05 07:08:32,056 - ERROR - Unexpected error for Cairo For Investment & Real Estate Developments CIRA Education: If using all scalar values, you must pass an index
+2026-06-05 07:08:32,335 - ERROR - Unexpected error for Cairo Poultry Co.: If using all scalar values, you must pass an index
+2026-06-05 07:08:32,575 - ERROR - Unexpected error for Caisse Regionale De Credit Agricole Mutuel Brie Picardie: If using all scalar values, you must pass an index
+2026-06-05 07:08:32,822 - ERROR - Unexpected error for Caixa Geral de Depositos SA: If using all scalar values, you must pass an index
+2026-06-05 07:08:33,524 - ERROR - Unexpected error for Canal Shipping Agencies Co.: If using all scalar values, you must pass an index
+2026-06-05 07:08:34,458 - ERROR - Unexpected error for Carlo Rino Group Bhd.: If using all scalar values, you must pass an index
+2026-06-05 07:08:34,627 - ERROR - Request for Carlsberg A/S failed with status code 404
+2026-06-05 07:08:35,059 - ERROR - Unexpected error for Casa Grande SAA: If using all scalar values, you must pass an index
+2026-06-05 07:08:36,300 - ERROR - Unexpected error for Centuri Holdings, Inc.: If using all scalar values, you must pass an index
+2026-06-05 07:08:37,172 - ERROR - Request for ChemoMetec A/S failed with status code 404
+2026-06-05 07:08:37,574 - ERROR - Unexpected error for Chennai Super Kings Cricket Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:08:38,863 - ERROR - Unexpected error for China Merchants Commercial Real Estate Investment Trust: If using all scalar values, you must pass an index
+2026-06-05 07:08:39,450 - ERROR - Unexpected error for China Railway Hi-tech Industry Corp. Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:08:39,729 - ERROR - Unexpected error for China Rare Earth Resources & Technology Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:08:40,917 - ERROR - Unexpected error for Chongqing Three Gorges Water Conservancy & Elect Pwr Co. Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:08:41,170 - ERROR - Request for Chr. Hansen Holding A/S failed with status code 404
+2026-06-05 07:08:41,671 - ERROR - Unexpected error for Cian Plc: If using all scalar values, you must pass an index
+2026-06-05 07:08:42,274 - ERROR - Unexpected error for City of Rome (Italy): If using all scalar values, you must pass an index
+2026-06-05 07:08:43,516 - ERROR - Request for Coloplast A/S failed with status code 404
+2026-06-05 07:08:43,738 - ERROR - Unexpected error for Colorado SA: If using all scalar values, you must pass an index
+2026-06-05 07:08:44,317 - ERROR - Unexpected error for Compagnie Financiere Tradition SA: If using all scalar values, you must pass an index
+2026-06-05 07:08:44,556 - ERROR - Unexpected error for Compagnie de Transports au Maroc: If using all scalar values, you must pass an index
+2026-06-05 07:08:45,554 - ERROR - Request for Conversant LLC /Old/ failed with status code 404
+2026-06-05 07:08:45,867 - ERROR - Unexpected error for Copa Holdings, S.A.: If using all scalar values, you must pass an index
+2026-06-05 07:08:46,670 - ERROR - Unexpected error for Costamare Inc.: If using all scalar values, you must pass an index
+2026-06-05 07:08:47,128 - ERROR - Unexpected error for Craft Oil Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:08:47,464 - ERROR - Unexpected error for Credit Agricole Egypt: If using all scalar values, you must pass an index
+2026-06-05 07:08:47,716 - ERROR - Unexpected error for Credit Suisse AG: If using all scalar values, you must pass an index
+2026-06-05 07:08:48,217 - ERROR - Request for Cullen/Frost Bankers, Inc. failed with status code 404
+2026-06-05 07:08:48,787 - ERROR - Request for D/S Norden A/S failed with status code 404
+2026-06-05 07:08:49,304 - ERROR - Request for DFDS A/S failed with status code 404
+2026-06-05 07:08:49,503 - ERROR - Request for DH Corporation/Societe DH failed with status code 404
+2026-06-05 07:08:50,121 - ERROR - Unexpected error for DSG International Thailand Public Co. Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:08:50,322 - ERROR - Request for DSV A/S failed with status code 404
+2026-06-05 07:08:52,167 - ERROR - Request for Dalmia Bharat Ltd. /Old/ failed with status code 404
+2026-06-05 07:08:52,519 - ERROR - Request for Danske Bank A/S failed with status code 404
+2026-06-05 07:08:52,716 - ERROR - Unexpected error for Danske Bank Oyj: If using all scalar values, you must pass an index
+2026-06-05 07:08:52,973 - ERROR - Unexpected error for Daoming Optics & Chemical Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:08:53,250 - ERROR - Unexpected error for Dari Couspate SA: If using all scalar values, you must pass an index
+2026-06-05 07:08:53,987 - ERROR - Request for Dawson Geophysical Co. /Old/ failed with status code 404
+2026-06-05 07:08:54,520 - ERROR - Request for Delhaize Le Lion/De Leeuw NV failed with status code 404
+2026-06-05 07:08:54,864 - ERROR - Unexpected error for Delta Holding SA: If using all scalar values, you must pass an index
+2026-06-05 07:08:55,092 - ERROR - Unexpected error for Delta Sugar: If using all scalar values, you must pass an index
+2026-06-05 07:08:55,321 - ERROR - Request for Demant A/S failed with status code 404
+2026-06-05 07:08:56,400 - ERROR - Unexpected error for Diamond Bank Plc: If using all scalar values, you must pass an index
+2026-06-05 07:08:56,695 - ERROR - Unexpected error for Dice Sports & Casual Wear Manufacturers SAE: If using all scalar values, you must pass an index
+2026-06-05 07:08:57,485 - ERROR - Unexpected error for Disway: If using all scalar values, you must pass an index
+2026-06-05 07:08:57,791 - ERROR - Unexpected error for Dlala Brokerage & Investment Holding Co.: If using all scalar values, you must pass an index
+2026-06-05 07:08:58,547 - ERROR - Unexpected error for Douja Promotion Groupe Addoha: If using all scalar values, you must pass an index
+2026-06-05 07:08:59,585 - ERROR - Unexpected error for EASY BIO, Inc.: If using all scalar values, you must pass an index
+2026-06-05 07:09:00,713 - ERROR - Unexpected error for ENERES Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:09:01,847 - ERROR - Unexpected error for Echo Global Logistics, Inc.: If using all scalar values, you must pass an index
+2026-06-05 07:09:02,512 - ERROR - Unexpected error for Egypt Aluminium Co.: If using all scalar values, you must pass an index
+2026-06-05 07:09:02,746 - ERROR - Unexpected error for Egyptian Chemical Industries: If using all scalar values, you must pass an index
+2026-06-05 07:09:02,966 - ERROR - Unexpected error for Egyptian Financial & Industrial Co.: If using all scalar values, you must pass an index
+2026-06-05 07:09:03,183 - ERROR - Unexpected error for Egyptian Gulf Bank Mutual Fund: If using all scalar values, you must pass an index
+2026-06-05 07:09:03,436 - ERROR - Unexpected error for Egyptian International Pharmaceutical Industries Co.: If using all scalar values, you must pass an index
+2026-06-05 07:09:03,667 - ERROR - Unexpected error for Egyptian Iron & Steel: If using all scalar values, you must pass an index
+2026-06-05 07:09:03,899 - ERROR - Unexpected error for Egyptian for Tourism Resorts: If using all scalar values, you must pass an index
+2026-06-05 07:09:04,184 - ERROR - Unexpected error for Einhell Germany AG: If using all scalar values, you must pass an index
+2026-06-05 07:09:04,485 - ERROR - Unexpected error for El Ezz Aldekhela Steel-Alexandria: If using all scalar values, you must pass an index
+2026-06-05 07:09:04,702 - ERROR - Unexpected error for El Ezz Ceramics & Porcelain Co. (Gemma): If using all scalar values, you must pass an index
+2026-06-05 07:09:04,939 - ERROR - Unexpected error for El Kahera Housing: If using all scalar values, you must pass an index
+2026-06-05 07:09:05,187 - ERROR - Unexpected error for El Saeed Contracting & Real Estate Investment Co. SCCD: If using all scalar values, you must pass an index
+2026-06-05 07:09:05,821 - ERROR - Unexpected error for Electro Cable Egypt Co.: If using all scalar values, you must pass an index
+2026-06-05 07:09:06,158 - ERROR - Request for Elia Group SA/NV failed with status code 404
+2026-06-05 07:09:06,531 - ERROR - Unexpected error for Elsewedy Electric Co.: If using all scalar values, you must pass an index
+2026-06-05 07:09:06,808 - ERROR - Unexpected error for Emaar Misr for Development SAE: If using all scalar values, you must pass an index
+2026-06-05 07:09:07,647 - ERROR - Unexpected error for Encorp Berhad: If using all scalar values, you must pass an index
+2026-06-05 07:09:08,029 - ERROR - Request for EnerCare, Inc. /Old/ failed with status code 404
+2026-06-05 07:09:08,585 - ERROR - Unexpected error for Enlabs AB: If using all scalar values, you must pass an index
+2026-06-05 07:09:08,802 - ERROR - Unexpected error for Ennakl Automobiles SA: If using all scalar values, you must pass an index
+2026-06-05 07:09:11,234 - ERROR - Unexpected error for Exosens SAS: If using all scalar values, you must pass an index
+2026-06-05 07:09:11,957 - ERROR - Unexpected error for Ezz Steel: If using all scalar values, you must pass an index
+2026-06-05 07:09:12,458 - ERROR - Unexpected error for FCMB Group Plc: If using all scalar values, you must pass an index
+2026-06-05 07:09:12,848 - ERROR - Request for FLSmidth & Co. A/S failed with status code 404
+2026-06-05 07:09:13,382 - ERROR - Unexpected error for Falabella Peru SAA: If using all scalar values, you must pass an index
+2026-06-05 07:09:13,815 - ERROR - Unexpected error for Farm Price Holdings Bhd.: If using all scalar values, you must pass an index
+2026-06-05 07:09:14,502 - ERROR - Unexpected error for Fidelity Bank Plc: If using all scalar values, you must pass an index
+2026-06-05 07:09:16,222 - ERROR - Unexpected error for Flour Mills of Nigeria Plc: If using all scalar values, you must pass an index
+2026-06-05 07:09:16,439 - ERROR - Request for Flugger Group A/S failed with status code 404
+2026-06-05 07:09:17,210 - ERROR - Unexpected error for Fortress Transportation & Infrastructure Investors LLC: If using all scalar values, you must pass an index
+2026-06-05 07:09:18,664 - ERROR - Unexpected error for Fujian Longking Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:09:19,246 - ERROR - Unexpected error for Future Lifestyle Fashions Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:09:19,776 - ERROR - Unexpected error for GB Corp.: If using all scalar values, you must pass an index
+2026-06-05 07:09:20,425 - ERROR - Request for GN Store Nord A/S failed with status code 404
+2026-06-05 07:09:20,754 - ERROR - Unexpected error for GP Strategies Corporation: If using all scalar values, you must pass an index
+2026-06-05 07:09:21,259 - ERROR - Unexpected error for Gadwa for Industrial Development: If using all scalar values, you must pass an index
+2026-06-05 07:09:21,822 - ERROR - Request for Gateway Distriparks Ltd. /Old/ failed with status code 404
+2026-06-05 07:09:22,507 - ERROR - Request for Genmab A/S failed with status code 404
+2026-06-05 07:09:22,738 - ERROR - Unexpected error for Genor Biopharma Holdings Limited: If using all scalar values, you must pass an index
+2026-06-05 07:09:25,265 - ERROR - Unexpected error for Greentown Management Holdings Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:09:25,549 - ERROR - Unexpected error for Greif, Inc.: If using all scalar values, you must pass an index
+2026-06-05 07:09:25,821 - ERROR - Unexpected error for Grid Dynamics Holdings, Inc.: If using all scalar values, you must pass an index
+2026-06-05 07:09:26,054 - ERROR - Request for GronlandsBANKEN A/S failed with status code 404
+2026-06-05 07:09:26,840 - ERROR - Unexpected error for Guala Closures SpA: If using all scalar values, you must pass an index
+2026-06-05 07:09:27,310 - ERROR - Unexpected error for Guangzhou Hi-Target Navigation Tech Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:09:27,573 - ERROR - Request for Gubra A/S failed with status code 404
+2026-06-05 07:09:28,392 - ERROR - Request for H. Lundbeck A/S failed with status code 404
+2026-06-05 07:09:29,179 - ERROR - Unexpected error for HBM Holdings Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:09:29,997 - ERROR - Unexpected error for HRL Holdings Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:09:30,267 - ERROR - Unexpected error for HSBC Bank Plc: If using all scalar values, you must pass an index
+2026-06-05 07:09:31,456 - ERROR - Unexpected error for Hannover Finance (Luxembourg) SA: If using all scalar values, you must pass an index
+2026-06-05 07:09:32,326 - ERROR - Unexpected error for HealthCo Healthcare & Wellness REIT: If using all scalar values, you must pass an index
+2026-06-05 07:09:32,884 - ERROR - Unexpected error for Heliopolis Housing: If using all scalar values, you must pass an index
+2026-06-05 07:09:33,591 - ERROR - Unexpected error for Heska Corporation: If using all scalar values, you must pass an index
+2026-06-05 07:09:34,078 - ERROR - Unexpected error for Hightech Payment Systems SA: If using all scalar values, you must pass an index
+2026-06-05 07:09:35,664 - ERROR - Unexpected error for Housing & Development Bank: If using all scalar values, you must pass an index
+2026-06-05 07:09:36,165 - ERROR - Unexpected error for Huachangda Intelligent Equipment Group Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:09:36,452 - ERROR - Unexpected error for Huali Industrial Group Co. Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:09:36,839 - ERROR - Unexpected error for Hubei Shuanghuan Science & Technology Stock Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:09:37,989 - ERROR - Request for IC Group A/S failed with status code 404
+2026-06-05 07:09:38,946 - ERROR - Unexpected error for IIFL Capital Services Limited: If using all scalar values, you must pass an index
+2026-06-05 07:09:39,257 - ERROR - Unexpected error for ILJIN Holdings Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:09:39,846 - ERROR - Unexpected error for ING Bank NV: If using all scalar values, you must pass an index
+2026-06-05 07:09:40,614 - ERROR - Request for ISRA VISION AG /Old/ failed with status code 404
+2026-06-05 07:09:40,777 - ERROR - Request for ISS A/S failed with status code 404
+2026-06-05 07:09:41,193 - ERROR - Unexpected error for IVG Immobilien GmbH: If using all scalar values, you must pass an index
+2026-06-05 07:09:41,464 - ERROR - Unexpected error for Ibnsina Pharma: If using all scalar values, you must pass an index
+2026-06-05 07:09:43,555 - ERROR - Unexpected error for Infraestruturas de Portugal SA: If using all scalar values, you must pass an index
+2026-06-05 07:09:44,753 - ERROR - Unexpected error for Intercorp Financial Services, Inc.: If using all scalar values, you must pass an index
+2026-06-05 07:09:45,486 - ERROR - Unexpected error for Intersect ENT, Inc.: If using all scalar values, you must pass an index
+2026-06-05 07:09:46,521 - ERROR - Unexpected error for Ithaca Petroleum Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:09:47,847 - ERROR - Unexpected error for Jacana Minerals Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:09:48,595 - ERROR - Unexpected error for Jarir Marketing Co.: If using all scalar values, you must pass an index
+2026-06-05 07:09:49,035 - ERROR - Unexpected error for Jet Contractors SA: If using all scalar values, you must pass an index
+2026-06-05 07:09:49,713 - ERROR - Unexpected error for Jilin Aodong Pharmaceutical Group Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:09:50,415 - ERROR - Unexpected error for Jordan Telecommunications Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:09:50,747 - ERROR - Unexpected error for Juhayna Food Industries: If using all scalar values, you must pass an index
+2026-06-05 07:09:51,012 - ERROR - Unexpected error for Jungheinrich AG: If using all scalar values, you must pass an index
+2026-06-05 07:09:51,333 - ERROR - Request for Jyske Bank A/S failed with status code 404
+2026-06-05 07:09:52,521 - ERROR - Unexpected error for KSB SE & Co. KGaA: If using all scalar values, you must pass an index
+2026-06-05 07:09:52,938 - ERROR - Unexpected error for Kadmon Holdings, Inc.: If using all scalar values, you must pass an index
+2026-06-05 07:09:53,815 - ERROR - Unexpected error for Kasen International Holdings Limited: If using all scalar values, you must pass an index
+2026-06-05 07:09:54,570 - ERROR - Unexpected error for Kelly Services, Inc.: If using all scalar values, you must pass an index
+2026-06-05 07:09:55,441 - ERROR - Unexpected error for KinderCare Learning Companies, Inc.: If using all scalar values, you must pass an index
+2026-06-05 07:09:59,304 - ERROR - Unexpected error for Label'Vie SA: If using all scalar values, you must pass an index
+2026-06-05 07:09:59,728 - ERROR - Unexpected error for Land Securities Capital Markets Plc: If using all scalar values, you must pass an index
+2026-06-05 07:09:59,999 - ERROR - Unexpected error for Land'Or SA: If using all scalar values, you must pass an index
+2026-06-05 07:10:00,309 - ERROR - Unexpected error for Lanzhou Foci Pharmaceutical Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:10:01,216 - ERROR - Unexpected error for Les Eaux Minerales d'Oulmes SA: If using all scalar values, you must pass an index
+2026-06-05 07:10:01,455 - ERROR - Unexpected error for Lesieur Cristal SA: If using all scalar values, you must pass an index
+2026-06-05 07:10:02,003 - ERROR - Unexpected error for Lier Chemical Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:10:03,260 - ERROR - Unexpected error for Lloyds Bank Plc: If using all scalar values, you must pass an index
+2026-06-05 07:10:04,509 - ERROR - Unexpected error for Luxchem Corporation Berhad: If using all scalar values, you must pass an index
+2026-06-05 07:10:04,724 - ERROR - Unexpected error for Luxembourg Treasury Securities SA: If using all scalar values, you must pass an index
+2026-06-05 07:10:05,024 - ERROR - Unexpected error for Luz del Sur SA: If using all scalar values, you must pass an index
+2026-06-05 07:10:05,296 - ERROR - Unexpected error for Lydec SA: If using all scalar values, you must pass an index
+2026-06-05 07:10:05,664 - ERROR - Unexpected error for M.M. Group for Industry & International Trade SAE: If using all scalar values, you must pass an index
+2026-06-05 07:10:06,434 - ERROR - Unexpected error for MG Unit Trust: If using all scalar values, you must pass an index
+2026-06-05 07:10:06,894 - ERROR - Unexpected error for MIV Global Medtech Fund: If using all scalar values, you must pass an index
+2026-06-05 07:10:07,799 - ERROR - Unexpected error for Macro Group Pharmaceutical SAE: If using all scalar values, you must pass an index
+2026-06-05 07:10:08,069 - ERROR - Unexpected error for Madinet Masr for Housing & Development: If using all scalar values, you must pass an index
+2026-06-05 07:10:08,863 - ERROR - Unexpected error for Managem SA: If using all scalar values, you must pass an index
+2026-06-05 07:10:09,249 - ERROR - Unexpected error for Mannai Corp. QPSC: If using all scalar values, you must pass an index
+2026-06-05 07:10:09,497 - ERROR - Unexpected error for ManpowerGroup Greater China Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:10:09,983 - ERROR - Unexpected error for Maridive & Oil Services SAE: If using all scalar values, you must pass an index
+2026-06-05 07:10:10,383 - ERROR - Unexpected error for Maroc Telecom SA: If using all scalar values, you must pass an index
+2026-06-05 07:10:10,625 - ERROR - Unexpected error for Marsa Maroc: If using all scalar values, you must pass an index
+2026-06-05 07:10:10,986 - ERROR - Unexpected error for Marumae Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:10:11,304 - ERROR - Unexpected error for Masan Consumer Corp.: If using all scalar values, you must pass an index
+2026-06-05 07:10:11,589 - ERROR - Request for Matas A/S failed with status code 404
+2026-06-05 07:10:12,314 - ERROR - Unexpected error for McCormick & Company, Incorporated: If using all scalar values, you must pass an index
+2026-06-05 07:10:13,203 - ERROR - Unexpected error for Medicare Group QSC: If using all scalar values, you must pass an index
+2026-06-05 07:10:13,636 - ERROR - Unexpected error for Mega Lifesciences Public Company Limited: If using all scalar values, you must pass an index
+2026-06-05 07:10:14,107 - ERROR - Unexpected error for Melewar Industrial Group Bhd.: If using all scalar values, you must pass an index
+2026-06-05 07:10:14,810 - ERROR - Unexpected error for Mesaieed Petrochemical Holding Co. QSC: If using all scalar values, you must pass an index
+2026-06-05 07:10:15,361 - ERROR - Unexpected error for Metsera, Inc.: If using all scalar values, you must pass an index
+2026-06-05 07:10:16,113 - ERROR - Unexpected error for Microdata SA: If using all scalar values, you must pass an index
+2026-06-05 07:10:16,679 - ERROR - Unexpected error for Minapharm Pharmaceuticals: If using all scalar values, you must pass an index
+2026-06-05 07:10:17,095 - ERROR - Unexpected error for Minmetals Development Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:10:17,365 - ERROR - Request for Mirae Asset Securities Co., Ltd. /Old/ failed with status code 404
+2026-06-05 07:10:17,667 - ERROR - Unexpected error for Misr Cement Co. (Qena): If using all scalar values, you must pass an index
+2026-06-05 07:10:17,900 - ERROR - Unexpected error for Misr Chemical Industries Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:10:18,771 - ERROR - Unexpected error for Molibdenos y Metales SA: If using all scalar values, you must pass an index
+2026-06-05 07:10:20,969 - ERROR - Request for NH Investment & Securities Co., Ltd. /Old/ failed with status code 404
+2026-06-05 07:10:21,239 - ERROR - Unexpected error for NHN BUGS Corp.: If using all scalar values, you must pass an index
+2026-06-05 07:10:21,815 - ERROR - Request for NKT A/S failed with status code 404
+2026-06-05 07:10:22,564 - ERROR - Request for NNIT A/S failed with status code 404
+2026-06-05 07:10:23,322 - ERROR - Request for NTG Nordic Transport Group A/S failed with status code 404
+2026-06-05 07:10:24,321 - ERROR - Unexpected error for Nanjing Pharmaceutical Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:10:25,544 - ERROR - Unexpected error for Nationale-Nederlanden Bank NV: If using all scalar values, you must pass an index
+2026-06-05 07:10:25,915 - ERROR - Unexpected error for Nationwide Building Society: If using all scalar values, you must pass an index
+2026-06-05 07:10:26,300 - ERROR - Unexpected error for Navios Maritime Partners L.P.: If using all scalar values, you must pass an index
+2026-06-05 07:10:26,556 - ERROR - Unexpected error for Navitas Semiconductor Corporation: If using all scalar values, you must pass an index
+2026-06-05 07:10:27,505 - ERROR - Request for Netcompany Group A/S failed with status code 404
+2026-06-05 07:10:28,706 - ERROR - Unexpected error for Nextensa NV: If using all scalar values, you must pass an index
+2026-06-05 07:10:28,975 - ERROR - Unexpected error for Ngern Tid Lor Public Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:10:29,721 - ERROR - Unexpected error for Nile Cotton Ginning: If using all scalar values, you must pass an index
+2026-06-05 07:10:29,893 - ERROR - Request for Nilfisk Holding A/S failed with status code 404
+2026-06-05 07:10:30,355 - ERROR - Unexpected error for Ningxia Qinglong Pipes Industry Group Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:10:31,106 - ERROR - Request for Nishimoto Co., Ltd. /Chuo-Ku/ failed with status code 404
+2026-06-05 07:10:32,036 - ERROR - Unexpected error for Nitro Software Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:10:32,423 - ERROR - Unexpected error for Nobina AB: If using all scalar values, you must pass an index
+2026-06-05 07:10:32,874 - ERROR - Unexpected error for Nordea Bank Finland Abp: If using all scalar values, you must pass an index
+2026-06-05 07:10:33,640 - ERROR - Unexpected error for Northern Rock (Asset Management) Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:10:33,960 - ERROR - Unexpected error for Norva24 Group AB: If using all scalar values, you must pass an index
+2026-06-05 07:10:34,245 - ERROR - Unexpected error for Notable Labs Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:10:34,678 - ERROR - Unexpected error for Noventiq Holdings Plc: If using all scalar values, you must pass an index
+2026-06-05 07:10:34,860 - ERROR - Request for Novo Nordisk A/S failed with status code 404
+2026-06-05 07:10:35,062 - ERROR - Request for Novonesis A/S failed with status code 404
+2026-06-05 07:10:37,402 - ERROR - Unexpected error for Obour Land for Food Industries: If using all scalar values, you must pass an index
+2026-06-05 07:10:38,401 - ERROR - Unexpected error for Oman Cables Industry SAOG: If using all scalar values, you must pass an index
+2026-06-05 07:10:39,059 - ERROR - Unexpected error for OncoTherapy Science, Inc.: If using all scalar values, you must pass an index
+2026-06-05 07:10:39,396 - ERROR - Unexpected error for One Tech Holding SA: If using all scalar values, you must pass an index
+2026-06-05 07:10:40,196 - ERROR - Unexpected error for Orascom Development Egypt SAE: If using all scalar values, you must pass an index
+2026-06-05 07:10:40,552 - ERROR - Unexpected error for Organogenesis Holdings Inc.: If using all scalar values, you must pass an index
+2026-06-05 07:10:41,017 - ERROR - Unexpected error for Oriental Weavers Group: If using all scalar values, you must pass an index
+2026-06-05 07:10:41,415 - ERROR - Request for Orsted A/S failed with status code 404
+2026-06-05 07:10:41,712 - ERROR - Unexpected error for Orygen Peru SAA: If using all scalar values, you must pass an index
+2026-06-05 07:10:42,018 - ERROR - Request for Ostasiatiske Kompagni A/S failed with status code 404
+2026-06-05 07:10:42,862 - ERROR - Unexpected error for PACS Group, Inc.: If using all scalar values, you must pass an index
+2026-06-05 07:10:43,083 - ERROR - Unexpected error for PAION AG: If using all scalar values, you must pass an index
+2026-06-05 07:10:43,299 - ERROR - Request for PARKEN Sport & Entertainment A/S failed with status code 404
+2026-06-05 07:10:44,903 - ERROR - Unexpected error for PT Barito Pacific Tbk: If using all scalar values, you must pass an index
+2026-06-05 07:10:46,917 - ERROR - Unexpected error for PZ Cormay SA: If using all scalar values, you must pass an index
+2026-06-05 07:10:47,177 - ERROR - Unexpected error for Pace Development Corp. Public Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:10:47,550 - ERROR - Unexpected error for Pacific Online Systems Corp.: If using all scalar values, you must pass an index
+2026-06-05 07:10:47,917 - ERROR - Unexpected error for Paints & Chemical Industries Co.: If using all scalar values, you must pass an index
+2026-06-05 07:10:48,139 - ERROR - Unexpected error for Palabora Mining Co.: If using all scalar values, you must pass an index
+2026-06-05 07:10:48,443 - ERROR - Unexpected error for Palm Hills Development Co.: If using all scalar values, you must pass an index
+2026-06-05 07:10:49,969 - ERROR - Request for Per Aarsleff Holding A/S failed with status code 404
+2026-06-05 07:10:52,100 - ERROR - Unexpected error for Pioneers Properties for Urban Development: If using all scalar values, you must pass an index
+2026-06-05 07:10:52,472 - ERROR - Unexpected error for Pirelli International Plc: If using all scalar values, you must pass an index
+2026-06-05 07:10:53,244 - ERROR - Unexpected error for Poly Union Chemical Holding Group Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:10:53,633 - ERROR - Unexpected error for Porsche AG: If using all scalar values, you must pass an index
+2026-06-05 07:10:53,848 - ERROR - Unexpected error for Porsche Automobil Holding SE: If using all scalar values, you must pass an index
+2026-06-05 07:10:55,102 - ERROR - Unexpected error for ProMOS Technologies, Inc.: If using all scalar values, you must pass an index
+2026-06-05 07:10:56,604 - ERROR - Unexpected error for Qatar Fuel-Woqod QSC: If using all scalar values, you must pass an index
+2026-06-05 07:10:56,858 - ERROR - Unexpected error for Qatar Industrial Manufacturing Co.: If using all scalar values, you must pass an index
+2026-06-05 07:10:57,128 - ERROR - Unexpected error for Qatar International Islamic Bank: If using all scalar values, you must pass an index
+2026-06-05 07:10:57,375 - ERROR - Unexpected error for Qatar Islamic Bank: If using all scalar values, you must pass an index
+2026-06-05 07:10:57,858 - ERROR - Unexpected error for Qatar National Cement Co.: If using all scalar values, you must pass an index
+2026-06-05 07:10:58,107 - ERROR - Unexpected error for Qatari Investors Group: If using all scalar values, you must pass an index
+2026-06-05 07:10:58,501 - ERROR - Request for Quad/Graphics, Inc. failed with status code 404
+2026-06-05 07:10:58,934 - ERROR - Unexpected error for Qudian, Inc.: If using all scalar values, you must pass an index
+2026-06-05 07:10:59,317 - ERROR - Unexpected error for Qurain Petrochemical Industries Co. KSC: If using all scalar values, you must pass an index
+2026-06-05 07:10:59,599 - ERROR - Unexpected error for R&S Group Holding AG: If using all scalar values, you must pass an index
+2026-06-05 07:11:00,817 - ERROR - Request for ROCKWOOL A/S failed with status code 404
+2026-06-05 07:11:01,945 - ERROR - Unexpected error for Raspberry Pi Holdings Plc: If using all scalar values, you must pass an index
+2026-06-05 07:11:02,542 - ERROR - Unexpected error for Raya Contact Center: If using all scalar values, you must pass an index
+2026-06-05 07:11:02,784 - ERROR - Unexpected error for Raya Holding for Financial Investments SAE: If using all scalar values, you must pass an index
+2026-06-05 07:11:04,077 - ERROR - Unexpected error for Remco Tourism Villages Construction S.A.E.: If using all scalar values, you must pass an index
+2026-06-05 07:11:04,515 - ERROR - Unexpected error for Reneuco Bhd.: If using all scalar values, you must pass an index
+2026-06-05 07:11:05,002 - ERROR - Unexpected error for Residences Dar Saada SA: If using all scalar values, you must pass an index
+2026-06-05 07:11:05,854 - ERROR - Request for Ringkjobing Landbobank A/S failed with status code 404
+2026-06-05 07:11:06,216 - ERROR - Unexpected error for Risma: If using all scalar values, you must pass an index
+2026-06-05 07:11:06,903 - ERROR - Unexpected error for Roctec Global Public Company Limited: If using all scalar values, you must pass an index
+2026-06-05 07:11:07,490 - ERROR - Unexpected error for Rosseti Lenenergo PJSC: If using all scalar values, you must pass an index
+2026-06-05 07:11:07,886 - ERROR - Request for Royal Unibrew A/S failed with status code 404
+2026-06-05 07:11:09,133 - ERROR - Unexpected error for SCI Electric Public Co. Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:11:10,307 - ERROR - Request for SK Holdings Co., Ltd. /Old/ failed with status code 404
+2026-06-05 07:11:12,362 - ERROR - Unexpected error for Saga Falabella SA: If using all scalar values, you must pass an index
+2026-06-05 07:11:12,624 - ERROR - Unexpected error for Sagami Rubber Industries Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:11:12,883 - ERROR - Unexpected error for Sahara International Petrochemical Co.: If using all scalar values, you must pass an index
+2026-06-05 07:11:13,317 - ERROR - Unexpected error for Salafin SA: If using all scalar values, you must pass an index
+2026-06-05 07:11:15,131 - ERROR - Unexpected error for Santander Financial Services Plc: If using all scalar values, you must pass an index
+2026-06-05 07:11:15,363 - ERROR - Unexpected error for Santander UK Plc: If using all scalar values, you must pass an index
+2026-06-05 07:11:16,706 - ERROR - Request for Scandinavian Private Equity A/S failed with status code 404
+2026-06-05 07:11:17,031 - ERROR - Request for Schouw & Co A/S failed with status code 404
+2026-06-05 07:11:17,501 - ERROR - Unexpected error for Scotiabank Peru SA: If using all scalar values, you must pass an index
+2026-06-05 07:11:17,729 - ERROR - Unexpected error for Scotland Gas Networks Plc: If using all scalar values, you must pass an index
+2026-06-05 07:11:18,328 - ERROR - Unexpected error for Securitized Asset Backed Receivables LLC Trust 2007-BR2: If using all scalar values, you must pass an index
+2026-06-05 07:11:19,749 - ERROR - Unexpected error for Seven-Up Bottling Co. Plc: If using all scalar values, you must pass an index
+2026-06-05 07:11:20,043 - ERROR - Unexpected error for Sfil SA: If using all scalar values, you must pass an index
+2026-06-05 07:11:20,438 - ERROR - Unexpected error for Shandong Minhe Animal Husbandry Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:11:21,425 - ERROR - Unexpected error for Sharps Compliance Corp.: If using all scalar values, you must pass an index
+2026-06-05 07:11:21,827 - ERROR - Unexpected error for Shenyang Chemical Industry Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:11:22,613 - ERROR - Unexpected error for Shenzhen Zowee Tech Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:11:24,200 - ERROR - Unexpected error for Sidi Kerir Petrochemicals: If using all scalar values, you must pass an index
+2026-06-05 07:11:24,885 - ERROR - Unexpected error for Silver Bay Realty Trust Corp.: If using all scalar values, you must pass an index
+2026-06-05 07:11:25,148 - ERROR - Request for SimCorp A/S failed with status code 404
+2026-06-05 07:11:26,270 - ERROR - Unexpected error for Six of October Development & Investment (SODIC): If using all scalar values, you must pass an index
+2026-06-05 07:11:27,498 - ERROR - Unexpected error for Societe Tunisienne d'Assurances & de Reassurances: If using all scalar values, you must pass an index
+2026-06-05 07:11:27,912 - ERROR - Unexpected error for Societe d'Equipement Domestique et Menager SA: If using all scalar values, you must pass an index
+2026-06-05 07:11:28,328 - ERROR - Unexpected error for Societe des Boissons du Maroc SA: If using all scalar values, you must pass an index
+2026-06-05 07:11:29,185 - ERROR - Request for Solar A/S failed with status code 404
+2026-06-05 07:11:30,055 - ERROR - Unexpected error for Sothema: If using all scalar values, you must pass an index
+2026-06-05 07:11:30,271 - ERROR - Unexpected error for Sotipapier SA: If using all scalar values, you must pass an index
+2026-06-05 07:11:30,587 - ERROR - Unexpected error for South Valley Cement Co.: If using all scalar values, you must pass an index
+2026-06-05 07:11:30,991 - ERROR - Request for Spar Nord Bank A/S failed with status code 404
+2026-06-05 07:11:31,824 - ERROR - Unexpected error for SpyroSoft SA: If using all scalar values, you must pass an index
+2026-06-05 07:11:33,665 - ERROR - Request for Strategic Investments A/S failed with status code 404
+2026-06-05 07:11:34,012 - ERROR - Unexpected error for Studio City International Holdings Limited: If using all scalar values, you must pass an index
+2026-06-05 07:11:34,322 - ERROR - Unexpected error for Suez Cement Co.: If using all scalar values, you must pass an index
+2026-06-05 07:11:35,903 - ERROR - Request for Svitzer Group A/S failed with status code 404
+2026-06-05 07:11:36,568 - ERROR - Unexpected error for Syndax Pharmaceuticals, Inc.: If using all scalar values, you must pass an index
+2026-06-05 07:11:37,564 - ERROR - Unexpected error for TCP International Holdings Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:11:37,760 - ERROR - Request for TDC Holding A/S failed with status code 404
+2026-06-05 07:11:38,211 - ERROR - Unexpected error for TF Bank AB: If using all scalar values, you must pass an index
+2026-06-05 07:11:39,074 - ERROR - Request for TOKAI Corp. /9729/ failed with status code 404
+2026-06-05 07:11:40,455 - ERROR - Unexpected error for Taaleem Management Services SAE: If using all scalar values, you must pass an index
+2026-06-05 07:11:41,400 - ERROR - Unexpected error for Talaat Moustafa Group Holding: If using all scalar values, you must pass an index
+2026-06-05 07:11:41,659 - ERROR - Unexpected error for Talanx Finanz (Luxemburg) SA: If using all scalar values, you must pass an index
+2026-06-05 07:11:42,808 - ERROR - Unexpected error for TechTarget, Inc.: If using all scalar values, you must pass an index
+2026-06-05 07:11:43,920 - ERROR - Unexpected error for Tenth of Ramadan Pharmaceutical Industries & Diagnostic-Rameda: If using all scalar values, you must pass an index
+2026-06-05 07:11:44,444 - ERROR - Unexpected error for Terega SAS: If using all scalar values, you must pass an index
+2026-06-05 07:11:45,121 - ERROR - Unexpected error for Thames Water Utilities Finance Plc: If using all scalar values, you must pass an index
+2026-06-05 07:11:45,542 - ERROR - Unexpected error for The Arab Ceramic Co. - Ceramica Remas: If using all scalar values, you must pass an index
+2026-06-05 07:11:46,172 - ERROR - Request for The Drilling Company of 1972 A/S failed with status code 404
+2026-06-05 07:11:46,964 - ERROR - Unexpected error for The Kenya Power & Lighting Co. Plc: If using all scalar values, you must pass an index
+2026-06-05 07:11:48,835 - ERROR - Unexpected error for Tilaknagar Industries Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:11:49,505 - ERROR - Unexpected error for Titan America SA: If using all scalar values, you must pass an index
+2026-06-05 07:11:50,668 - ERROR - Request for Topdanmark A/S failed with status code 404
+2026-06-05 07:11:51,089 - ERROR - Unexpected error for Torex Semiconductor Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:11:51,518 - ERROR - Unexpected error for TotalEnergies Marketing Maroc SA: If using all scalar values, you must pass an index
+2026-06-05 07:11:53,001 - ERROR - Unexpected error for Triple-S Management Corporation: If using all scalar values, you must pass an index
+2026-06-05 07:11:53,503 - ERROR - Request for Tryg A/S failed with status code 404
+2026-06-05 07:11:54,370 - ERROR - Unexpected error for U Consumer Finance SAE: If using all scalar values, you must pass an index
+2026-06-05 07:11:54,651 - ERROR - Request for UBS AG /Old/ failed with status code 404
+2026-06-05 07:11:56,027 - ERROR - Unexpected error for Unbound group PLC: If using all scalar values, you must pass an index
+2026-06-05 07:11:56,896 - ERROR - Unexpected error for United Development Co.: If using all scalar values, you must pass an index
+2026-06-05 07:11:57,187 - ERROR - Unexpected error for United Housing & Development: If using all scalar values, you must pass an index
+2026-06-05 07:11:57,952 - ERROR - Unexpected error for Upper Egypt Flour Mills Co.: If using all scalar values, you must pass an index
+2026-06-05 07:11:59,032 - ERROR - Unexpected error for Valartis Group AG: If using all scalar values, you must pass an index
+2026-06-05 07:11:59,881 - ERROR - Unexpected error for Venture Global, Inc.: If using all scalar values, you must pass an index
+2026-06-05 07:12:00,303 - ERROR - Unexpected error for Veris Limited: If using all scalar values, you must pass an index
+2026-06-05 07:12:00,629 - ERROR - Request for Vestas Wind Systems A/S failed with status code 404
+2026-06-05 07:12:00,996 - ERROR - Unexpected error for Viacom Inc.: If using all scalar values, you must pass an index
+2026-06-05 07:12:01,830 - ERROR - Unexpected error for Vietnam Engine & Agricultural Machinery Corp.: If using all scalar values, you must pass an index
+2026-06-05 07:12:02,138 - ERROR - Unexpected error for Viettel Post JSC: If using all scalar values, you must pass an index
+2026-06-05 07:12:02,787 - ERROR - Unexpected error for Vimian Group AB: If using all scalar values, you must pass an index
+2026-06-05 07:12:04,343 - ERROR - Unexpected error for Von Roll Holding AG: If using all scalar values, you must pass an index
+2026-06-05 07:12:05,099 - ERROR - Unexpected error for WHA Industrial Development Public Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:12:05,718 - ERROR - Unexpected error for Wafa Assurance SA: If using all scalar values, you must pass an index
+2026-06-05 07:12:06,218 - ERROR - Unexpected error for Wanbangde Pharmaceutical Holding Group Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:12:07,213 - ERROR - Request for Welspun Enterprises Ltd. /Old/ failed with status code 404
+2026-06-05 07:12:09,881 - ERROR - Unexpected error for Wrkr Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:12:10,197 - ERROR - Unexpected error for Wuhan Guide Infrared Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:12:10,982 - ERROR - Unexpected error for Xiamen Intretech, Inc.: If using all scalar values, you must pass an index
+2026-06-05 07:12:11,361 - ERROR - Unexpected error for Xining Special Steel Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:12:11,600 - ERROR - Unexpected error for Xinjiang Ba Yi Iron & Steel Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:12:12,085 - ERROR - Unexpected error for Xvivo Perfusion AB: If using all scalar values, you must pass an index
+2026-06-05 07:12:13,190 - ERROR - Unexpected error for Yifan Pharmaceutical Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:12:13,739 - ERROR - Unexpected error for Yorkshire Water Services Bradford Finance Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:12:14,824 - ERROR - Unexpected error for ZYF Lopsking Material Technology Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:12:15,120 - ERROR - Request for Zealand Pharma A/S failed with status code 404
+2026-06-05 07:12:15,705 - ERROR - Unexpected error for Zhaopin Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:12:16,107 - ERROR - Unexpected error for Zhejiang Hangmin Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:12:16,787 - ERROR - Unexpected error for Zhengzhou Coal Mining Machinery Group Company Limited: If using all scalar values, you must pass an index
+2026-06-05 07:12:17,205 - ERROR - Unexpected error for Zhou Liu Fu Jewellery Co., Ltd.: If using all scalar values, you must pass an index
+2026-06-05 07:12:17,964 - ERROR - Request for ageas SA/NV failed with status code 404
+2026-06-05 07:12:18,545 - ERROR - Unexpected error for e-Finance for Digital & Financial Investments SAE: If using all scalar values, you must pass an index
+2026-06-05 07:12:19,215 - ERROR - Unexpected error for home24 SE: If using all scalar values, you must pass an index
+2026-06-05 07:12:19,995 - INFO - Scraping completed
+2026-06-05 07:12:19,996 - INFO - Total processed: 16892
+2026-06-05 07:12:19,996 - INFO - Skipped (already exist): 16286
+2026-06-05 07:12:19,996 - INFO - Failed: 426, company names saved to data/failed_names.parquet
+2026-06-05 21:01:18,230 - INFO - Starting companies info querying
+2026-06-05 21:01:18,230 - INFO - Loading input file: data/company_names.parquet
+2026-06-05 21:01:18,331 - INFO - Total rows in input Parquet file: 16802
+2026-06-05 21:01:18,584 - INFO - Loaded existing data with 145487 records
+2026-06-05 21:01:18,696 - INFO - Loaded existing table with 145487 records
+2026-06-05 21:01:20,456 - ERROR - Request for A.P. Moller-Maersk A/S failed with status code 404
+2026-06-05 21:01:24,097 - ERROR - Unexpected error for AFMA SA: 'str' object has no attribute 'get'
+2026-06-05 21:01:24,612 - ERROR - Request for AL Sydbank A/S failed with status code 404
+2026-06-05 21:01:24,825 - ERROR - Request for ALK-Abello A/S failed with status code 404
+2026-06-05 21:01:27,032 - ERROR - Unexpected error for ASEC Co. for Mining: 'str' object has no attribute 'get'
+2026-06-05 21:01:27,446 - ERROR - Unexpected error for ASTARTA Holding Plc: 'str' object has no attribute 'get'
+2026-06-05 21:01:28,945 - ERROR - Unexpected error for Aarti Surfactants Limited: 'str' object has no attribute 'get'
+2026-06-05 21:01:29,429 - ERROR - Unexpected error for Abou Kir Fertilizers: 'str' object has no attribute 'get'
+2026-06-05 21:01:29,707 - ERROR - Unexpected error for Abu Dhabi Islamic Bank-Egypt: 'str' object has no attribute 'get'
+2026-06-05 21:01:29,997 - ERROR - Unexpected error for AcadeMedia AB: 'str' object has no attribute 'get'
+2026-06-05 21:01:35,095 - ERROR - Unexpected error for Airports Corp. of Vietnam: 'str' object has no attribute 'get'
+2026-06-05 21:01:35,512 - ERROR - Unexpected error for Akdital SA: 'str' object has no attribute 'get'
+2026-06-05 21:01:35,897 - ERROR - Unexpected error for Al Baraka Bank Egypt: 'str' object has no attribute 'get'
+2026-06-05 21:01:36,114 - ERROR - Unexpected error for Al Khaleej Takaful Group: 'str' object has no attribute 'get'
+2026-06-05 21:01:37,759 - ERROR - Unexpected error for Alexandria Containers & Goods: 'str' object has no attribute 'get'
+2026-06-05 21:01:37,959 - ERROR - Unexpected error for Alexandria Mineral Oils Co.: 'str' object has no attribute 'get'
+2026-06-05 21:01:38,175 - ERROR - Unexpected error for Alexandria Pharmaceuticals: 'str' object has no attribute 'get'
+2026-06-05 21:01:38,405 - ERROR - Unexpected error for Alexandria Spinning & Weaving Co.: 'str' object has no attribute 'get'
+2026-06-05 21:01:38,763 - ERROR - Unexpected error for Alijarah Holding: 'str' object has no attribute 'get'
+2026-06-05 21:01:39,446 - ERROR - Request for Alm. Brand A/S failed with status code 404
+2026-06-05 21:01:39,910 - ERROR - Unexpected error for Alpha and Omega Semiconductor Limited: 'str' object has no attribute 'get'
+2026-06-05 21:01:40,628 - ERROR - Unexpected error for Amalgamated Appliance Holdings Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:01:40,944 - ERROR - Request for Ambu A/S failed with status code 404
+2026-06-05 21:01:41,273 - ERROR - Unexpected error for Amer Group Holding: 'str' object has no attribute 'get'
+2026-06-05 21:01:43,232 - ERROR - Request for Anheuser-Busch InBev SA/NV failed with status code 404
+2026-06-05 21:01:43,443 - ERROR - Unexpected error for Anheuser-Busch North American Holding Corp.: 'str' object has no attribute 'get'
+2026-06-05 21:01:43,677 - ERROR - Unexpected error for Anhui Golden Seed Winery Co., Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:01:44,910 - ERROR - Unexpected error for Arab Co. for Asset Management & Development: 'str' object has no attribute 'get'
+2026-06-05 21:01:45,123 - ERROR - Unexpected error for Arab Cotton Ginning Co.: 'str' object has no attribute 'get'
+2026-06-05 21:01:45,370 - ERROR - Unexpected error for Arabian Cement Co. (Egypt): 'str' object has no attribute 'get'
+2026-06-05 21:01:45,602 - ERROR - Unexpected error for Arabian Food Industries Co.: 'str' object has no attribute 'get'
+2026-06-05 21:01:46,058 - ERROR - Unexpected error for Architectural Surfaces, Inc.: 'str' object has no attribute 'get'
+2026-06-05 21:01:46,458 - ERROR - Unexpected error for Ardent Health Partners, Inc.: 'str' object has no attribute 'get'
+2026-06-05 21:01:47,660 - ERROR - Unexpected error for Areva SA: 'str' object has no attribute 'get'
+2026-06-05 21:01:48,227 - ERROR - Request for Arrowhead Properties Ltd. /Old/ failed with status code 404
+2026-06-05 21:01:48,743 - ERROR - Request for Ascendis Pharma A/S failed with status code 404
+2026-06-05 21:01:49,360 - ERROR - Unexpected error for Asian Growth Properties Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:01:49,696 - ERROR - Unexpected error for Aspire Capital Holding For Financial Investments: 'str' object has no attribute 'get'
+2026-06-05 21:01:50,509 - ERROR - Unexpected error for AtlantaSanad: 'str' object has no attribute 'get'
+2026-06-05 21:01:50,715 - ERROR - Unexpected error for Atlantic Capital Bancshares, Inc.: 'str' object has no attribute 'get'
+2026-06-05 21:01:50,916 - ERROR - Request for Atlantic Petroleum P/F failed with status code 404
+2026-06-05 21:01:51,385 - ERROR - Unexpected error for Attijariwafa Bank: 'str' object has no attribute 'get'
+2026-06-05 21:01:51,734 - ERROR - Request for Auriga Industries A/S failed with status code 404
+2026-06-05 21:01:52,204 - ERROR - Unexpected error for Auto Hall SA: 'str' object has no attribute 'get'
+2026-06-05 21:01:52,892 - ERROR - Unexpected error for Avid Bioservices, Inc.: 'str' object has no attribute 'get'
+2026-06-05 21:01:54,461 - ERROR - Request for B/E Aerospace, Inc. failed with status code 404
+2026-06-05 21:01:54,846 - ERROR - Request for BBX Capital Corp. /Old/ failed with status code 404
+2026-06-05 21:01:56,983 - ERROR - Unexpected error for Bairong Inc.: 'str' object has no attribute 'get'
+2026-06-05 21:01:57,276 - ERROR - Unexpected error for Bajel Projects Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:01:57,742 - ERROR - Unexpected error for Banca Popolare dell Etruria e del Lazio SCARL: 'str' object has no attribute 'get'
+2026-06-05 21:01:57,955 - ERROR - Unexpected error for Banca Popolare di Milano SCRL: 'str' object has no attribute 'get'
+2026-06-05 21:01:58,421 - ERROR - Unexpected error for Banco Santander Totta SA: 'str' object has no attribute 'get'
+2026-06-05 21:02:00,226 - ERROR - Request for Bang & Olufsen A/S failed with status code 404
+2026-06-05 21:02:00,721 - ERROR - Unexpected error for Bank of Africa SA: 'str' object has no attribute 'get'
+2026-06-05 21:02:02,123 - ERROR - Unexpected error for Bank of Scotland Plc: 'str' object has no attribute 'get'
+2026-06-05 21:02:02,478 - ERROR - Unexpected error for Banque Internationale Arabe de Tunisie SA: 'str' object has no attribute 'get'
+2026-06-05 21:02:02,792 - ERROR - Unexpected error for Barclays Bank Plc: 'str' object has no attribute 'get'
+2026-06-05 21:02:03,158 - ERROR - Unexpected error for Barwa Real Estate Co.: 'str' object has no attribute 'get'
+2026-06-05 21:02:04,359 - ERROR - Unexpected error for Basellandschaftliche Kantonalbank: 'str' object has no attribute 'get'
+2026-06-05 21:02:04,725 - ERROR - Unexpected error for Basler Kantonalbank: 'str' object has no attribute 'get'
+2026-06-05 21:02:05,055 - ERROR - Request for Bavarian Nordic A/S failed with status code 404
+2026-06-05 21:02:05,724 - ERROR - Unexpected error for Beijing Gehua CATV Network Co., Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:02:06,976 - ERROR - Unexpected error for Better World Green Public Co. Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:02:07,204 - ERROR - Unexpected error for Betterware de Mexico SAPI de CV: 'str' object has no attribute 'get'
+2026-06-05 21:02:08,802 - ERROR - Unexpected error for Binh Duong Water Environment Corp. JSC: 'str' object has no attribute 'get'
+2026-06-05 21:02:09,050 - ERROR - Unexpected error for Binh Son Refining & Petrochemical Co. Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:02:09,674 - ERROR - Unexpected error for Black Pearl Group Limited: 'str' object has no attribute 'get'
+2026-06-05 21:02:11,737 - ERROR - Unexpected error for Bradford & Bingley Plc: 'str' object has no attribute 'get'
+2026-06-05 21:02:12,145 - ERROR - Unexpected error for Brederode SA: 'str' object has no attribute 'get'
+2026-06-05 21:02:12,691 - ERROR - Request for Brodrene A&O Johansen A/S failed with status code 404
+2026-06-05 21:02:12,858 - ERROR - Request for Brodrene Hartmann A/S failed with status code 404
+2026-06-05 21:02:13,312 - ERROR - Unexpected error for Brussels Airport Co. SA: 'str' object has no attribute 'get'
+2026-06-05 21:02:13,856 - ERROR - Unexpected error for Bushiroad, Inc.: 'str' object has no attribute 'get'
+2026-06-05 21:02:15,228 - ERROR - Unexpected error for C&S Asset Management Co., Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:02:15,757 - ERROR - Unexpected error for CCL Industries Inc.: 'str' object has no attribute 'get'
+2026-06-05 21:02:16,374 - ERROR - Unexpected error for CI Capital Holding for Financial Investments: 'str' object has no attribute 'get'
+2026-06-05 21:02:18,873 - ERROR - Unexpected error for CMC Corp.: 'str' object has no attribute 'get'
+2026-06-05 21:02:19,606 - ERROR - Unexpected error for COSUMAR SA: 'str' object has no attribute 'get'
+2026-06-05 21:02:20,058 - ERROR - Unexpected error for CRCAM Atlantique Vendee: 'str' object has no attribute 'get'
+2026-06-05 21:02:20,283 - ERROR - Unexpected error for CRCAM Normandie-Seine: 'str' object has no attribute 'get'
+2026-06-05 21:02:20,491 - ERROR - Unexpected error for CRCAM de Touraine Poitou: 'str' object has no attribute 'get'
+2026-06-05 21:02:23,439 - ERROR - Request for Cadeler A/S failed with status code 404
+2026-06-05 21:02:23,806 - ERROR - Unexpected error for Cairo For Investment & Real Estate Developments CIRA Education: 'str' object has no attribute 'get'
+2026-06-05 21:02:24,025 - ERROR - Unexpected error for Cairo Poultry Co.: 'str' object has no attribute 'get'
+2026-06-05 21:02:24,230 - ERROR - Unexpected error for Caisse Regionale De Credit Agricole Mutuel Brie Picardie: 'str' object has no attribute 'get'
+2026-06-05 21:02:24,439 - ERROR - Unexpected error for Caixa Geral de Depositos SA: 'str' object has no attribute 'get'
+2026-06-05 21:02:25,223 - ERROR - Unexpected error for Canal Shipping Agencies Co.: 'str' object has no attribute 'get'
+2026-06-05 21:02:26,256 - ERROR - Unexpected error for Carlo Rino Group Bhd.: 'str' object has no attribute 'get'
+2026-06-05 21:02:26,422 - ERROR - Request for Carlsberg A/S failed with status code 404
+2026-06-05 21:02:26,834 - ERROR - Unexpected error for Casa Grande SAA: 'str' object has no attribute 'get'
+2026-06-05 21:02:28,173 - ERROR - Unexpected error for Centuri Holdings, Inc.: 'str' object has no attribute 'get'
+2026-06-05 21:02:29,089 - ERROR - Request for ChemoMetec A/S failed with status code 404
+2026-06-05 21:02:29,470 - ERROR - Unexpected error for Chennai Super Kings Cricket Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:02:30,880 - ERROR - Unexpected error for China Merchants Commercial Real Estate Investment Trust: 'str' object has no attribute 'get'
+2026-06-05 21:02:31,439 - ERROR - Unexpected error for China Railway Hi-tech Industry Corp. Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:02:31,683 - ERROR - Unexpected error for China Rare Earth Resources & Technology Co., Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:02:32,956 - ERROR - Unexpected error for Chongqing Three Gorges Water Conservancy & Elect Pwr Co. Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:02:33,219 - ERROR - Request for Chr. Hansen Holding A/S failed with status code 404
+2026-06-05 21:02:33,720 - ERROR - Unexpected error for Cian Plc: 'str' object has no attribute 'get'
+2026-06-05 21:02:34,305 - ERROR - Unexpected error for City of Rome (Italy): 'str' object has no attribute 'get'
+2026-06-05 21:02:35,642 - ERROR - Request for Coloplast A/S failed with status code 404
+2026-06-05 21:02:35,853 - ERROR - Unexpected error for Colorado SA: 'str' object has no attribute 'get'
+2026-06-05 21:02:36,471 - ERROR - Unexpected error for Compagnie Financiere Tradition SA: 'str' object has no attribute 'get'
+2026-06-05 21:02:36,702 - ERROR - Unexpected error for Compagnie de Transports au Maroc: 'str' object has no attribute 'get'
+2026-06-05 21:02:37,821 - ERROR - Request for Conversant LLC /Old/ failed with status code 404
+2026-06-05 21:02:38,110 - ERROR - Unexpected error for Copa Holdings, S.A.: 'str' object has no attribute 'get'
+2026-06-05 21:02:38,888 - ERROR - Unexpected error for Costamare Inc.: 'str' object has no attribute 'get'
+2026-06-05 21:02:39,352 - ERROR - Unexpected error for Craft Oil Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:02:39,686 - ERROR - Unexpected error for Credit Agricole Egypt: 'str' object has no attribute 'get'
+2026-06-05 21:02:39,949 - ERROR - Unexpected error for Credit Suisse AG: 'str' object has no attribute 'get'
+2026-06-05 21:02:40,504 - ERROR - Request for Cullen/Frost Bankers, Inc. failed with status code 404
+2026-06-05 21:02:41,154 - ERROR - Request for D/S Norden A/S failed with status code 404
+2026-06-05 21:02:41,738 - ERROR - Request for DFDS A/S failed with status code 404
+2026-06-05 21:02:41,927 - ERROR - Request for DH Corporation/Societe DH failed with status code 404
+2026-06-05 21:02:42,571 - ERROR - Unexpected error for DSG International Thailand Public Co. Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:02:42,765 - ERROR - Request for DSV A/S failed with status code 404
+2026-06-05 21:02:46,503 - ERROR - Request for Dalmia Bharat Ltd. /Old/ failed with status code 404
+2026-06-05 21:02:46,821 - ERROR - Request for Danske Bank A/S failed with status code 404
+2026-06-05 21:02:47,045 - ERROR - Unexpected error for Danske Bank Oyj: 'str' object has no attribute 'get'
+2026-06-05 21:02:47,288 - ERROR - Unexpected error for Daoming Optics & Chemical Co., Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:02:47,574 - ERROR - Unexpected error for Dari Couspate SA: 'str' object has no attribute 'get'
+2026-06-05 21:02:49,482 - ERROR - Request for Dawson Geophysical Co. /Old/ failed with status code 404
+2026-06-05 21:02:49,970 - ERROR - Request for Delhaize Le Lion/De Leeuw NV failed with status code 404
+2026-06-05 21:02:50,287 - ERROR - Unexpected error for Delta Holding SA: 'str' object has no attribute 'get'
+2026-06-05 21:02:50,521 - ERROR - Unexpected error for Delta Sugar: 'str' object has no attribute 'get'
+2026-06-05 21:02:50,740 - ERROR - Request for Demant A/S failed with status code 404
+2026-06-05 21:02:52,620 - ERROR - Unexpected error for Diamond Bank Plc: 'str' object has no attribute 'get'
+2026-06-05 21:02:52,936 - ERROR - Unexpected error for Dice Sports & Casual Wear Manufacturers SAE: 'str' object has no attribute 'get'
+2026-06-05 21:02:53,737 - ERROR - Unexpected error for Disway: 'str' object has no attribute 'get'
+2026-06-05 21:02:54,019 - ERROR - Unexpected error for Dlala Brokerage & Investment Holding Co.: 'str' object has no attribute 'get'
+2026-06-05 21:02:54,836 - ERROR - Unexpected error for Douja Promotion Groupe Addoha: 'str' object has no attribute 'get'
+2026-06-05 21:02:56,053 - ERROR - Unexpected error for EASY BIO, Inc.: 'str' object has no attribute 'get'
+2026-06-05 21:02:58,627 - ERROR - Unexpected error for ENERES Co., Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:02:59,886 - ERROR - Unexpected error for Echo Global Logistics, Inc.: 'str' object has no attribute 'get'
+2026-06-05 21:03:00,486 - ERROR - Unexpected error for Egypt Aluminium Co.: 'str' object has no attribute 'get'
+2026-06-05 21:03:00,700 - ERROR - Unexpected error for Egyptian Chemical Industries: 'str' object has no attribute 'get'
+2026-06-05 21:03:00,938 - ERROR - Unexpected error for Egyptian Financial & Industrial Co.: 'str' object has no attribute 'get'
+2026-06-05 21:03:01,186 - ERROR - Unexpected error for Egyptian Gulf Bank Mutual Fund: 'str' object has no attribute 'get'
+2026-06-05 21:03:01,401 - ERROR - Unexpected error for Egyptian International Pharmaceutical Industries Co.: 'str' object has no attribute 'get'
+2026-06-05 21:03:01,602 - ERROR - Unexpected error for Egyptian Iron & Steel: 'str' object has no attribute 'get'
+2026-06-05 21:03:01,840 - ERROR - Unexpected error for Egyptian for Tourism Resorts: 'str' object has no attribute 'get'
+2026-06-05 21:03:02,105 - ERROR - Unexpected error for Einhell Germany AG: 'str' object has no attribute 'get'
+2026-06-05 21:03:02,390 - ERROR - Unexpected error for El Ezz Aldekhela Steel-Alexandria: 'str' object has no attribute 'get'
+2026-06-05 21:03:02,590 - ERROR - Unexpected error for El Ezz Ceramics & Porcelain Co. (Gemma): 'str' object has no attribute 'get'
+2026-06-05 21:03:02,821 - ERROR - Unexpected error for El Kahera Housing: 'str' object has no attribute 'get'
+2026-06-05 21:03:03,066 - ERROR - Unexpected error for El Saeed Contracting & Real Estate Investment Co. SCCD: 'str' object has no attribute 'get'
+2026-06-05 21:03:04,186 - ERROR - Unexpected error for Electro Cable Egypt Co.: 'str' object has no attribute 'get'
+2026-06-05 21:03:04,601 - ERROR - Request for Elia Group SA/NV failed with status code 404
+2026-06-05 21:03:05,088 - ERROR - Unexpected error for Elsewedy Electric Co.: 'str' object has no attribute 'get'
+2026-06-05 21:03:05,349 - ERROR - Unexpected error for Emaar Misr for Development SAE: 'str' object has no attribute 'get'
+2026-06-05 21:03:06,235 - ERROR - Unexpected error for Encorp Berhad: 'str' object has no attribute 'get'
+2026-06-05 21:03:06,593 - ERROR - Request for EnerCare, Inc. /Old/ failed with status code 404
+2026-06-05 21:03:07,168 - ERROR - Unexpected error for Enlabs AB: 'str' object has no attribute 'get'
+2026-06-05 21:03:07,408 - ERROR - Unexpected error for Ennakl Automobiles SA: 'str' object has no attribute 'get'
+2026-06-05 21:03:11,089 - ERROR - Unexpected error for Exosens SAS: 'str' object has no attribute 'get'
+2026-06-05 21:03:12,401 - ERROR - Unexpected error for Ezz Steel: 'str' object has no attribute 'get'
+2026-06-05 21:03:12,850 - ERROR - Unexpected error for FCMB Group Plc: 'str' object has no attribute 'get'
+2026-06-05 21:03:13,307 - ERROR - Request for FLSmidth & Co. A/S failed with status code 404
+2026-06-05 21:03:13,917 - ERROR - Unexpected error for Falabella Peru SAA: 'str' object has no attribute 'get'
+2026-06-05 21:03:14,353 - ERROR - Unexpected error for Farm Price Holdings Bhd.: 'str' object has no attribute 'get'
+2026-06-05 21:03:15,185 - ERROR - Unexpected error for Fidelity Bank Plc: 'str' object has no attribute 'get'
+2026-06-05 21:03:18,138 - ERROR - Unexpected error for Flour Mills of Nigeria Plc: 'str' object has no attribute 'get'
+2026-06-05 21:03:18,350 - ERROR - Request for Flugger Group A/S failed with status code 404
+2026-06-05 21:03:19,241 - ERROR - Unexpected error for Fortress Transportation & Infrastructure Investors LLC: 'str' object has no attribute 'get'
+2026-06-05 21:03:21,240 - ERROR - Unexpected error for Fujian Longking Co., Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:03:21,883 - ERROR - Unexpected error for Future Lifestyle Fashions Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:03:22,466 - ERROR - Unexpected error for GB Corp.: 'str' object has no attribute 'get'
+2026-06-05 21:03:23,199 - ERROR - Request for GN Store Nord A/S failed with status code 404
+2026-06-05 21:03:23,548 - ERROR - Unexpected error for GP Strategies Corporation: 'str' object has no attribute 'get'
+2026-06-05 21:03:24,133 - ERROR - Unexpected error for Gadwa for Industrial Development: 'str' object has no attribute 'get'
+2026-06-05 21:03:24,749 - ERROR - Request for Gateway Distriparks Ltd. /Old/ failed with status code 404
+2026-06-05 21:03:25,450 - ERROR - Request for Genmab A/S failed with status code 404
+2026-06-05 21:03:25,697 - ERROR - Unexpected error for Genor Biopharma Holdings Limited: 'str' object has no attribute 'get'
+2026-06-05 21:03:28,483 - ERROR - Unexpected error for Greentown Management Holdings Co., Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:03:28,757 - ERROR - Unexpected error for Greif, Inc.: 'str' object has no attribute 'get'
+2026-06-05 21:03:29,011 - ERROR - Unexpected error for Grid Dynamics Holdings, Inc.: 'str' object has no attribute 'get'
+2026-06-05 21:03:29,242 - ERROR - Request for GronlandsBANKEN A/S failed with status code 404
+2026-06-05 21:03:30,066 - ERROR - Unexpected error for Guala Closures SpA: 'str' object has no attribute 'get'
+2026-06-05 21:03:30,577 - ERROR - Unexpected error for Guangzhou Hi-Target Navigation Tech Co., Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:03:30,847 - ERROR - Request for Gubra A/S failed with status code 404
+2026-06-05 21:03:31,465 - ERROR - Request for H. Lundbeck A/S failed with status code 404
+2026-06-05 21:03:32,715 - ERROR - Unexpected error for HBM Holdings Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:03:33,682 - ERROR - Unexpected error for HRL Holdings Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:03:34,028 - ERROR - Unexpected error for HSBC Bank Plc: 'str' object has no attribute 'get'
+2026-06-05 21:03:35,265 - ERROR - Unexpected error for Hannover Finance (Luxembourg) SA: 'str' object has no attribute 'get'
+2026-06-05 21:03:36,849 - ERROR - Unexpected error for HealthCo Healthcare & Wellness REIT: 'str' object has no attribute 'get'
+2026-06-05 21:03:37,432 - ERROR - Unexpected error for Heliopolis Housing: 'str' object has no attribute 'get'
+2026-06-05 21:03:38,082 - ERROR - Unexpected error for Heska Corporation: 'str' object has no attribute 'get'
+2026-06-05 21:03:38,646 - ERROR - Unexpected error for Hightech Payment Systems SA: 'str' object has no attribute 'get'
+2026-06-05 21:03:40,757 - ERROR - Unexpected error for Housing & Development Bank: 'str' object has no attribute 'get'
+2026-06-05 21:03:41,175 - ERROR - Unexpected error for Huachangda Intelligent Equipment Group Co., Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:03:41,476 - ERROR - Unexpected error for Huali Industrial Group Co. Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:03:41,880 - ERROR - Unexpected error for Hubei Shuanghuan Science & Technology Stock Co., Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:03:43,180 - ERROR - Request for IC Group A/S failed with status code 404
+2026-06-05 21:03:44,782 - ERROR - Unexpected error for IIFL Capital Services Limited: 'str' object has no attribute 'get'
+2026-06-05 21:03:45,098 - ERROR - Unexpected error for ILJIN Holdings Co., Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:03:46,171 - ERROR - Unexpected error for ING Bank NV: 'str' object has no attribute 'get'
+2026-06-05 21:03:47,610 - ERROR - Request for ISRA VISION AG /Old/ failed with status code 404
+2026-06-05 21:03:47,780 - ERROR - Request for ISS A/S failed with status code 404
+2026-06-05 21:03:48,198 - ERROR - Unexpected error for IVG Immobilien GmbH: 'str' object has no attribute 'get'
+2026-06-05 21:03:48,484 - ERROR - Unexpected error for Ibnsina Pharma: 'str' object has no attribute 'get'
+2026-06-05 21:03:51,807 - ERROR - Unexpected error for Infraestruturas de Portugal SA: 'str' object has no attribute 'get'
+2026-06-05 21:03:53,063 - ERROR - Unexpected error for Intercorp Financial Services, Inc.: 'str' object has no attribute 'get'
+2026-06-05 21:03:54,413 - ERROR - Unexpected error for Intersect ENT, Inc.: 'str' object has no attribute 'get'
+2026-06-05 21:03:55,613 - ERROR - Unexpected error for Ithaca Petroleum Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:03:57,171 - ERROR - Unexpected error for Jacana Minerals Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:03:57,962 - ERROR - Unexpected error for Jarir Marketing Co.: 'str' object has no attribute 'get'
+2026-06-05 21:03:58,359 - ERROR - Unexpected error for Jet Contractors SA: 'str' object has no attribute 'get'
+2026-06-05 21:03:58,946 - ERROR - Unexpected error for Jilin Aodong Pharmaceutical Group Co., Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:03:59,713 - ERROR - Unexpected error for Jordan Telecommunications Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:04:00,087 - ERROR - Unexpected error for Juhayna Food Industries: 'str' object has no attribute 'get'
+2026-06-05 21:04:00,311 - ERROR - Unexpected error for Jungheinrich AG: 'str' object has no attribute 'get'
+2026-06-05 21:04:00,657 - ERROR - Request for Jyske Bank A/S failed with status code 404
+2026-06-05 21:04:01,946 - ERROR - Unexpected error for KSB SE & Co. KGaA: 'str' object has no attribute 'get'
+2026-06-05 21:04:02,399 - ERROR - Unexpected error for Kadmon Holdings, Inc.: 'str' object has no attribute 'get'
+2026-06-05 21:04:03,387 - ERROR - Unexpected error for Kasen International Holdings Limited: 'str' object has no attribute 'get'
+2026-06-05 21:04:04,787 - ERROR - Unexpected error for Kelly Services, Inc.: 'str' object has no attribute 'get'
+2026-06-05 21:04:05,779 - ERROR - Unexpected error for KinderCare Learning Companies, Inc.: 'str' object has no attribute 'get'
+2026-06-05 21:04:11,342 - ERROR - Unexpected error for Label'Vie SA: 'str' object has no attribute 'get'
+2026-06-05 21:04:11,828 - ERROR - Unexpected error for Land Securities Capital Markets Plc: 'str' object has no attribute 'get'
+2026-06-05 21:04:12,093 - ERROR - Unexpected error for Land'Or SA: 'str' object has no attribute 'get'
+2026-06-05 21:04:12,445 - ERROR - Unexpected error for Lanzhou Foci Pharmaceutical Co., Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:04:13,478 - ERROR - Unexpected error for Les Eaux Minerales d'Oulmes SA: 'str' object has no attribute 'get'
+2026-06-05 21:04:13,709 - ERROR - Unexpected error for Lesieur Cristal SA: 'str' object has no attribute 'get'
+2026-06-05 21:04:14,295 - ERROR - Unexpected error for Lier Chemical Co., Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:04:16,187 - ERROR - Unexpected error for Lloyds Bank Plc: 'str' object has no attribute 'get'
+2026-06-05 21:04:18,022 - ERROR - Unexpected error for Luxchem Corporation Berhad: 'str' object has no attribute 'get'
+2026-06-05 21:04:18,225 - ERROR - Unexpected error for Luxembourg Treasury Securities SA: 'str' object has no attribute 'get'
+2026-06-05 21:04:18,507 - ERROR - Unexpected error for Luz del Sur SA: 'str' object has no attribute 'get'
+2026-06-05 21:04:18,746 - ERROR - Unexpected error for Lydec SA: 'str' object has no attribute 'get'
+2026-06-05 21:04:19,108 - ERROR - Unexpected error for M.M. Group for Industry & International Trade SAE: 'str' object has no attribute 'get'
+2026-06-05 21:04:19,844 - ERROR - Unexpected error for MG Unit Trust: 'str' object has no attribute 'get'
+2026-06-05 21:04:20,305 - ERROR - Unexpected error for MIV Global Medtech Fund: 'str' object has no attribute 'get'
+2026-06-05 21:04:21,460 - ERROR - Unexpected error for Macro Group Pharmaceutical SAE: 'str' object has no attribute 'get'
+2026-06-05 21:04:21,737 - ERROR - Unexpected error for Madinet Masr for Housing & Development: 'str' object has no attribute 'get'
+2026-06-05 21:04:22,593 - ERROR - Unexpected error for Managem SA: 'str' object has no attribute 'get'
+2026-06-05 21:04:22,975 - ERROR - Unexpected error for Mannai Corp. QPSC: 'str' object has no attribute 'get'
+2026-06-05 21:04:23,208 - ERROR - Unexpected error for ManpowerGroup Greater China Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:04:23,714 - ERROR - Unexpected error for Maridive & Oil Services SAE: 'str' object has no attribute 'get'
+2026-06-05 21:04:24,078 - ERROR - Unexpected error for Maroc Telecom SA: 'str' object has no attribute 'get'
+2026-06-05 21:04:24,349 - ERROR - Unexpected error for Marsa Maroc: 'str' object has no attribute 'get'
+2026-06-05 21:04:24,735 - ERROR - Unexpected error for Marumae Co., Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:04:25,052 - ERROR - Unexpected error for Masan Consumer Corp.: 'str' object has no attribute 'get'
+2026-06-05 21:04:25,341 - ERROR - Request for Matas A/S failed with status code 404
+2026-06-05 21:04:26,060 - ERROR - Unexpected error for McCormick & Company, Incorporated: 'str' object has no attribute 'get'
+2026-06-05 21:04:27,708 - ERROR - Unexpected error for Medicare Group QSC: 'str' object has no attribute 'get'
+2026-06-05 21:04:28,178 - ERROR - Unexpected error for Mega Lifesciences Public Company Limited: 'str' object has no attribute 'get'
+2026-06-05 21:04:28,727 - ERROR - Unexpected error for Melewar Industrial Group Bhd.: 'str' object has no attribute 'get'
+2026-06-05 21:04:29,459 - ERROR - Unexpected error for Mesaieed Petrochemical Holding Co. QSC: 'str' object has no attribute 'get'
+2026-06-05 21:04:29,982 - ERROR - Unexpected error for Metsera, Inc.: 'str' object has no attribute 'get'
+2026-06-05 21:04:31,192 - ERROR - Unexpected error for Microdata SA: 'str' object has no attribute 'get'
+2026-06-05 21:04:31,792 - ERROR - Unexpected error for Minapharm Pharmaceuticals: 'str' object has no attribute 'get'
+2026-06-05 21:04:32,225 - ERROR - Unexpected error for Minmetals Development Co., Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:04:32,482 - ERROR - Request for Mirae Asset Securities Co., Ltd. /Old/ failed with status code 404
+2026-06-05 21:04:32,758 - ERROR - Unexpected error for Misr Cement Co. (Qena): 'str' object has no attribute 'get'
+2026-06-05 21:04:32,984 - ERROR - Unexpected error for Misr Chemical Industries Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:04:33,941 - ERROR - Unexpected error for Molibdenos y Metales SA: 'str' object has no attribute 'get'
+2026-06-05 21:04:36,639 - ERROR - Request for NH Investment & Securities Co., Ltd. /Old/ failed with status code 404
+2026-06-05 21:04:36,918 - ERROR - Unexpected error for NHN BUGS Corp.: 'str' object has no attribute 'get'
+2026-06-05 21:04:37,388 - ERROR - Request for NKT A/S failed with status code 404
+2026-06-05 21:04:38,312 - ERROR - Request for NNIT A/S failed with status code 404
+2026-06-05 21:04:38,844 - ERROR - Request for NTG Nordic Transport Group A/S failed with status code 404
+2026-06-05 21:04:39,691 - ERROR - Unexpected error for Nanjing Pharmaceutical Co., Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:04:40,691 - ERROR - Unexpected error for Nationale-Nederlanden Bank NV: 'str' object has no attribute 'get'
+2026-06-05 21:04:40,929 - ERROR - Unexpected error for Nationwide Building Society: 'str' object has no attribute 'get'
+2026-06-05 21:04:41,303 - ERROR - Unexpected error for Navios Maritime Partners L.P.: 'str' object has no attribute 'get'
+2026-06-05 21:04:41,531 - ERROR - Unexpected error for Navitas Semiconductor Corporation: 'str' object has no attribute 'get'
+2026-06-05 21:04:42,863 - ERROR - Request for Netcompany Group A/S failed with status code 404
+2026-06-05 21:04:43,974 - ERROR - Unexpected error for Nextensa NV: 'str' object has no attribute 'get'
+2026-06-05 21:04:44,229 - ERROR - Unexpected error for Ngern Tid Lor Public Co., Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:04:44,941 - ERROR - Unexpected error for Nile Cotton Ginning: 'str' object has no attribute 'get'
+2026-06-05 21:04:45,120 - ERROR - Request for Nilfisk Holding A/S failed with status code 404
+2026-06-05 21:04:45,505 - ERROR - Unexpected error for Ningxia Qinglong Pipes Industry Group Co., Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:04:46,174 - ERROR - Request for Nishimoto Co., Ltd. /Chuo-Ku/ failed with status code 404
+2026-06-05 21:04:47,989 - ERROR - Unexpected error for Nitro Software Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:04:48,357 - ERROR - Unexpected error for Nobina AB: 'str' object has no attribute 'get'
+2026-06-05 21:04:48,773 - ERROR - Unexpected error for Nordea Bank Finland Abp: 'str' object has no attribute 'get'
+2026-06-05 21:04:50,156 - ERROR - Unexpected error for Northern Rock (Asset Management) Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:04:50,472 - ERROR - Unexpected error for Norva24 Group AB: 'str' object has no attribute 'get'
+2026-06-05 21:04:50,727 - ERROR - Unexpected error for Notable Labs Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:04:51,090 - ERROR - Unexpected error for Noventiq Holdings Plc: 'str' object has no attribute 'get'
+2026-06-05 21:04:51,289 - ERROR - Request for Novo Nordisk A/S failed with status code 404
+2026-06-05 21:04:51,476 - ERROR - Request for Novonesis A/S failed with status code 404
+2026-06-05 21:04:55,557 - ERROR - Unexpected error for Obour Land for Food Industries: 'str' object has no attribute 'get'
+2026-06-05 21:04:56,673 - ERROR - Unexpected error for Oman Cables Industry SAOG: 'str' object has no attribute 'get'
+2026-06-05 21:04:57,823 - ERROR - Unexpected error for OncoTherapy Science, Inc.: 'str' object has no attribute 'get'
+2026-06-05 21:04:58,127 - ERROR - Unexpected error for One Tech Holding SA: 'str' object has no attribute 'get'
+2026-06-05 21:04:58,906 - ERROR - Unexpected error for Orascom Development Egypt SAE: 'str' object has no attribute 'get'
+2026-06-05 21:04:59,429 - ERROR - Unexpected error for Organogenesis Holdings Inc.: 'str' object has no attribute 'get'
+2026-06-05 21:04:59,836 - ERROR - Unexpected error for Oriental Weavers Group: 'str' object has no attribute 'get'
+2026-06-05 21:05:00,217 - ERROR - Request for Orsted A/S failed with status code 404
+2026-06-05 21:05:00,471 - ERROR - Unexpected error for Orygen Peru SAA: 'str' object has no attribute 'get'
+2026-06-05 21:05:00,771 - ERROR - Request for Ostasiatiske Kompagni A/S failed with status code 404
+2026-06-05 21:05:02,055 - ERROR - Unexpected error for PACS Group, Inc.: 'str' object has no attribute 'get'
+2026-06-05 21:05:02,287 - ERROR - Unexpected error for PAION AG: 'str' object has no attribute 'get'
+2026-06-05 21:05:02,503 - ERROR - Request for PARKEN Sport & Entertainment A/S failed with status code 404
+2026-06-05 21:05:04,120 - ERROR - Unexpected error for PT Barito Pacific Tbk: 'str' object has no attribute 'get'
+2026-06-05 21:05:06,033 - ERROR - Unexpected error for PZ Cormay SA: 'str' object has no attribute 'get'
+2026-06-05 21:05:06,266 - ERROR - Unexpected error for Pace Development Corp. Public Co., Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:05:06,629 - ERROR - Unexpected error for Pacific Online Systems Corp.: 'str' object has no attribute 'get'
+2026-06-05 21:05:07,032 - ERROR - Unexpected error for Paints & Chemical Industries Co.: 'str' object has no attribute 'get'
+2026-06-05 21:05:07,237 - ERROR - Unexpected error for Palabora Mining Co.: 'str' object has no attribute 'get'
+2026-06-05 21:05:07,538 - ERROR - Unexpected error for Palm Hills Development Co.: 'str' object has no attribute 'get'
+2026-06-05 21:05:09,512 - ERROR - Request for Per Aarsleff Holding A/S failed with status code 404
+2026-06-05 21:05:12,425 - ERROR - Unexpected error for Pioneers Properties for Urban Development: 'str' object has no attribute 'get'
+2026-06-05 21:05:12,764 - ERROR - Unexpected error for Pirelli International Plc: 'str' object has no attribute 'get'
+2026-06-05 21:05:13,555 - ERROR - Unexpected error for Poly Union Chemical Holding Group Co., Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:05:13,931 - ERROR - Unexpected error for Porsche AG: 'str' object has no attribute 'get'
+2026-06-05 21:05:14,154 - ERROR - Unexpected error for Porsche Automobil Holding SE: 'str' object has no attribute 'get'
+2026-06-05 21:05:16,111 - ERROR - Unexpected error for ProMOS Technologies, Inc.: 'str' object has no attribute 'get'
+2026-06-05 21:05:18,641 - ERROR - Unexpected error for Qatar Fuel-Woqod QSC: 'str' object has no attribute 'get'
+2026-06-05 21:05:18,871 - ERROR - Unexpected error for Qatar Industrial Manufacturing Co.: 'str' object has no attribute 'get'
+2026-06-05 21:05:19,110 - ERROR - Unexpected error for Qatar International Islamic Bank: 'str' object has no attribute 'get'
+2026-06-05 21:05:19,342 - ERROR - Unexpected error for Qatar Islamic Bank: 'str' object has no attribute 'get'
+2026-06-05 21:05:20,953 - ERROR - Unexpected error for Qatar National Cement Co.: 'str' object has no attribute 'get'
+2026-06-05 21:05:21,171 - ERROR - Unexpected error for Qatari Investors Group: 'str' object has no attribute 'get'
+2026-06-05 21:05:21,572 - ERROR - Request for Quad/Graphics, Inc. failed with status code 404
+2026-06-05 21:05:21,987 - ERROR - Unexpected error for Qudian, Inc.: 'str' object has no attribute 'get'
+2026-06-05 21:05:22,389 - ERROR - Unexpected error for Qurain Petrochemical Industries Co. KSC: 'str' object has no attribute 'get'
+2026-06-05 21:05:22,664 - ERROR - Unexpected error for R&S Group Holding AG: 'str' object has no attribute 'get'
+2026-06-05 21:05:25,137 - ERROR - Request for ROCKWOOL A/S failed with status code 404
+2026-06-05 21:05:26,270 - ERROR - Unexpected error for Raspberry Pi Holdings Plc: 'str' object has no attribute 'get'
+2026-06-05 21:05:27,425 - ERROR - Unexpected error for Raya Contact Center: 'str' object has no attribute 'get'
+2026-06-05 21:05:27,636 - ERROR - Unexpected error for Raya Holding for Financial Investments SAE: 'str' object has no attribute 'get'
+2026-06-05 21:05:28,853 - ERROR - Unexpected error for Remco Tourism Villages Construction S.A.E.: 'str' object has no attribute 'get'
+2026-06-05 21:05:29,299 - ERROR - Unexpected error for Reneuco Bhd.: 'str' object has no attribute 'get'
+2026-06-05 21:05:29,732 - ERROR - Unexpected error for Residences Dar Saada SA: 'str' object has no attribute 'get'
+2026-06-05 21:05:30,970 - ERROR - Request for Ringkjobing Landbobank A/S failed with status code 404
+2026-06-05 21:05:31,367 - ERROR - Unexpected error for Risma: 'str' object has no attribute 'get'
+2026-06-05 21:05:31,937 - ERROR - Unexpected error for Roctec Global Public Company Limited: 'str' object has no attribute 'get'
+2026-06-05 21:05:32,465 - ERROR - Unexpected error for Rosseti Lenenergo PJSC: 'str' object has no attribute 'get'
+2026-06-05 21:05:32,944 - ERROR - Request for Royal Unibrew A/S failed with status code 404
+2026-06-05 21:05:34,566 - ERROR - Unexpected error for SCI Electric Public Co. Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:05:35,602 - ERROR - Request for SK Holdings Co., Ltd. /Old/ failed with status code 404
+2026-06-05 21:05:38,651 - ERROR - Unexpected error for Saga Falabella SA: 'str' object has no attribute 'get'
+2026-06-05 21:05:38,939 - ERROR - Unexpected error for Sagami Rubber Industries Co., Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:05:39,287 - ERROR - Unexpected error for Sahara International Petrochemical Co.: 'str' object has no attribute 'get'
+2026-06-05 21:05:39,758 - ERROR - Unexpected error for Salafin SA: 'str' object has no attribute 'get'
+2026-06-05 21:05:42,686 - ERROR - Unexpected error for Santander Financial Services Plc: 'str' object has no attribute 'get'
+2026-06-05 21:05:42,915 - ERROR - Unexpected error for Santander UK Plc: 'str' object has no attribute 'get'
+2026-06-05 21:05:45,900 - ERROR - Request for Scandinavian Private Equity A/S failed with status code 404
+2026-06-05 21:05:46,251 - ERROR - Request for Schouw & Co A/S failed with status code 404
+2026-06-05 21:05:46,689 - ERROR - Unexpected error for Scotiabank Peru SA: 'str' object has no attribute 'get'
+2026-06-05 21:05:46,901 - ERROR - Unexpected error for Scotland Gas Networks Plc: 'str' object has no attribute 'get'
+2026-06-05 21:05:47,468 - ERROR - Unexpected error for Securitized Asset Backed Receivables LLC Trust 2007-BR2: 'str' object has no attribute 'get'
+2026-06-05 21:05:49,235 - ERROR - Unexpected error for Seven-Up Bottling Co. Plc: 'str' object has no attribute 'get'
+2026-06-05 21:05:49,514 - ERROR - Unexpected error for Sfil SA: 'str' object has no attribute 'get'
+2026-06-05 21:05:49,884 - ERROR - Unexpected error for Shandong Minhe Animal Husbandry Co., Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:05:51,399 - ERROR - Unexpected error for Sharps Compliance Corp.: 'str' object has no attribute 'get'
+2026-06-05 21:05:51,799 - ERROR - Unexpected error for Shenyang Chemical Industry Co., Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:05:52,600 - ERROR - Unexpected error for Shenzhen Zowee Tech Co., Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:05:54,584 - ERROR - Unexpected error for Sidi Kerir Petrochemicals: 'str' object has no attribute 'get'
+2026-06-05 21:05:55,183 - ERROR - Unexpected error for Silver Bay Realty Trust Corp.: 'str' object has no attribute 'get'
+2026-06-05 21:05:55,496 - ERROR - Request for SimCorp A/S failed with status code 404
+2026-06-05 21:05:56,467 - ERROR - Unexpected error for Six of October Development & Investment (SODIC): 'str' object has no attribute 'get'
+2026-06-05 21:05:58,262 - ERROR - Unexpected error for Societe Tunisienne d'Assurances & de Reassurances: 'str' object has no attribute 'get'
+2026-06-05 21:05:58,495 - ERROR - Unexpected error for Societe d'Equipement Domestique et Menager SA: 'str' object has no attribute 'get'
+2026-06-05 21:05:58,748 - ERROR - Unexpected error for Societe des Boissons du Maroc SA: 'str' object has no attribute 'get'
+2026-06-05 21:06:00,083 - ERROR - Request for Solar A/S failed with status code 404
+2026-06-05 21:06:01,016 - ERROR - Unexpected error for Sothema: 'str' object has no attribute 'get'
+2026-06-05 21:06:01,231 - ERROR - Unexpected error for Sotipapier SA: 'str' object has no attribute 'get'
+2026-06-05 21:06:01,549 - ERROR - Unexpected error for South Valley Cement Co.: 'str' object has no attribute 'get'
+2026-06-05 21:06:01,942 - ERROR - Request for Spar Nord Bank A/S failed with status code 404
+2026-06-05 21:06:02,949 - ERROR - Unexpected error for SpyroSoft SA: 'str' object has no attribute 'get'
+2026-06-05 21:06:06,287 - ERROR - Request for Strategic Investments A/S failed with status code 404
+2026-06-05 21:06:06,694 - ERROR - Unexpected error for Studio City International Holdings Limited: 'str' object has no attribute 'get'
+2026-06-05 21:06:06,979 - ERROR - Unexpected error for Suez Cement Co.: 'str' object has no attribute 'get'
+2026-06-05 21:06:08,681 - ERROR - Request for Svitzer Group A/S failed with status code 404
+2026-06-05 21:06:09,315 - ERROR - Unexpected error for Syndax Pharmaceuticals, Inc.: 'str' object has no attribute 'get'
+2026-06-05 21:06:10,315 - ERROR - Unexpected error for TCP International Holdings Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:06:10,555 - ERROR - Request for TDC Holding A/S failed with status code 404
+2026-06-05 21:06:10,957 - ERROR - Unexpected error for TF Bank AB: 'str' object has no attribute 'get'
+2026-06-05 21:06:12,346 - ERROR - Request for TOKAI Corp. /9729/ failed with status code 404
+2026-06-05 21:06:14,326 - ERROR - Unexpected error for Taaleem Management Services SAE: 'str' object has no attribute 'get'
+2026-06-05 21:06:15,314 - ERROR - Unexpected error for Talaat Moustafa Group Holding: 'str' object has no attribute 'get'
+2026-06-05 21:06:15,580 - ERROR - Unexpected error for Talanx Finanz (Luxemburg) SA: 'str' object has no attribute 'get'
+2026-06-05 21:06:17,343 - ERROR - Unexpected error for TechTarget, Inc.: 'str' object has no attribute 'get'
+2026-06-05 21:06:18,649 - ERROR - Unexpected error for Tenth of Ramadan Pharmaceutical Industries & Diagnostic-Rameda: 'str' object has no attribute 'get'
+2026-06-05 21:06:19,687 - ERROR - Unexpected error for Terega SAS: 'str' object has no attribute 'get'
+2026-06-05 21:06:20,347 - ERROR - Unexpected error for Thames Water Utilities Finance Plc: 'str' object has no attribute 'get'
+2026-06-05 21:06:20,723 - ERROR - Unexpected error for The Arab Ceramic Co. - Ceramica Remas: 'str' object has no attribute 'get'
+2026-06-05 21:06:21,297 - ERROR - Request for The Drilling Company of 1972 A/S failed with status code 404
+2026-06-05 21:06:22,280 - ERROR - Unexpected error for The Kenya Power & Lighting Co. Plc: 'str' object has no attribute 'get'
+2026-06-05 21:06:24,263 - ERROR - Unexpected error for Tilaknagar Industries Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:06:25,636 - ERROR - Unexpected error for Titan America SA: 'str' object has no attribute 'get'
+2026-06-05 21:06:26,713 - ERROR - Request for Topdanmark A/S failed with status code 404
+2026-06-05 21:06:27,048 - ERROR - Unexpected error for Torex Semiconductor Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:06:27,418 - ERROR - Unexpected error for TotalEnergies Marketing Maroc SA: 'str' object has no attribute 'get'
+2026-06-05 21:06:28,831 - ERROR - Unexpected error for Triple-S Management Corporation: 'str' object has no attribute 'get'
+2026-06-05 21:06:29,496 - ERROR - Request for Tryg A/S failed with status code 404
+2026-06-05 21:06:30,613 - ERROR - Unexpected error for U Consumer Finance SAE: 'str' object has no attribute 'get'
+2026-06-05 21:06:30,993 - ERROR - Request for UBS AG /Old/ failed with status code 404
+2026-06-05 21:06:32,823 - ERROR - Unexpected error for Unbound group PLC: 'str' object has no attribute 'get'
+2026-06-05 21:06:34,096 - ERROR - Unexpected error for United Development Co.: 'str' object has no attribute 'get'
+2026-06-05 21:06:34,367 - ERROR - Unexpected error for United Housing & Development: 'str' object has no attribute 'get'
+2026-06-05 21:06:35,096 - ERROR - Unexpected error for Upper Egypt Flour Mills Co.: 'str' object has no attribute 'get'
+2026-06-05 21:06:36,262 - ERROR - Unexpected error for Valartis Group AG: 'str' object has no attribute 'get'
+2026-06-05 21:06:37,146 - ERROR - Unexpected error for Venture Global, Inc.: 'str' object has no attribute 'get'
+2026-06-05 21:06:37,592 - ERROR - Unexpected error for Veris Limited: 'str' object has no attribute 'get'
+2026-06-05 21:06:37,893 - ERROR - Request for Vestas Wind Systems A/S failed with status code 404
+2026-06-05 21:06:38,225 - ERROR - Unexpected error for Viacom Inc.: 'str' object has no attribute 'get'
+2026-06-05 21:06:39,567 - ERROR - Unexpected error for Vietnam Engine & Agricultural Machinery Corp.: 'str' object has no attribute 'get'
+2026-06-05 21:06:39,847 - ERROR - Unexpected error for Viettel Post JSC: 'str' object has no attribute 'get'
+2026-06-05 21:06:40,845 - ERROR - Unexpected error for Vimian Group AB: 'str' object has no attribute 'get'
+2026-06-05 21:06:42,679 - ERROR - Unexpected error for Von Roll Holding AG: 'str' object has no attribute 'get'
+2026-06-05 21:06:43,395 - ERROR - Unexpected error for WHA Industrial Development Public Co., Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:06:44,236 - ERROR - Unexpected error for Wafa Assurance SA: 'str' object has no attribute 'get'
+2026-06-05 21:06:44,653 - ERROR - Unexpected error for Wanbangde Pharmaceutical Holding Group Co., Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:06:45,695 - ERROR - Request for Welspun Enterprises Ltd. /Old/ failed with status code 404
+2026-06-05 21:06:48,983 - ERROR - Unexpected error for Wrkr Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:06:49,266 - ERROR - Unexpected error for Wuhan Guide Infrared Co., Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:06:50,012 - ERROR - Unexpected error for Xiamen Intretech, Inc.: 'str' object has no attribute 'get'
+2026-06-05 21:06:50,352 - ERROR - Unexpected error for Xining Special Steel Co., Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:06:50,576 - ERROR - Unexpected error for Xinjiang Ba Yi Iron & Steel Co., Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:06:51,001 - ERROR - Unexpected error for Xvivo Perfusion AB: 'str' object has no attribute 'get'
+2026-06-05 21:06:52,127 - ERROR - Unexpected error for Yifan Pharmaceutical Co., Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:06:52,654 - ERROR - Unexpected error for Yorkshire Water Services Bradford Finance Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:06:53,877 - ERROR - Unexpected error for ZYF Lopsking Material Technology Co., Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:06:54,172 - ERROR - Request for Zealand Pharma A/S failed with status code 404
+2026-06-05 21:06:54,673 - ERROR - Unexpected error for Zhaopin Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:06:55,042 - ERROR - Unexpected error for Zhejiang Hangmin Co., Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:06:55,586 - ERROR - Unexpected error for Zhengzhou Coal Mining Machinery Group Company Limited: 'str' object has no attribute 'get'
+2026-06-05 21:06:55,945 - ERROR - Unexpected error for Zhou Liu Fu Jewellery Co., Ltd.: 'str' object has no attribute 'get'
+2026-06-05 21:06:56,577 - ERROR - Request for ageas SA/NV failed with status code 404
+2026-06-05 21:06:57,097 - ERROR - Unexpected error for e-Finance for Digital & Financial Investments SAE: 'str' object has no attribute 'get'
+2026-06-05 21:06:57,613 - ERROR - Unexpected error for home24 SE: 'str' object has no attribute 'get'
+2026-06-05 21:06:58,549 - INFO - Final dataset saved to data/company_info.parquet with 146231 records
+2026-06-05 21:06:58,557 - INFO - Scraping completed
+2026-06-05 21:06:58,557 - INFO - Total processed: 16892
+2026-06-05 21:06:58,557 - INFO - Skipped (already exist): 16286
+2026-06-05 21:06:58,557 - INFO - Failed: 426, company names saved to data/failed_names.parquet
+2026-06-05 21:06:58,627 - INFO - Failed companies saved to data/failed_names.parquet

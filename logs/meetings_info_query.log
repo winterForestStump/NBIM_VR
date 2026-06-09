@@ -308,3 +308,98 @@
 2026-04-29 23:12:11,445 - INFO - Total processed: 3279
 2026-04-29 23:12:11,446 - INFO - Skipped (already exist): 617
 2026-04-29 23:12:11,446 - INFO - Failed: 0, meetings ids saved to data/failed_meetings.csv
+2026-06-05 07:31:59,393 - INFO - Starting info quering
+2026-06-05 07:31:59,393 - INFO - Loading input file: data/company_info.parquet
+2026-06-05 07:34:09,867 - INFO - Starting info quering
+2026-06-05 07:34:09,868 - INFO - Loading input file: data/company_info.parquet
+2026-06-05 07:44:52,387 - INFO - Starting info quering
+2026-06-05 07:44:52,387 - INFO - Loading input file: data/company_info.parquet
+2026-06-05 07:44:52,573 - INFO - Total rows in input CSV: 145487
+2026-06-05 07:44:55,188 - INFO - Loaded existing data with 1452727 records
+2026-06-05 07:51:15,912 - INFO - Scraping completed
+2026-06-05 07:51:15,912 - INFO - Total processed: 145487
+2026-06-05 07:51:15,912 - INFO - Skipped (already exist): 145487
+2026-06-05 07:51:15,912 - INFO - Failed: 0, meetings ids saved to data/failed_meetings.parquet
+2026-06-06 00:21:42,122 - INFO - Starting meetings info querying
+2026-06-06 00:21:42,128 - INFO - Merging company info and ticker info using DuckDB...
+2026-06-06 00:21:42,325 - INFO - Companies: 146231 records
+2026-06-06 00:21:42,325 - INFO - Tickers: 39187 records
+2026-06-06 00:21:42,661 - INFO - Final combined dataset: 16534 records
+2026-06-06 00:21:42,661 - INFO -   - New records from tickers: -129697
+2026-06-06 00:21:42,665 - INFO - Records with empty 'name' field (from tickers): 239
+2026-06-06 00:21:42,673 - INFO - Processing 16534 total records from merged dataset
+2026-06-06 00:21:45,242 - INFO - Loaded existing data with 1452727 records
+2026-06-06 00:21:46,943 - INFO - Loaded existing table with 1452727 records
+2026-06-06 00:21:47,226 - ERROR - API rate limit exceeded (429) - stopping
+2026-06-06 00:21:52,673 - INFO - Saved 1452727 records to data/meetings_info.parquet
+2026-06-06 00:21:52,748 - INFO - Scraping completed
+2026-06-06 00:21:52,748 - INFO - Total processed: 0
+2026-06-06 00:21:52,749 - INFO - Skipped (already exist): 0
+2026-06-06 00:21:52,749 - INFO - Failed: 0
+2026-06-06 07:50:40,079 - INFO - Starting meetings info querying
+2026-06-06 07:50:40,079 - INFO - Merging company info and ticker info using DuckDB...
+2026-06-06 07:50:40,294 - INFO - Companies: 146231 records
+2026-06-06 07:50:40,294 - INFO - Tickers: 41420 records
+2026-06-06 07:50:40,522 - INFO - Final combined dataset: 16535 records
+2026-06-06 07:50:40,522 - INFO -   - New records from tickers: -129696
+2026-06-06 07:50:40,522 - INFO - Records with empty 'name' field (from tickers): 240
+2026-06-06 07:50:40,522 - INFO - Processing 16535 total records from merged dataset
+2026-06-06 07:50:43,147 - INFO - Loaded existing data with 1452727 records
+2026-06-06 07:50:43,684 - INFO - Loaded existing table with 1452727 records
+2026-06-06 07:59:43,200 - ERROR - Unexpected error for meetingId 1123837: HTTPSConnectionPool(host='vd.a.nbim.no', port=443): Max retries exceeded with url: /v1/query/meeting/1123837 (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x000001D986366B90>: Failed to establish a new connection: [WinError 10051] A socket operation was attempted to an unreachable network'))
+2026-06-06 08:09:24,484 - INFO - Starting meetings info querying
+2026-06-06 08:09:24,484 - INFO - Merging company info and ticker info using DuckDB...
+2026-06-06 08:09:24,655 - INFO - Companies: 146231 records
+2026-06-06 08:09:24,655 - INFO - Tickers: 41420 records
+2026-06-06 08:09:24,898 - INFO - Final combined dataset: 16535 records
+2026-06-06 08:09:24,898 - INFO -   - New records from tickers: -129696
+2026-06-06 08:09:24,898 - INFO - Records with empty 'name' field (from tickers): 240
+2026-06-06 08:09:24,898 - INFO - Processing 16535 total records from merged dataset
+2026-06-06 08:09:27,139 - INFO - Loaded existing data with 1452727 records
+2026-06-06 08:09:27,655 - INFO - Loaded existing table with 1452727 records
+2026-06-06 08:17:40,029 - ERROR - API rate limit exceeded (429) - stopping
+2026-06-06 08:17:45,305 - INFO - Saved 1468753 records to data/meetings_info.parquet
+2026-06-06 08:17:45,387 - INFO - Scraping completed
+2026-06-06 08:17:45,387 - INFO - Total processed: 1632
+2026-06-06 08:17:45,388 - INFO - Skipped (already exist): 0
+2026-06-06 08:17:45,388 - INFO - Failed: 0
+2026-06-07 18:18:50,746 - INFO - Starting meetings info querying
+2026-06-07 18:18:50,746 - INFO - Merging company info and ticker info using DuckDB...
+2026-06-07 18:18:50,963 - INFO - Companies: 146231 records
+2026-06-07 18:18:50,963 - INFO - Tickers: 58181 records
+2026-06-07 18:18:51,227 - INFO - Final combined dataset: 144910 records
+2026-06-07 18:18:51,243 - INFO -   - Unique meeting IDs in final dataset: 144910
+2026-06-07 18:18:51,262 - INFO - Records with empty 'name' field (from tickers): 1343
+2026-06-07 18:18:51,277 - INFO - Processing 144910 total records from merged dataset
+2026-06-07 18:18:54,037 - INFO - Loaded existing data with 1468753 records
+2026-06-07 18:18:54,630 - INFO - Loaded existing table with 1468753 records
+2026-06-07 18:19:03,740 - INFO - Saved 1468863 records to data/meetings_info.parquet
+2026-06-07 18:19:13,853 - INFO - Saved 1468968 records to data/meetings_info.parquet
+2026-06-07 18:19:25,456 - INFO - Saved 1469085 records to data/meetings_info.parquet
+2026-06-07 18:19:31,052 - ERROR - Unexpected error for meetingId 1437740: Query interrupted
+2026-06-09 07:28:37,831 - INFO - Starting meetings info querying
+2026-06-09 07:28:37,833 - INFO - Merging company info and ticker info using DuckDB...
+2026-06-09 07:28:38,053 - INFO - Companies: 146231 records
+2026-06-09 07:28:38,054 - INFO - Tickers: 130615 records
+2026-06-09 07:28:38,353 - INFO - Final combined dataset: 144976 records
+2026-06-09 07:28:38,364 - INFO -   - Unique meeting IDs in final dataset: 144976
+2026-06-09 07:28:38,375 - INFO - Records with empty 'name' field (from tickers): 1409
+2026-06-09 07:28:38,395 - INFO - Processing 144976 total records from merged dataset
+2026-06-09 07:28:38,551 - INFO - Loaded 144870 existing meeting IDs
+2026-06-09 07:28:39,209 - INFO - Loaded existing table with 1469085 records
+2026-06-09 07:28:59,384 - INFO - Saved 1469187 records to data/meetings_info.parquet
+2026-06-09 07:29:37,803 - INFO - Saved 1469291 records to data/meetings_info.parquet
+2026-06-09 07:29:46,433 - INFO - Saved 1469393 records to data/meetings_info.parquet
+2026-06-09 07:29:54,524 - INFO - Saved 1469496 records to data/meetings_info.parquet
+2026-06-09 07:30:05,242 - INFO - Saved 1469620 records to data/meetings_info.parquet
+2026-06-09 07:30:14,583 - INFO - Saved 1469750 records to data/meetings_info.parquet
+2026-06-09 07:30:24,247 - INFO - Saved 1469857 records to data/meetings_info.parquet
+2026-06-09 07:30:32,738 - INFO - Saved 1469963 records to data/meetings_info.parquet
+2026-06-09 07:30:41,701 - INFO - Saved 1470080 records to data/meetings_info.parquet
+2026-06-09 07:30:50,732 - INFO - Saved 1470199 records to data/meetings_info.parquet
+2026-06-09 07:30:58,907 - INFO - Saved 1470299 records to data/meetings_info.parquet
+2026-06-09 07:31:07,851 - INFO - Saved 1470343 records to data/meetings_info.parquet
+2026-06-09 07:31:07,995 - INFO - Scraping completed
+2026-06-09 07:31:07,995 - INFO - Total processed: 106
+2026-06-09 07:31:07,995 - INFO - Skipped (already exist): 144870
+2026-06-09 07:31:07,995 - INFO - Failed: 0
