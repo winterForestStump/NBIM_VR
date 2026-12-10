@@ -14,7 +14,9 @@ Since there is a day limit of  5000 API calls, I've created scripts for data cra
 * `src\meetings_info_query.py` collects the votes for every question from the meetings ('/v1/query/meeting/' end)
 
 ### Streamlit app
-Run `streamlit run streamlit_app.py` from the repository root to explore `data/meetings_info.parquet`. Filters are generated for the available columns; results can be downloaded as a CSV. Dependencies are listed in `requirements.txt`. For Streamlit Community Cloud, select this repository and set `streamlit_app.py` as the app file.
+The app is hosted on Streamlit Community Cloud at [nbim-vr.streamlit.app](https://nbim-vr.streamlit.app/). It lets users explore `data/meetings_info.parquet`, filter the available columns, and download results as a CSV. Dependencies are listed in `requirements.txt`.
+
+This is an independent educational project and is not affiliated with, endorsed by, or sponsored by Norges Bank Investment Management (NBIM). The data was collected through requests to NBIM’s official voting records API, in accordance with its [API access information](https://www.nbim.no/en/responsible-investment/voting/our-voting-records/api-access-to-our-voting/). NBIM’s website and official API are the authoritative sources for this information.
 
 ### Data
 The following repo contains table data with voting records gathered from the API. 
