@@ -13,6 +13,9 @@ Since there is a day limit of  5000 API calls, I've created scripts for data cra
 * `src\ticker_info_query.py` collects all ticker's meetings ids and dates from '/v1/query/ticker/' end
 * `src\meetings_info_query.py` collects the votes for every question from the meetings ('/v1/query/meeting/' end)
 
+### Streamlit app
+Run `streamlit run streamlit_app.py` from the repository root to explore `data/meetings_info.parquet`. Filters are generated for the available columns; results can be downloaded as a CSV. Dependencies are listed in `requirements.txt`. For Streamlit Community Cloud, select this repository and set `streamlit_app.py` as the app file.
+
 ### Data
 The following repo contains table data with voting records gathered from the API. 
 The `data` folder contains the resulting datasets. The (`data/meetings_info.parquet`)[data/meetings_info.parquet] is the final Parquet file with all voting records up to June 11, 2026. The file has 16 columns and 1470343 entries (every row/entry is a vote for a separate meeting question, may contain duplicates). The fund doesn't provide output interpretation (the API output format - nested dictionary) so the explanaition may be not 100% correct. Columns interpretation:
