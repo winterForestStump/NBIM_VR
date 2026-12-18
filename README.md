@@ -7,11 +7,12 @@ NBIM publishes its voting instructions via an [API](https://www.nbim.no/en/respo
 
 ### Scripts
 Since there is a day limit of  5000 API calls, I've created scripts for data crawling:
-* `src\company_list_request.py` asks '/v1/ds/companies' end for company names
-* `src\ticker_list_request.py` asks '/v1/ds/tickers' end for tickers
-* `src\company_info_query.py` collects all company's meetings ids and dates from '/v1/query/company/' end
-* `src\ticker_info_query.py` collects all ticker's meetings ids and dates from '/v1/query/ticker/' end
-* `src\meetings_info_query.py` collects the votes for every question from the meetings ('/v1/query/meeting/' end)
+* `[company names list request](src/company_list_request.py)` asks '/v1/ds/companies' end for company names
+* `[tickers list request](src/ticker_list_request.py)` asks '/v1/ds/tickers' end for tickers
+* `[company names info query](src/company_info_query.py)` collects all company's meetings ids and dates from '/v1/query/company/' end
+* `[ticker info query](src/ticker_info_query.py)` collects all ticker's meetings ids and dates from '/v1/query/ticker/' end
+* `[meetings info query](src/meetings_info_query.py)` collects the votes for every question from the meetings ('/v1/query/meeting/' end)
+* `[Main script for updates](src/update.py)` - incremental, quota-aware updater for the NBIM voting-record datasets: refresh the known company-name and ticker lists; discover new companies/tickers; download meeting metadata and voting records, refresh recently changed meetings; periodically recheck companies whose meetings may have become outdated; save the resulting Parquet datasets safely. It is designed to be stopped and rerun without losing progress.
 
 ### Streamlit app
 The app is hosted on Streamlit Community Cloud at [nbim-vr.streamlit.app](https://nbim-vr.streamlit.app/). It lets users explore `data/meetings_info.parquet`, filter the available columns, and download results as a CSV. Dependencies are listed in `requirements.txt`.

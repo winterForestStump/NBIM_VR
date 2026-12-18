@@ -1,0 +1,20 @@
+2026-12-17 23:44:43,875 - INFO - company_names: 17231 entries
+2026-12-17 23:44:46,249 - INFO - tickers: 15065 entries
+2026-12-17 23:44:46,381 - INFO - 3942 meetings to download
+2026-12-17 23:45:16,983 - WARNING - Stopping: request budget used up
+2026-12-17 23:45:21,717 - INFO - Requests made in this run: 30
+2026-12-17 23:45:54,348 - INFO - 3914 meetings to download
+2026-12-18 00:58:12,478 - INFO - 1117 new names to query
+2026-12-18 00:59:48,815 - WARNING - Stopping: request budget used up
+2026-12-18 00:59:53,091 - INFO - Requests made in this run: 4000
+2026-12-18 07:39:56,458 - INFO - 60 meetings to download
+2026-12-18 07:40:51,621 - WARNING - Stopping: request budget used up
+2026-12-18 07:40:54,613 - INFO - Requests made in this run: 50
+2026-12-18 07:41:09,194 - INFO - 10 meetings to download
+2026-12-18 07:41:20,494 - INFO - 1031 new names to query
+2026-12-18 07:41:31,841 - WARNING - Stopping: request budget used up
+2026-12-18 07:41:37,861 - INFO - Requests made in this run: 20
+2026-12-18 07:41:58,102 - INFO - 1 meetings to download
+2026-12-18 07:41:59,559 - INFO - 1021 new names to query
+2026-12-18 07:57:10,285 - WARNING - Stopping: request budget used up
+2026-12-18 07:57:10,683 - INFO - Requests made in this run: 800

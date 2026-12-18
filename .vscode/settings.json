@@ -1,5 +1,6 @@
 {
     "telemetry.feedback.enabled": false,
     "telemetry.editStats.details.enabled": false,
-    "telemetry.editStats.enabled": false
+    "telemetry.editStats.enabled": false,
+    "python.terminal.useEnvFile": true
 }
