@@ -18,3 +18,15 @@
 2026-12-18 07:41:59,559 - INFO - 1021 new names to query
 2026-12-18 07:57:10,285 - WARNING - Stopping: request budget used up
 2026-12-18 07:57:10,683 - INFO - Requests made in this run: 800
+2026-12-19 08:46:46,045 - INFO - 287 meetings to download
+2026-12-19 08:52:01,426 - INFO - 222 new names to query
+2026-12-19 08:56:11,375 - INFO - 564 new tickers to query
+2026-12-19 09:07:01,069 - INFO - 294 meetings to download
+2026-12-19 09:12:22,553 - INFO - 16155 companies due for a check
+2026-12-19 09:12:26,466 - INFO - Requests made in this run: 1368
+2026-12-19 09:30:58,749 - INFO - 0 meetings to download
+2026-12-19 09:30:58,771 - INFO - 0 new names to query
+2026-12-19 09:30:58,788 - INFO - 0 new tickers to query
+2026-12-19 09:30:58,888 - INFO - 0 meetings to download
+2026-12-19 09:30:58,945 - INFO - 16155 companies due for a check
+2026-12-19 09:31:00,483 - INFO - Requests made in this run: 1
