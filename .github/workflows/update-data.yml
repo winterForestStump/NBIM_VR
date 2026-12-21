@@ -15,7 +15,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install pandas pyarrow duckdb requests python-dotenv
+      - run: pip install pandas pyarrow duckdb requests python-dotenv tqdm
       - run: python src/update.py
         env:
           NBIM_API_KEY: ${{ secrets.NBIM_API_KEY }}
