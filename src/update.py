@@ -15,12 +15,14 @@ import duckdb
 import pandas as pd
 import requests
 from dotenv import load_dotenv
+from tqdm import tqdm
+from tqdm.contrib.logging import logging_redirect_tqdm
 
 load_dotenv()
 
 BASE = "https://vd.a.nbim.no"
 DATA = Path("data")
-DAILY_LIMIT = 4900          # the API allows 5000; keep a margin
+DAILY_LIMIT = 4500          # the API allows 5000; keep a margin
 DELAY = 1.0                 # seconds between requests
 FLUSH_EVERY = 250           # requests between saves of the large files
 
@@ -39,6 +41,7 @@ VOTE_COLS = ["itemOnAgendaId", "managementRec", "proponent", "proposalNumber",
 ALL_COLS = MEETING_COLS + VOTE_COLS
 
 log = logging.getLogger("update")
+SHAPE_WARNINGS = [0]
 
 
 class StopRun(Exception):
@@ -65,7 +68,13 @@ class Client:
         self.session.headers["x-api-key"] = os.environ["NBIM_API_KEY"]
 
     def save(self):
-        atomic_parquet(pd.DataFrame({"ts": pd.Series(self.times, dtype="datetime64[us]")}),self.path)
+        atomic_parquet(pd.DataFrame({"ts": pd.Series(self.times, dtype="datetime64[us]")}),
+                       self.path)
+
+    def remaining(self):
+        cutoff = now() - timedelta(hours=24)
+        used = sum(t > cutoff for t in self.times)
+        return max(0, min(self.left, DAILY_LIMIT - used))
 
     def get(self, path):
         """Return the JSON of a successful reply, or None if the item failed."""
@@ -96,6 +105,12 @@ class Client:
                 log.warning("%s: HTTP %s", path, r.status_code)
             return body
         raise StopRun(f"3 failed attempts on {path}, API may be down")
+
+
+def bar(client, items, desc):
+    """Progress bar; its total is capped by the requests still allowed today."""
+    return tqdm(items, desc=desc, unit="req", dynamic_ncols=True,
+                total=min(len(items), client.remaining()))
 
 
 class Store:
@@ -185,9 +200,16 @@ INDEX = """(SELECT id, meetingId, meetingType,
 
 
 def companies_in(body):
-    if body and body.get("status") == "success":
-        return body.get("companies") or []
-    return []
+    """Companies of a reply as a list of dicts. The name and ticker endpoints
+    return a list, the company-id endpoint may return one object."""
+    if not isinstance(body, dict) or body.get("status") != "success":
+        return []
+    found = body.get("companies")
+    if found is None:
+        found = body.get("company")
+    if isinstance(found, dict):
+        found = [found] if ("id" in found or "meetings" in found) else list(found.values())
+    return [c for c in (found or []) if isinstance(c, dict)]
 
 
 def update_lists(client, store):
@@ -221,7 +243,7 @@ def add_new(client, store):
                                                     WHERE {key} IS NOT NULL)""")
         new = [v for (v,) in new if v and not store.recently_failed(kind, v)]
         log.info("%d new %ss to query", len(new), kind)
-        for i, value in enumerate(new, 1):
+        for i, value in enumerate(bar(client, new, f"New {kind}s"), 1):
             found = companies_in(client.get(path + quote(value, safe="")))
             for c in found:
                 base = {"company": value, "ticker": value, "name": c.get("name"),
@@ -237,10 +259,16 @@ def add_new(client, store):
 
 
 def due_companies(store):
+    """Companies to re-check, most urgent first, each with the name and/or
+    ticker that worked before: [(id, name or None, ticker or None), ...]"""
     today = date.today()
     found = store.rows(f"""SELECT id,
         coalesce(max(d) FILTER (meetingType ILIKE '%annual%'), max(d))
         FROM {INDEX} WHERE id IS NOT NULL GROUP BY id""")
+    names = dict(store.rows("SELECT id, any_value(company) FROM company_info "
+                            "WHERE id IS NOT NULL AND company IS NOT NULL GROUP BY id"))
+    tickers = dict(store.rows("SELECT id, any_value(ticker) FROM tickers_info "
+                              "WHERE id IS NOT NULL AND ticker IS NOT NULL GROUP BY id"))
     due = []
     for cid, last in found:
         age = (today - last).days if last else 10**6
@@ -251,27 +279,42 @@ def due_companies(store):
         else:                           # catches special meetings
             priority, wait = 1, RECHECK_OTHER
         since, _ = store.age("id", cid)
-        if since >= wait:
+        if since >= wait and (cid in names or cid in tickers):
             due.append((priority, -since, cid))
-    return [cid for *_, cid in sorted(due)]
+    return [(cid, names.get(cid), tickers.get(cid)) for *_, cid in sorted(due)]
 
 
-def refresh_company(client, store, cid):
-    found = [c for c in companies_in(client.get(f"/v1/query/companyid/{cid}"))
-             if str(c.get("id")) == str(cid)]
-    for c in found:
-        table = "company_info"
-        match = store.rows("SELECT company, name, country, ticker, id, isin "
-                           "FROM company_info WHERE id = ? LIMIT 1", [cid])
-        names = ["company", "name", "country", "ticker", "id", "isin"]
-        if not match:
-            table = "tickers_info"
-            match = store.rows("SELECT ticker, country, id, isin "
-                               "FROM tickers_info WHERE id = ? LIMIT 1", [cid])
-            names = ["ticker", "country", "id", "isin"]
-        store.add_index_rows(table, dict(zip(names, match[0])), c.get("meetings") or [])
-    store.mark("id", cid, bool(found))
-    return bool(found)
+def refresh_company(client, store, cid, name, ticker):
+    """Same two endpoints as company_info_query / ticker_info_query: ask by
+    company name; if that finds nothing, ask by ticker."""
+    attempts = []
+    if name:
+        attempts.append(("company_info", "/v1/query/company/", name))
+    if ticker:
+        attempts.append(("tickers_info", "/v1/query/ticker/", ticker))
+    for table, path, value in attempts:
+        body = client.get(path + quote(value, safe=""))
+        found = [c for c in companies_in(body) if str(c.get("id")) == str(cid)]
+        if not found:
+            if body is not None and SHAPE_WARNINGS[0] < 3:
+                SHAPE_WARNINGS[0] += 1
+                log.warning("No company %s in reply for %r: %s", cid, value, str(body)[:600])
+            continue
+        c = found[0]
+        if table == "company_info":
+            base = store.rows("SELECT company, name, country, ticker, id, isin "
+                              "FROM company_info WHERE id = ? AND company = ? LIMIT 1",
+                              [cid, value])[0]
+            base = dict(zip(["company", "name", "country", "ticker", "id", "isin"], base))
+        else:
+            base = store.rows("SELECT ticker, country, id, isin FROM tickers_info "
+                              "WHERE id = ? AND ticker = ? LIMIT 1", [cid, value])[0]
+            base = dict(zip(["ticker", "country", "id", "isin"], base))
+        store.add_index_rows(table, base, c.get("meetings") or [])
+        store.mark("id", cid, True)
+        return True
+    store.mark("id", cid, False)
+    return False
 
 
 def fetch_meeting(client, store, mid, have_it):
@@ -299,7 +342,7 @@ def fetch_missing_meetings(client, store):
         GROUP BY meetingId ORDER BY max(d) DESC""")
     missing = [m for (m,) in missing if not store.recently_failed("meeting", m)]
     log.info("%d meetings to download", len(missing))
-    for i, mid in enumerate(missing, 1):
+    for i, mid in enumerate(bar(client, missing, "Meetings"), 1):
         fetch_meeting(client, store, mid, have_it=False)
         if i % FLUSH_EVERY == 0:
             store.flush(client)
@@ -309,9 +352,9 @@ def refresh_recent_meetings(client, store):
     since = date.today() - timedelta(days=REFRESH_WINDOW)
     recent = store.rows("""SELECT DISTINCT CAST(meetingId AS BIGINT) FROM meetings_info
         WHERE TRY_CAST(left(meetingDate, 10) AS DATE) >= ?""", [since])
-    for (mid,) in recent:
-        if store.age("meeting", mid)[0] >= REFRESH_EVERY:
-            fetch_meeting(client, store, mid, have_it=True)
+    recent = [m for (m,) in recent if store.age("meeting", m)[0] >= REFRESH_EVERY]
+    for mid in bar(client, recent, "Refresh recent meetings"):
+        fetch_meeting(client, store, mid, have_it=True)
 
 
 def main():
@@ -323,31 +366,32 @@ def main():
         level=logging.INFO, format="%(asctime)s - %(levelname)s - %(message)s",
         handlers=[logging.FileHandler("logs/update.log"), logging.StreamHandler()])
 
-    client, store = Client(args.max_requests), Store()
-    try:
-        update_lists(client, store)
-        refresh_recent_meetings(client, store)
-        fetch_missing_meetings(client, store)
-        add_new(client, store)
-        fetch_missing_meetings(client, store)
+    with logging_redirect_tqdm():
+        client, store = Client(args.max_requests), Store()
+        try:
+            update_lists(client, store)
+            refresh_recent_meetings(client, store)
+            fetch_missing_meetings(client, store)
+            add_new(client, store)
+            fetch_missing_meetings(client, store)
 
-        due = due_companies(store)
-        log.info("%d companies due for a check", len(due))
-        successes = 0
-        for i, cid in enumerate(due, 1):
-            successes += refresh_company(client, store, cid)
-            if i == 25 and not successes:
-                raise StopRun("first 25 company-id lookups failed; check the endpoint")
-            if i % 500 == 0:
-                fetch_missing_meetings(client, store)
-            elif i % FLUSH_EVERY == 0:
-                store.flush(client)
-        fetch_missing_meetings(client, store)
-    except StopRun as reason:
-        log.warning("Stopping: %s", reason)
-    finally:
-        store.flush(client)
-        log.info("Requests made in this run: %d", client.used)
+            due = due_companies(store)
+            log.info("%d companies due for a check", len(due))
+            successes = 0
+            for i, (cid, name, ticker) in enumerate(bar(client, due, "Company updates"), 1):
+                successes += refresh_company(client, store, cid, name, ticker)
+                if i == 25 and not successes:
+                    raise StopRun("first 25 company lookups all failed; see the log")
+                if i % 500 == 0:
+                    fetch_missing_meetings(client, store)
+                elif i % FLUSH_EVERY == 0:
+                    store.flush(client)
+            fetch_missing_meetings(client, store)
+        except StopRun as reason:
+            log.warning("Stopping: %s", reason)
+        finally:
+            store.flush(client)
+            log.info("Requests made in this run: %d", client.used)
 
 
 if __name__ == "__main__":
